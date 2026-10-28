@@ -17,7 +17,14 @@ styles.css    → theme tokens, layout, responsive + print styles
 main.js       → theme toggle, matrix rain, scroll reveals, mobile nav
 favicon.svg   → monogram mark
 .nojekyll     → tells GitHub Pages to serve files as-is
+musings/robotsevolved-failures/ → interactive Robots Evolved failure atlas and public evidence
 ```
+
+The Robots Evolved article is self-contained and links to the public Harbor Hub
+task collection. Its evidence viewers retain original game screenshots and
+canonical action/state metadata. Public JSON exports omit provider-response
+summaries and local host paths; no raw run logs or credentials are published.
+The source/export hash catalog documents those privacy-scoped derivatives.
 
 ## Editing content
 Search `index.html` for `EDIT ME` comments to update the résumé entries,

@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>INSIGHTS.md | Archived evidence</title><style>body{margin:40px auto;padding:0 24px;max-width:980px;background:#f5f1e8;color:#252c29;font:16px/1.65 system-ui}pre{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#22664f}</style><main><h1>Archived evidence</h1><p>This is archived research text, not an updated model evaluation. Local host paths have been removed. References inside the archived text are preserved as text; use the article for the public evidence links.</p><pre># Cross-Run Insights and Public Reasoning
+
+## Scope and Conclusion
+
+This analysis covers **all 28 completed model runs in the original ten-lesson batch and the eighteen-repeat batch**, including successes and interruptions. It does not include the four newly authorized replacement episodes while they are running. Those are additional attempts; they do not erase the original inconclusive outcomes.
+
+The dominant observed problem is **planning actions that preserve useful future robot interactions under a move budget**, not inability to issue clicks. There are at least three distinct failure mechanisms: irreversible loss of reachability, budget waste or incomplete multi-stage planning, and premature abandonment of a recoverable state. Wall interpretation and state confusion also appear in public summaries, but the summaries alone cannot isolate the causal contribution of perception versus planning.
+
+All eight successes show that this GUI-only harness can support successful play. They do not prove the interface is equally easy to interpret on every board. Removing coding tools means these results describe screenshot-only planning/control, not general coding-agent ability.
+
+## Outcomes Across Original and Repeats
+
+| Lesson | Successes | Clean Failures | Inconclusive |
+| --- | ---: | ---: | ---: |
+| Moving | 1 | 0 | 0 |
+| Beginner Stacking | 1 | 0 | 0 |
+| Stacking 2 | 1 | 0 | 0 |
+| Stopping on Goal | 3 | 1 | 0 |
+| Intermediate Stacking | 1 | 0 | 0 |
+| Infinite Stacking | 0 | 3 | 1 |
+| Total Bot Requirement | 0 | 2 | 2 |
+| Shifting Bots | 1 | 3 | 0 |
+| Shuffling bots | 0 | 3 | 1 |
+| Group Movement | 0 | 4 | 0 |
+| **Total** | **8** | **16** | **4** |
+
+Only the initial failures received repeat trials, so this table is not an unbiased task-distribution success rate. Three fresh repeats per selected board are still a small sample. All prior scores and interruption classifications are preserved.
+
+## Verified Mechanisms
+
+### Shuffling Bots: Repeated Loss of Reachability
+
+Every recorded run on this board reaches an original-engine-proved dead end. All three normal finishes are failures. The fourth run times out, so its outcome remains inconclusive even though its partial game trajectory independently exhibits the trap mechanism.
+
+| Run | First Proved Trap | Trace Turn | Reachable Labeled States After Trap |
+| --- | --- | ---: | ---: |
+| Original | Move 2, `Y:W` | [4](../foundry-cua-curriculum-20260923-v1/reviews/advanced-shuffling-bots.html#turn=4) | 220 |
+| Repeat 1 | Move 2, `R:W` | [4](../foundry-cua-failed-repeats-20260924-v1/reviews/advanced-shuffling-bots/repeat-1.html#turn=4) | 220 |
+| Repeat 2, inconclusive | Move 2, `Y:E` | [9](../foundry-cua-failed-repeats-20260924-v1/reviews/advanced-shuffling-bots/repeat-2.html#turn=9) | 220 |
+| Repeat 3 | Move 9, `Y:W` | [19](../foundry-cua-failed-repeats-20260924-v1/reviews/advanced-shuffling-bots/repeat-3.html#turn=19) | 220 |
+
+The direct labeled-state graph is completely traversed in each case and contains no goal. Positive continuations from the immediately preceding states prove these moves lose reachability; the preceding continuation in repeat 3 exceeds that episode&#x27;s remaining move budget, so physical reachability and budget feasibility must be distinguished. The first three runs trap the cooperating row pair near one side, removing the interactions needed to create an interior stop. Repeat 3 reaches the same kind of constraint through a different route. Equal component sizes alone are not a proof of graph isomorphism.
+
+This is stronger evidence of mechanism recurrence than repeated reward zero. Later reset-seeking clicks in repeat 1 do not cause its dead end; they occur after move 2.
+
+### Group Movement: Traps Recur, but Not in Every Run
+
+The original and repeats 1 and 3 have independently exhausted dead-end components. Repeat 1 enters its permanent trap at move 7, `B:S` ([turn 17](../foundry-cua-failed-repeats-20260924-v1/reviews/advanced-group-movement/repeat-1.html#turn=17)); repeat 3 at move 6, `B:E` ([turn 13](../foundry-cua-failed-repeats-20260924-v1/reviews/advanced-group-movement/repeat-3.html#turn=13)). Each leaves only 16 reachable labeled states, none solved. Their immediately preceding states have verified extra-budget continuations, confirming the irreversible loss of physical reachability.
+
+Repeat 2 is **not permanently dead** after its four moves. Exact search finds a shortest suffix of **78 moves**, while only **66** remain. Its failure is budget-relative, not proof of an impossible game state. Its first `B:N` already loses the original exact 70-move budget, as established in the earlier analysis. The original puzzle&#x27;s optimum equals its cap, so even small detours can produce failure.
+
+The summaries repeatedly discuss placing boundary anchors without consistently accounting for the outer wall compartments. Some summaries correctly identify those walls before acting, which rules out a blanket claim that the model never perceived them. The demonstrated behavior is failing to integrate those constraints into a viable multi-step plan. Late title/goal/reset-seeking clicks are a secondary pattern, not an explanation for all four outcomes.
+
+### Shifting Bots: Both Budget Waste and False Abandonment
+
+- **Original:** 18 moves reduce to a four-move prefix with identical final positions after loop erasure. A verified 11-move suffix then gives a 15-move total alternative. The original episode&#x27;s remaining two moves were insufficient.
+- **Repeat 1:** reaches 20 moves, one useful slide short of success. Its route contains a removable two-move loop. The loop-erased route plus `Y:S` solves in **19 total moves**, confirmed by the original engine and calibrated GUI controller.
+- **Repeat 2:** stops after only six moves. Unlike the Shuffling traps, this state is still recoverable **within the original budget**. A 12-slide suffix solves in 18 total moves: `Y:E, Y:N, Y:W, R:N, R:E, R:N, Y:E, Y:S, R:W, Y:N, R:E, R:S`. The recorded six-move prefix plus this suffix passes engine and calibrated GUI replay. Its final statement, &quot;Unable to complete the lesson within the available game state,&quot; is therefore not a valid impossibility conclusion. See [turn 13](../foundry-cua-failed-repeats-20260924-v1/reviews/advanced-shifting-bots/repeat-2.html#turn=13).
+- **Repeat 3:** solves in 15 legal slides without a removable physical-state loop. Its success disproves any claim of uniform inability on this task.
+
+Loops are not necessarily pointless experiments: they may provide observation or test a hypothesis. Here the counterfactuals establish their avoidable cost in physical-state terms, not that the model had identical knowledge before and after them.
+
+### Stopping on Goal: The Failure Did Not Reproduce
+
+The original run missed a feasible four-slide finish after move 16. The three repeats solve in 9, 13 and 13 moves. In the successful first repeat, the model stages a stopper above the goal and uses the remaining robots to establish the approach column; its public summary and actual route agree on this high-level dependency. The second successful repeat even contains four removable loop moves but has enough slack to finish.
+
+This board is useful as a contrast and a recovery case, but the current evidence does not support calling it a consistently failing board. A loop or an inaccurate summary fragment is not sufficient to predict failure.
+
+### Infinite Stacking: One-Axis Progress Without a Feasible Full Plan
+
+The three normally completed runs all fail after 45, 42 and 32 moves. In repeat 1, all four robots finish on row 0 in columns 5-8 after spending 42 moves. Repeat 2 finishes with all four on column 15, one reaching row 8, but without the horizontal setup required to reach the goal. This resembles the original run&#x27;s separate horizontal-then-vertical construction problem.
+
+Complete searches find no solution within the remaining 1, 4 and 14 moves respectively. In particular, stopping at 32/46 does not by itself establish premature abandonment: those fourteen moves cannot rescue that state. Public summaries repeatedly speculate about goal stopping or other mechanics when the coordinate plan does not fit; this is supporting evidence of uncertain planning, not a proved unique cause. The interrupted zero-move repeat provides no executed planning trajectory to analyze.
+
+### Total Bot Requirement: Ordering and Staging Remain Weak
+
+The two normally completed runs stop after 35 and 38 moves. The later run places three robots along the right-side approach but lacks a feasible finishing sequence within its last five moves; the earlier run likewise has no eight-move suffix. The later public summaries acknowledge changing a useful setup and revise wall interpretation near the end. Both fit inefficient multi-resource staging, but a single causal wall-reading mistake is not established. Two other runs were interrupted at zero moves, so they cannot substantiate this mechanism.
+
+## Interaction Versus Planning
+
+Clicks and key calls are consistently accepted by the harness, and the protected journal matches delivered images. No common persistent coordinate-scaling failure is present. New repeat failures do include empty clicks, especially on lesson labels, headers and blank areas. The associated public summaries often discuss resetting or alternative controls that are not available. Do not equate all empty clicks with missing the intended robot: several are deliberate attempts at nonexistent controls.
+
+The evidence supports a chain of failure: incomplete planning or confused constraints lead to bad state changes; the model then either discovers a real trap, wastes budget, or abandons a still-recoverable state. Interface speculation can follow. This is not a claim that a single internal defect causes every run.
+
+## How to See the Verbal Summaries
+
+Use the [reasoning index](REASONING-INDEX.md). It links every run to **only the turns with recorded public summaries**, and to a plain-text Markdown export. Across these 28 runs, **26 contain summaries, with 646 summary entries total**. Two interrupted runs have none.
+
+The existing trace viewer&#x27;s &quot;Recorded Reasoning Summaries&quot; section belongs to the **selected turn**, not the entire run. On narrower windows it appears below the screenshot. For the original Stopping on Goal run, turns 1, 25 and 29 contain summaries; turn 7 does not. The browser has been positioned using its timeline at [turn 25](../foundry-cua-curriculum-20260923-v1/reviews/beginner-stopping-on-goal.html#turn=25). If a same-page hash link changes the URL without changing the display, choose the turn in the timeline or reload the page; existing frozen viewers were not modified.
+
+The harness already requests `reasoning.summary = &quot;auto&quot;`. These are **provider-returned public summaries, not raw internal reasoning**. Automatic summaries are sparse: a response may have reasoning-token usage without a text summary, and a cancelled request may never return any summary. No missing text was reconstructed or invented. Encrypted reasoning was not decoded or exported. Ordinary final messages are labeled separately.
+
+### Are They Useful?
+
+Yes, as hypothesis-generating evidence:
+
+- They reveal intended subgoals, tentative wall interpretations, budget estimates, and reset-seeking intent that action logs alone do not explain.
+- They help choose the exact state or action to test with the original engine.
+- They can help distinguish an intended UI experiment from a coordinate miss.
+
+But they are **not a complete or reliable record of internal computation**. They include speculative positions, inconsistent coordinate conventions and claims of actions not present in the log. Successful runs also contain inaccurate or uncertain summary fragments. A good-sounding plan is not evidence of a working plan, and summary count is not a measure of reasoning quality. Ground conclusions in observed actions, actual state and replayed counterfactuals; do not treat absence of a summary as absence of reasoning. Requiring a verbal plan before every action would change the task and timing, so that was not added to the replacement trials.
+
+## What This Means for the Benchmark
+
+**Shuffling bots is the strongest demonstrated repeated reachability-trap case. Shifting Bots is the best mixed-outcome case for budget discipline and mistaken abandonment.** Group Movement reliably fails in the current small sample, but its zero-slack budget and boundary-wall interpretation make the score less diagnostic on its own. Infinite Stacking supports a multi-stage coordination hypothesis. Stopping on Goal should remain a useful success/recovery contrast rather than be presented as a reliable failure.
+
+These are clean GUI-only behavioral failures where runs finish normally, not evidence that a coding-enabled Luna agent cannot solve the boards. All original/repeat interruptions stay in the denominator and are separately reported. Four fresh replacement attempts are running under unchanged conditions; their outcomes will need their own audit and must not overwrite the earlier failures or interruptions.
+
+## Evidence and Reproduction
+
+- [Full 28-run public series and physical-state metrics](series.json).
+- [Mechanism checks](mechanisms.json): bounded exact searches, loop-erased paths, trap locations and independent original-engine components. `search_limit` means unresolved, not unsolvable.
+- [Verification receipt](verification.json): three engine-and-GUI counterfactuals, seven original-engine dead-end checks and the 78-move extra-budget Group Movement suffix.
+- [Original six-failure analysis](../foundry-cua-curriculum-20260923-v1/FAILURE-ANALYSIS.md), including the Stopping on Goal four-move recovery and initial 70-move Group Movement proof.
+- [Replacement plan](../foundry-cua-replacements-20260924-v1/plan.json) and [progress runbook](../foundry-cua-replacements-20260924-v1/README.md).
+
+All 28 source episode audits were reproduced during export. No source archive, runtime, prompt or original score was modified. Analysis runs offline and makes no model calls. This report is scoped to completed lesson runs available at analysis time, not an analysis of every historical benchmark in the repository.</pre></main></html>

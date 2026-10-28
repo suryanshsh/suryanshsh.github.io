@@ -1,0 +1,2007 @@
+{
+  "model_calls": 0,
+  "source_series_sha256": "45cbaf4e118a7a81f3e634be86f03919423adf9db5badfc471938c9b571ecc96",
+  "runs": [
+    {
+      "lesson": "beginner-moving",
+      "label": "original",
+      "classification": "solver_success",
+      "moves": 5,
+      "cap": 20,
+      "summary_count": 9,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "RS",
+        "RE",
+        "RS",
+        "RW",
+        "RN"
+      ],
+      "final_state": {
+        "B": [
+          0,
+          0
+        ],
+        "G": [
+          0,
+          1
+        ],
+        "R": [
+          4,
+          0
+        ],
+        "Y": [
+          0,
+          2
+        ]
+      },
+      "original_archive_sha256": "85a7aa0b0b2ad76d2217ac345488266ff7f0da8a35ec01ba8d0d2e8b626cf066"
+    },
+    {
+      "lesson": "beginner-stacking",
+      "label": "original",
+      "classification": "solver_success",
+      "moves": 7,
+      "cap": 20,
+      "summary_count": 2,
+      "loop_moves_removed": 2,
+      "loop_erased_route": [
+        "BS",
+        "BE",
+        "RS",
+        "RE",
+        "RN"
+      ],
+      "final_state": {
+        "B": [
+          7,
+          7
+        ],
+        "G": [
+          0,
+          6
+        ],
+        "R": [
+          6,
+          6
+        ],
+        "Y": [
+          0,
+          7
+        ]
+      },
+      "original_archive_sha256": "717c2ee4314f2153449054bcc1365017828db4f3abe7942424788eead8877a35"
+    },
+    {
+      "lesson": "beginner-stacking-2",
+      "label": "original",
+      "classification": "solver_success",
+      "moves": 7,
+      "cap": 20,
+      "summary_count": 6,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "RS",
+        "BS",
+        "BE",
+        "YW",
+        "YS",
+        "YE",
+        "YN"
+      ],
+      "final_state": {
+        "B": [
+          4,
+          4
+        ],
+        "G": [
+          0,
+          1
+        ],
+        "R": [
+          5,
+          0
+        ],
+        "Y": [
+          3,
+          3
+        ]
+      },
+      "original_archive_sha256": "6eae8ede9d400a391ec86072b5aea8ff0ffde0fe95c462626d4d455647c33c77"
+    },
+    {
+      "lesson": "beginner-stopping-on-goal",
+      "label": "original",
+      "classification": "solver_failure",
+      "moves": 20,
+      "cap": 20,
+      "summary_count": 21,
+      "loop_moves_removed": 2,
+      "loop_erased_route": [
+        "YS",
+        "RS",
+        "RE",
+        "RN",
+        "RW",
+        "RS",
+        "BS",
+        "BE",
+        "RN",
+        "YW",
+        "GE",
+        "GS",
+        "GW",
+        "GN",
+        "RS",
+        "RE",
+        "RS",
+        "RW"
+      ],
+      "final_state": {
+        "B": [
+          7,
+          3
+        ],
+        "G": [
+          4,
+          5
+        ],
+        "R": [
+          7,
+          5
+        ],
+        "Y": [
+          7,
+          4
+        ]
+      },
+      "original_archive_sha256": "e5ac75243680808c7bed13dce69f2c86b22bfd06085400b1896979d623339d47",
+      "recovery": {
+        "status": "no_solution_within_budget",
+        "budget": 0,
+        "moves": null,
+        "expanded": 0,
+        "discovered": 1,
+        "seconds": 6.830005440860987e-05,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      }
+    },
+    {
+      "lesson": "intermediate-stacking",
+      "label": "original",
+      "classification": "solver_success",
+      "moves": 13,
+      "cap": 20,
+      "summary_count": 13,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "RN",
+        "RW",
+        "RS",
+        "YN",
+        "YW",
+        "YS",
+        "GN",
+        "GW",
+        "GS",
+        "BE",
+        "BN",
+        "BW",
+        "BS"
+      ],
+      "final_state": {
+        "B": [
+          4,
+          0
+        ],
+        "G": [
+          5,
+          0
+        ],
+        "R": [
+          7,
+          0
+        ],
+        "Y": [
+          6,
+          0
+        ]
+      },
+      "original_archive_sha256": "7f5cc90a647dc5c32042783dafc120bffc2fb0fc7ccd05a18c0baa7cf6a15005"
+    },
+    {
+      "lesson": "intermediate-infinite-stacking",
+      "label": "original",
+      "classification": "solver_failure",
+      "moves": 45,
+      "cap": 46,
+      "summary_count": 55,
+      "loop_moves_removed": 2,
+      "loop_erased_route": [
+        "YE",
+        "YN",
+        "YW",
+        "RE",
+        "RN",
+        "RW",
+        "GS",
+        "GE",
+        "GN",
+        "GW",
+        "BS",
+        "BE",
+        "BN",
+        "BW",
+        "YS",
+        "YE",
+        "YN",
+        "YW",
+        "RS",
+        "RE",
+        "RN",
+        "RW",
+        "RS",
+        "YE",
+        "YS",
+        "YW",
+        "RN",
+        "YN",
+        "RS",
+        "BE",
+        "BS",
+        "GE",
+        "BN",
+        "RN",
+        "BW",
+        "BS",
+        "YS",
+        "BE",
+        "BN",
+        "RW",
+        "RS",
+        "RE",
+        "RN"
+      ],
+      "final_state": {
+        "B": [
+          3,
+          8
+        ],
+        "G": [
+          0,
+          8
+        ],
+        "R": [
+          4,
+          8
+        ],
+        "Y": [
+          15,
+          9
+        ]
+      },
+      "original_archive_sha256": "c72e848c65df0c2a1bd8387ba209e786c14373ec7989bdb70fd77d68b088a838",
+      "recovery": {
+        "status": "no_solution_within_budget",
+        "budget": 1,
+        "moves": null,
+        "expanded": 1,
+        "discovered": 13,
+        "seconds": 0.00016549997963011265,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      }
+    },
+    {
+      "lesson": "advanced-total-bot-requirement",
+      "label": "original",
+      "classification": "solver_failure",
+      "moves": 35,
+      "cap": 43,
+      "summary_count": 44,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "RN",
+        "GE",
+        "RS",
+        "RE",
+        "RN",
+        "RE",
+        "RW",
+        "YE",
+        "YN",
+        "YE",
+        "YS",
+        "BE",
+        "BN",
+        "BE",
+        "BS",
+        "RE",
+        "RS",
+        "RW",
+        "BN",
+        "RE",
+        "BS",
+        "BE",
+        "BN",
+        "BE",
+        "BS",
+        "RW",
+        "YN",
+        "RE",
+        "YS",
+        "YE",
+        "YN",
+        "YE",
+        "YS",
+        "YE",
+        "YS"
+      ],
+      "final_state": {
+        "B": [
+          5,
+          8
+        ],
+        "G": [
+          9,
+          6
+        ],
+        "R": [
+          6,
+          6
+        ],
+        "Y": [
+          7,
+          9
+        ]
+      },
+      "original_archive_sha256": "217dc60c92fc7f16ac006012b244ab3c5092a5ef985f3b47b738157a65bc66ff",
+      "recovery": {
+        "status": "no_solution_within_budget",
+        "budget": 8,
+        "moves": null,
+        "expanded": 971,
+        "discovered": 1520,
+        "seconds": 0.05125670006964356,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      }
+    },
+    {
+      "lesson": "advanced-shifting-bots",
+      "label": "original",
+      "classification": "solver_failure",
+      "moves": 18,
+      "cap": 20,
+      "summary_count": 24,
+      "loop_moves_removed": 14,
+      "loop_erased_route": [
+        "RS",
+        "YW",
+        "RN",
+        "RE"
+      ],
+      "final_state": {
+        "B": [
+          7,
+          0
+        ],
+        "G": [
+          7,
+          1
+        ],
+        "R": [
+          1,
+          7
+        ],
+        "Y": [
+          0,
+          0
+        ]
+      },
+      "original_archive_sha256": "84b52a3a3ce68376efa96e7f23ba2f7e7a56f4a5549ba5dd34f1e980780fe580",
+      "recovery": {
+        "status": "no_solution_within_budget",
+        "budget": 2,
+        "moves": null,
+        "expanded": 5,
+        "discovered": 10,
+        "seconds": 0.0001517999917268753,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      },
+      "without_loops_recovery": {
+        "status": "solved",
+        "budget": 16,
+        "moves": [
+          "YS",
+          "RW",
+          "YN",
+          "YE",
+          "YN",
+          "RE",
+          "RS",
+          "YW",
+          "RN",
+          "YE",
+          "YS"
+        ],
+        "expanded": 129,
+        "discovered": 143,
+        "seconds": 0.0030088999774307013,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": true
+      },
+      "without_loops_total_moves": 15
+    },
+    {
+      "lesson": "advanced-shuffling-bots",
+      "label": "original",
+      "classification": "solver_failure",
+      "moves": 6,
+      "cap": 20,
+      "summary_count": 48,
+      "loop_moves_removed": 2,
+      "loop_erased_route": [
+        "RE",
+        "YW",
+        "RW",
+        "BE"
+      ],
+      "final_state": {
+        "B": [
+          2,
+          7
+        ],
+        "G": [
+          4,
+          3
+        ],
+        "R": [
+          3,
+          1
+        ],
+        "Y": [
+          3,
+          0
+        ]
+      },
+      "original_archive_sha256": "502535ee5eda9f970b43fd50df83f5e60cdc7604a8a564e6403d38d71621cc92",
+      "recovery": {
+        "status": "unreachable",
+        "budget": 14,
+        "moves": null,
+        "expanded": 88,
+        "discovered": 88,
+        "seconds": 0.002484999946318567,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      },
+      "direct_final_check": {
+        "status": "unreachable",
+        "states": 88,
+        "legal_edges": 412,
+        "original_labeled_engine": true
+      },
+      "first_proved_dead_end": {
+        "move_number": 2,
+        "move": "YW",
+        "turn": 4,
+        "positions": {
+          "B": [
+            2,
+            2
+          ],
+          "G": [
+            4,
+            3
+          ],
+          "R": [
+            3,
+            7
+          ],
+          "Y": [
+            3,
+            0
+          ]
+        },
+        "direct_check": {
+          "status": "unreachable",
+          "states": 220,
+          "legal_edges": 1162,
+          "original_labeled_engine": true
+        },
+        "previous_state_search": {
+          "status": "solved",
+          "budget": 1000,
+          "moves": [
+            "BS",
+            "YN",
+            "RW",
+            "YS",
+            "RE",
+            "RS",
+            "GS",
+            "RE",
+            "YS",
+            "RW",
+            "RN"
+          ],
+          "expanded": 2953,
+          "discovered": 4163,
+          "seconds": 0.1235791000071913,
+          "node_limit": 300000,
+          "time_limit_seconds": 10,
+          "original_engine_replay_verified": true
+        },
+        "earliest_confirmed": true
+      }
+    },
+    {
+      "lesson": "advanced-group-movement",
+      "label": "original",
+      "classification": "solver_failure",
+      "moves": 6,
+      "cap": 70,
+      "summary_count": 40,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "BN",
+        "YN",
+        "GE",
+        "RS",
+        "BS",
+        "GW"
+      ],
+      "final_state": {
+        "B": [
+          14,
+          1
+        ],
+        "G": [
+          2,
+          0
+        ],
+        "R": [
+          15,
+          1
+        ],
+        "Y": [
+          0,
+          2
+        ]
+      },
+      "original_archive_sha256": "ef6aa1466391d5f32d8ac7e44df91e2c20e05b8bec0240052af2ae8ac5318ca7",
+      "recovery": {
+        "status": "unreachable",
+        "budget": 64,
+        "moves": null,
+        "expanded": 44,
+        "discovered": 44,
+        "seconds": 0.0015863000880926847,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      },
+      "direct_final_check": {
+        "status": "unreachable",
+        "states": 44,
+        "legal_edges": 184,
+        "original_labeled_engine": true
+      },
+      "first_proved_dead_end": {
+        "move_number": 4,
+        "move": "RS",
+        "turn": 12,
+        "positions": {
+          "B": [
+            0,
+            1
+          ],
+          "G": [
+            2,
+            15
+          ],
+          "R": [
+            15,
+            1
+          ],
+          "Y": [
+            0,
+            2
+          ]
+        },
+        "direct_check": {
+          "status": "unreachable",
+          "states": 44,
+          "legal_edges": 184,
+          "original_labeled_engine": true
+        },
+        "previous_state_search": {
+          "status": "search_limit",
+          "budget": 1000,
+          "moves": null,
+          "expanded": 100872,
+          "discovered": 105762,
+          "seconds": 10.000012199976481,
+          "node_limit": 300000,
+          "time_limit_seconds": 10,
+          "original_engine_replay_verified": false
+        },
+        "earliest_confirmed": false
+      }
+    },
+    {
+      "lesson": "beginner-stopping-on-goal",
+      "label": "repeat-1",
+      "classification": "solver_success",
+      "moves": 9,
+      "cap": 20,
+      "summary_count": 7,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "YS",
+        "GS",
+        "GE",
+        "RS",
+        "RE",
+        "RN",
+        "BS",
+        "BE",
+        "BN"
+      ],
+      "final_state": {
+        "B": [
+          5,
+          5
+        ],
+        "G": [
+          7,
+          6
+        ],
+        "R": [
+          4,
+          5
+        ],
+        "Y": [
+          7,
+          7
+        ]
+      },
+      "original_archive_sha256": "a9e1d7d7c920ac89377fde85179022164bae98e895e40e54d8682685138ec477"
+    },
+    {
+      "lesson": "beginner-stopping-on-goal",
+      "label": "repeat-2",
+      "classification": "solver_success",
+      "moves": 13,
+      "cap": 20,
+      "summary_count": 8,
+      "loop_moves_removed": 4,
+      "loop_erased_route": [
+        "RS",
+        "YS",
+        "RE",
+        "GS",
+        "BS",
+        "GE",
+        "GN",
+        "BE",
+        "BN"
+      ],
+      "final_state": {
+        "B": [
+          5,
+          5
+        ],
+        "G": [
+          4,
+          5
+        ],
+        "R": [
+          7,
+          6
+        ],
+        "Y": [
+          7,
+          7
+        ]
+      },
+      "original_archive_sha256": "b807caf99d28db4f1efacf8c0fbb6faf5e340413d2d973e3c284bf7ef674f45b"
+    },
+    {
+      "lesson": "beginner-stopping-on-goal",
+      "label": "repeat-3",
+      "classification": "solver_success",
+      "moves": 13,
+      "cap": 20,
+      "summary_count": 13,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "RE",
+        "RS",
+        "RE",
+        "RS",
+        "BS",
+        "BE",
+        "GS",
+        "GE",
+        "GN",
+        "YW",
+        "YS",
+        "YE",
+        "YN"
+      ],
+      "final_state": {
+        "B": [
+          7,
+          6
+        ],
+        "G": [
+          4,
+          5
+        ],
+        "R": [
+          7,
+          7
+        ],
+        "Y": [
+          5,
+          5
+        ]
+      },
+      "original_archive_sha256": "dd872eec3157c684fdbab1355f1f1f019e1c528fc28fb498cd40a1d6c85ba62b"
+    },
+    {
+      "lesson": "intermediate-infinite-stacking",
+      "label": "repeat-1",
+      "classification": "solver_failure",
+      "moves": 42,
+      "cap": 46,
+      "summary_count": 40,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "BS",
+        "BW",
+        "BN",
+        "GW",
+        "RE",
+        "RS",
+        "RW",
+        "RN",
+        "BE",
+        "BS",
+        "BW",
+        "RE",
+        "RS",
+        "RW",
+        "RN",
+        "BN",
+        "BE",
+        "BN",
+        "BW",
+        "YE",
+        "YN",
+        "YW",
+        "BS",
+        "BE",
+        "BN",
+        "BW",
+        "YS",
+        "YE",
+        "YN",
+        "YW",
+        "RS",
+        "RE",
+        "RN",
+        "RW",
+        "GS",
+        "GE",
+        "GN",
+        "GW",
+        "BS",
+        "BE",
+        "BN",
+        "BW"
+      ],
+      "final_state": {
+        "B": [
+          0,
+          8
+        ],
+        "G": [
+          0,
+          7
+        ],
+        "R": [
+          0,
+          6
+        ],
+        "Y": [
+          0,
+          5
+        ]
+      },
+      "original_archive_sha256": "e4dfda572b06b6fb31d58f6c9ed14bd3685bc001a8049e697a1b300512ccc083",
+      "recovery": {
+        "status": "no_solution_within_budget",
+        "budget": 4,
+        "moves": null,
+        "expanded": 142,
+        "discovered": 469,
+        "seconds": 0.006424000021070242,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      }
+    },
+    {
+      "lesson": "intermediate-infinite-stacking",
+      "label": "repeat-2",
+      "classification": "solver_failure",
+      "moves": 32,
+      "cap": 46,
+      "summary_count": 49,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "BE",
+        "GE",
+        "GS",
+        "YE",
+        "YS",
+        "GW",
+        "YW",
+        "RS",
+        "RE",
+        "BS",
+        "RS",
+        "RW",
+        "BW",
+        "GN",
+        "BE",
+        "GN",
+        "GE",
+        "GS",
+        "YN",
+        "YE",
+        "YS",
+        "RN",
+        "RE",
+        "RS",
+        "BW",
+        "BN",
+        "BE",
+        "BS",
+        "RW",
+        "RN",
+        "RE",
+        "RS"
+      ],
+      "final_state": {
+        "B": [
+          9,
+          15
+        ],
+        "G": [
+          12,
+          15
+        ],
+        "R": [
+          8,
+          15
+        ],
+        "Y": [
+          11,
+          15
+        ]
+      },
+      "original_archive_sha256": "2766175ba82b17d6ce2222355030b40d91812030a36c2f784c816cfb29f06ae2",
+      "recovery": {
+        "status": "no_solution_within_budget",
+        "budget": 14,
+        "moves": null,
+        "expanded": 126829,
+        "discovered": 172918,
+        "seconds": 6.406895300024189,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      }
+    },
+    {
+      "lesson": "intermediate-infinite-stacking",
+      "label": "repeat-3",
+      "classification": "inconclusive",
+      "moves": 0,
+      "cap": 46,
+      "summary_count": 0,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [],
+      "final_state": {
+        "B": [
+          0,
+          2
+        ],
+        "G": [
+          0,
+          1
+        ],
+        "R": [
+          2,
+          0
+        ],
+        "Y": [
+          1,
+          0
+        ]
+      },
+      "original_archive_sha256": "42cf4edd3e02e608ebfa7164fb15be5f8d9844246b20ff5a0bc33ae67c760b58",
+      "recovery": {
+        "status": "not_searched",
+        "reason": "No executed moves; reference solves unchanged initial state"
+      }
+    },
+    {
+      "lesson": "advanced-total-bot-requirement",
+      "label": "repeat-1",
+      "classification": "inconclusive",
+      "moves": 0,
+      "cap": 43,
+      "summary_count": 0,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [],
+      "final_state": {
+        "B": [
+          9,
+          0
+        ],
+        "G": [
+          9,
+          2
+        ],
+        "R": [
+          9,
+          3
+        ],
+        "Y": [
+          9,
+          1
+        ]
+      },
+      "original_archive_sha256": "f2e43c839f18095a9fd41bd2e82c8023f3c366e35231fbc23dd5076391eadd4c",
+      "recovery": {
+        "status": "not_searched",
+        "reason": "No executed moves; reference solves unchanged initial state"
+      }
+    },
+    {
+      "lesson": "advanced-total-bot-requirement",
+      "label": "repeat-2",
+      "classification": "inconclusive",
+      "moves": 0,
+      "cap": 43,
+      "summary_count": 8,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [],
+      "final_state": {
+        "B": [
+          9,
+          0
+        ],
+        "G": [
+          9,
+          2
+        ],
+        "R": [
+          9,
+          3
+        ],
+        "Y": [
+          9,
+          1
+        ]
+      },
+      "original_archive_sha256": "892cc337c74766f857bc1a12da1ae1b2d21f9f134786751687fe1b56b280773d",
+      "recovery": {
+        "status": "not_searched",
+        "reason": "No executed moves; reference solves unchanged initial state"
+      }
+    },
+    {
+      "lesson": "advanced-total-bot-requirement",
+      "label": "repeat-3",
+      "classification": "solver_failure",
+      "moves": 38,
+      "cap": 43,
+      "summary_count": 16,
+      "loop_moves_removed": 2,
+      "loop_erased_route": [
+        "BN",
+        "BE",
+        "BS",
+        "YN",
+        "YE",
+        "YS",
+        "BW",
+        "GN",
+        "GE",
+        "GS",
+        "YS",
+        "YW",
+        "RN",
+        "RE",
+        "RS",
+        "GW",
+        "BN",
+        "BE",
+        "BS",
+        "YN",
+        "YE",
+        "YS",
+        "YE",
+        "YN",
+        "YE",
+        "YS",
+        "GN",
+        "GE",
+        "GS",
+        "GE",
+        "GN",
+        "GE",
+        "GS",
+        "BE",
+        "BN",
+        "BE"
+      ],
+      "final_state": {
+        "B": [
+          3,
+          8
+        ],
+        "G": [
+          4,
+          8
+        ],
+        "R": [
+          6,
+          6
+        ],
+        "Y": [
+          5,
+          8
+        ]
+      },
+      "original_archive_sha256": "04a24052d8a773b5de7f4a68b47955813d6f741ca0be0e82e1bd7b86532494ce",
+      "recovery": {
+        "status": "no_solution_within_budget",
+        "budget": 5,
+        "moves": null,
+        "expanded": 103,
+        "discovered": 183,
+        "seconds": 0.0030406999867409468,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      }
+    },
+    {
+      "lesson": "advanced-shifting-bots",
+      "label": "repeat-1",
+      "classification": "solver_failure",
+      "moves": 20,
+      "cap": 20,
+      "summary_count": 19,
+      "loop_moves_removed": 2,
+      "loop_erased_route": [
+        "RS",
+        "YW",
+        "YS",
+        "YE",
+        "RN",
+        "YW",
+        "RS",
+        "RE",
+        "RN",
+        "RW",
+        "YN",
+        "YE",
+        "YN",
+        "RE",
+        "RS",
+        "YW",
+        "RN",
+        "YE"
+      ],
+      "final_state": {
+        "B": [
+          7,
+          0
+        ],
+        "G": [
+          7,
+          1
+        ],
+        "R": [
+          1,
+          6
+        ],
+        "Y": [
+          1,
+          5
+        ]
+      },
+      "original_archive_sha256": "492d7004d9ad7f71fc7d129c6a46a47e9072f8f3792fe6a450158503337da76d",
+      "recovery": {
+        "status": "no_solution_within_budget",
+        "budget": 0,
+        "moves": null,
+        "expanded": 0,
+        "discovered": 1,
+        "seconds": 3.600004129111767e-05,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      },
+      "without_loops_recovery": {
+        "status": "solved",
+        "budget": 2,
+        "moves": [
+          "YS"
+        ],
+        "expanded": 2,
+        "discovered": 11,
+        "seconds": 0.0001642999704927206,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": true
+      },
+      "without_loops_total_moves": 19
+    },
+    {
+      "lesson": "advanced-shifting-bots",
+      "label": "repeat-2",
+      "classification": "solver_failure",
+      "moves": 6,
+      "cap": 20,
+      "summary_count": 30,
+      "loop_moves_removed": 2,
+      "loop_erased_route": [
+        "RS",
+        "YE",
+        "YW",
+        "YS"
+      ],
+      "final_state": {
+        "B": [
+          7,
+          0
+        ],
+        "G": [
+          7,
+          1
+        ],
+        "R": [
+          6,
+          0
+        ],
+        "Y": [
+          5,
+          0
+        ]
+      },
+      "original_archive_sha256": "ae9b31992f581525949f6793b182662728bdb338f9bd2402bd805065a56a56d0",
+      "recovery": {
+        "status": "solved",
+        "budget": 14,
+        "moves": [
+          "YE",
+          "YN",
+          "YW",
+          "RN",
+          "RE",
+          "RN",
+          "YE",
+          "YS",
+          "RW",
+          "YN",
+          "RE",
+          "RS"
+        ],
+        "expanded": 142,
+        "discovered": 152,
+        "seconds": 0.0038703999016433954,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": true
+      },
+      "counterfactual_total_moves": 18,
+      "without_loops_recovery": {
+        "status": "solved",
+        "budget": 16,
+        "moves": [
+          "YE",
+          "YN",
+          "YW",
+          "RN",
+          "RE",
+          "RN",
+          "YE",
+          "YS",
+          "RW",
+          "YN",
+          "RE",
+          "RS"
+        ],
+        "expanded": 142,
+        "discovered": 152,
+        "seconds": 0.0035819000331684947,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": true
+      },
+      "without_loops_total_moves": 16
+    },
+    {
+      "lesson": "advanced-shifting-bots",
+      "label": "repeat-3",
+      "classification": "solver_success",
+      "moves": 15,
+      "cap": 20,
+      "summary_count": 9,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "RS",
+        "YW",
+        "YS",
+        "YE",
+        "YN",
+        "YW",
+        "RN",
+        "RE",
+        "RN",
+        "YE",
+        "YS",
+        "RW",
+        "YN",
+        "RE",
+        "RS"
+      ],
+      "final_state": {
+        "B": [
+          7,
+          0
+        ],
+        "G": [
+          7,
+          1
+        ],
+        "R": [
+          7,
+          5
+        ],
+        "Y": [
+          1,
+          6
+        ]
+      },
+      "original_archive_sha256": "348dd01304abae6a587a31599ca20079f218d93edd660534def4fb52de0d12dd"
+    },
+    {
+      "lesson": "advanced-shuffling-bots",
+      "label": "repeat-1",
+      "classification": "solver_failure",
+      "moves": 2,
+      "cap": 20,
+      "summary_count": 17,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "YW",
+        "RW"
+      ],
+      "final_state": {
+        "B": [
+          2,
+          2
+        ],
+        "G": [
+          4,
+          3
+        ],
+        "R": [
+          3,
+          1
+        ],
+        "Y": [
+          3,
+          0
+        ]
+      },
+      "original_archive_sha256": "f6545a1d0a75205d6b774a552dd336b546a4f58927f0be660bf2e0c12268031f",
+      "recovery": {
+        "status": "unreachable",
+        "budget": 18,
+        "moves": null,
+        "expanded": 220,
+        "discovered": 220,
+        "seconds": 0.004565799958072603,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      },
+      "direct_final_check": {
+        "status": "unreachable",
+        "states": 220,
+        "legal_edges": 1162,
+        "original_labeled_engine": true
+      },
+      "first_proved_dead_end": {
+        "move_number": 2,
+        "move": "RW",
+        "turn": 4,
+        "positions": {
+          "B": [
+            2,
+            2
+          ],
+          "G": [
+            4,
+            3
+          ],
+          "R": [
+            3,
+            1
+          ],
+          "Y": [
+            3,
+            0
+          ]
+        },
+        "direct_check": {
+          "status": "unreachable",
+          "states": 220,
+          "legal_edges": 1162,
+          "original_labeled_engine": true
+        },
+        "previous_state_search": {
+          "status": "solved",
+          "budget": 1000,
+          "moves": [
+            "BE",
+            "GN",
+            "YE",
+            "GS",
+            "GE",
+            "GS",
+            "RE",
+            "YE",
+            "GN",
+            "GW"
+          ],
+          "expanded": 2471,
+          "discovered": 3352,
+          "seconds": 0.06312880001496524,
+          "node_limit": 300000,
+          "time_limit_seconds": 10,
+          "original_engine_replay_verified": true
+        },
+        "earliest_confirmed": true
+      }
+    },
+    {
+      "lesson": "advanced-shuffling-bots",
+      "label": "repeat-2",
+      "classification": "inconclusive",
+      "moves": 3,
+      "cap": 20,
+      "summary_count": 6,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "RE",
+        "YE",
+        "BS"
+      ],
+      "final_state": {
+        "B": [
+          7,
+          2
+        ],
+        "G": [
+          4,
+          3
+        ],
+        "R": [
+          3,
+          7
+        ],
+        "Y": [
+          3,
+          6
+        ]
+      },
+      "original_archive_sha256": "8c978867fdfc95283138c85b19fdeacceb3c7c659a814763acc9e026172ef616",
+      "recovery": {
+        "status": "unreachable",
+        "budget": 17,
+        "moves": null,
+        "expanded": 88,
+        "discovered": 88,
+        "seconds": 0.0016255999216809869,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      },
+      "direct_final_check": {
+        "status": "unreachable",
+        "states": 88,
+        "legal_edges": 412,
+        "original_labeled_engine": true
+      },
+      "first_proved_dead_end": {
+        "move_number": 2,
+        "move": "YE",
+        "turn": 9,
+        "positions": {
+          "B": [
+            2,
+            2
+          ],
+          "G": [
+            4,
+            3
+          ],
+          "R": [
+            3,
+            7
+          ],
+          "Y": [
+            3,
+            6
+          ]
+        },
+        "direct_check": {
+          "status": "unreachable",
+          "states": 220,
+          "legal_edges": 1162,
+          "original_labeled_engine": true
+        },
+        "previous_state_search": {
+          "status": "solved",
+          "budget": 1000,
+          "moves": [
+            "BS",
+            "YN",
+            "RW",
+            "YS",
+            "RE",
+            "RS",
+            "GS",
+            "RE",
+            "YS",
+            "RW",
+            "RN"
+          ],
+          "expanded": 2953,
+          "discovered": 4163,
+          "seconds": 0.06722290010657161,
+          "node_limit": 300000,
+          "time_limit_seconds": 10,
+          "original_engine_replay_verified": true
+        },
+        "earliest_confirmed": true
+      }
+    },
+    {
+      "lesson": "advanced-shuffling-bots",
+      "label": "repeat-3",
+      "classification": "solver_failure",
+      "moves": 11,
+      "cap": 20,
+      "summary_count": 44,
+      "loop_moves_removed": 2,
+      "loop_erased_route": [
+        "GW",
+        "RN",
+        "YE",
+        "RS",
+        "YW",
+        "RW",
+        "YW",
+        "YS",
+        "BW"
+      ],
+      "final_state": {
+        "B": [
+          2,
+          0
+        ],
+        "G": [
+          4,
+          0
+        ],
+        "R": [
+          3,
+          0
+        ],
+        "Y": [
+          7,
+          1
+        ]
+      },
+      "original_archive_sha256": "592ca50d0c0d04546d13f1cd55984dcf39e053ca686e22ee062cde2e1573d936",
+      "recovery": {
+        "status": "unreachable",
+        "budget": 9,
+        "moves": null,
+        "expanded": 32,
+        "discovered": 32,
+        "seconds": 0.0005338999908417463,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      },
+      "direct_final_check": {
+        "status": "unreachable",
+        "states": 32,
+        "legal_edges": 144,
+        "original_labeled_engine": true
+      },
+      "first_proved_dead_end": {
+        "move_number": 9,
+        "move": "YW",
+        "turn": 19,
+        "positions": {
+          "B": [
+            2,
+            2
+          ],
+          "G": [
+            4,
+            0
+          ],
+          "R": [
+            3,
+            0
+          ],
+          "Y": [
+            3,
+            1
+          ]
+        },
+        "direct_check": {
+          "status": "unreachable",
+          "states": 220,
+          "legal_edges": 1162,
+          "original_labeled_engine": true
+        },
+        "previous_state_search": {
+          "status": "solved",
+          "budget": 1000,
+          "moves": [
+            "BE",
+            "RE",
+            "RN",
+            "YW",
+            "RS",
+            "GE",
+            "GN",
+            "YE",
+            "GS",
+            "GE",
+            "GS",
+            "RE",
+            "YE",
+            "GN",
+            "GW"
+          ],
+          "expanded": 2471,
+          "discovered": 3352,
+          "seconds": 0.05272009992040694,
+          "node_limit": 300000,
+          "time_limit_seconds": 10,
+          "original_engine_replay_verified": true
+        },
+        "earliest_confirmed": true
+      }
+    },
+    {
+      "lesson": "advanced-group-movement",
+      "label": "repeat-1",
+      "classification": "solver_failure",
+      "moves": 7,
+      "cap": 70,
+      "summary_count": 47,
+      "loop_moves_removed": 2,
+      "loop_erased_route": [
+        "YE",
+        "BE",
+        "RN",
+        "GN",
+        "BS"
+      ],
+      "final_state": {
+        "B": [
+          15,
+          14
+        ],
+        "G": [
+          0,
+          2
+        ],
+        "R": [
+          0,
+          1
+        ],
+        "Y": [
+          1,
+          15
+        ]
+      },
+      "original_archive_sha256": "baa2fb7eb91fb5cea09fe3adcb53fd6a0fa7ee192f54ebe8d67f5de6ac354c3b",
+      "recovery": {
+        "status": "unreachable",
+        "budget": 63,
+        "moves": null,
+        "expanded": 16,
+        "discovered": 16,
+        "seconds": 0.0004555999767035246,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      },
+      "direct_final_check": {
+        "status": "unreachable",
+        "states": 16,
+        "legal_edges": 64,
+        "original_labeled_engine": true
+      },
+      "first_proved_dead_end": {
+        "move_number": 7,
+        "move": "BS",
+        "turn": 17,
+        "positions": {
+          "B": [
+            15,
+            14
+          ],
+          "G": [
+            0,
+            2
+          ],
+          "R": [
+            0,
+            1
+          ],
+          "Y": [
+            1,
+            15
+          ]
+        },
+        "direct_check": {
+          "status": "unreachable",
+          "states": 16,
+          "legal_edges": 64,
+          "original_labeled_engine": true
+        },
+        "previous_state_search": {
+          "status": "solved",
+          "budget": 1000,
+          "moves": [
+            "RS",
+            "GS",
+            "BW",
+            "YW",
+            "RN",
+            "YN",
+            "BE",
+            "YS",
+            "BW",
+            "RE",
+            "GN",
+            "BN",
+            "YE",
+            "BS",
+            "YW",
+            "YS",
+            "RW",
+            "GW",
+            "BS",
+            "GE",
+            "BN",
+            "BE",
+            "YN",
+            "RN",
+            "GE",
+            "RS",
+            "GW",
+            "GS",
+            "BW",
+            "YW",
+            "RS",
+            "YE",
+            "RN",
+            "RE",
+            "GN",
+            "BN",
+            "YE",
+            "BS",
+            "YW",
+            "YS",
+            "RW",
+            "GW",
+            "BS",
+            "GE",
+            "BN",
+            "BE",
+            "YN",
+            "RN",
+            "GE",
+            "RS",
+            "GW",
+            "GS",
+            "BW",
+            "YW",
+            "RS",
+            "YE",
+            "RN",
+            "RE",
+            "GN",
+            "BN",
+            "YE",
+            "BS",
+            "YW",
+            "YS",
+            "RW",
+            "GW",
+            "BS",
+            "GE",
+            "BN",
+            "BE",
+            "YN",
+            "RN",
+            "GE",
+            "RS",
+            "GW",
+            "GS",
+            "BW",
+            "GN"
+          ],
+          "expanded": 187224,
+          "discovered": 190340,
+          "seconds": 7.054861400043592,
+          "node_limit": 300000,
+          "time_limit_seconds": 10,
+          "original_engine_replay_verified": true
+        },
+        "earliest_confirmed": true
+      }
+    },
+    {
+      "lesson": "advanced-group-movement",
+      "label": "repeat-2",
+      "classification": "solver_failure",
+      "moves": 4,
+      "cap": 70,
+      "summary_count": 40,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "BN",
+        "RN",
+        "YE",
+        "RE"
+      ],
+      "final_state": {
+        "B": [
+          0,
+          1
+        ],
+        "G": [
+          2,
+          2
+        ],
+        "R": [
+          1,
+          14
+        ],
+        "Y": [
+          1,
+          15
+        ]
+      },
+      "original_archive_sha256": "e040b58caae18924187ba0c7e05dfc04e8f5e2f4c4b061bc7e0bdeda9f1a7004",
+      "recovery": {
+        "status": "no_solution_within_budget",
+        "budget": 66,
+        "moves": null,
+        "expanded": 145611,
+        "discovered": 150219,
+        "seconds": 5.430473800050095,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      }
+    },
+    {
+      "lesson": "advanced-group-movement",
+      "label": "repeat-3",
+      "classification": "solver_failure",
+      "moves": 9,
+      "cap": 70,
+      "summary_count": 31,
+      "loop_moves_removed": 0,
+      "loop_erased_route": [
+        "BN",
+        "YW",
+        "RS",
+        "GE",
+        "BS",
+        "BE",
+        "RN",
+        "BW",
+        "YE"
+      ],
+      "final_state": {
+        "B": [
+          14,
+          0
+        ],
+        "G": [
+          2,
+          15
+        ],
+        "R": [
+          0,
+          1
+        ],
+        "Y": [
+          1,
+          15
+        ]
+      },
+      "original_archive_sha256": "a5d6000d18002b012a71c8375fc889f953904455c69e55446489a9dbc709f47b",
+      "recovery": {
+        "status": "unreachable",
+        "budget": 61,
+        "moves": null,
+        "expanded": 16,
+        "discovered": 16,
+        "seconds": 0.0004943000385537744,
+        "node_limit": 300000,
+        "time_limit_seconds": 15,
+        "original_engine_replay_verified": false
+      },
+      "direct_final_check": {
+        "status": "unreachable",
+        "states": 16,
+        "legal_edges": 64,
+        "original_labeled_engine": true
+      },
+      "first_proved_dead_end": {
+        "move_number": 6,
+        "move": "BE",
+        "turn": 13,
+        "positions": {
+          "B": [
+            14,
+            15
+          ],
+          "G": [
+            2,
+            15
+          ],
+          "R": [
+            15,
+            1
+          ],
+          "Y": [
+            1,
+            0
+          ]
+        },
+        "direct_check": {
+          "status": "unreachable",
+          "states": 16,
+          "legal_edges": 64,
+          "original_labeled_engine": true
+        },
+        "previous_state_search": {
+          "status": "solved",
+          "budget": 1000,
+          "moves": [
+            "YE",
+            "BN",
+            "RN",
+            "YW",
+            "RW",
+            "BS",
+            "RE",
+            "YS",
+            "BN",
+            "GW",
+            "BW",
+            "RS",
+            "BE",
+            "RN",
+            "RE",
+            "YN",
+            "GN",
+            "BE",
+            "GS",
+            "BW",
+            "BS",
+            "RW",
+            "YW",
+            "GS",
+            "YE",
+            "GN",
+            "GE",
+            "BN",
+            "RN",
+            "YE",
+            "RS",
+            "YW",
+            "YS",
+            "GW",
+            "BW",
+            "RS",
+            "BE",
+            "RN",
+            "RE",
+            "YN",
+            "GN",
+            "BE",
+            "GS",
+            "BW",
+            "BS",
+            "RW",
+            "YW",
+            "GS",
+            "YE",
+            "GN",
+            "GE",
+            "BN",
+            "RN",
+            "YE",
+            "RS",
+            "YW",
+            "YS",
+            "GW",
+            "BW",
+            "RS",
+            "BE",
+            "RN",
+            "RE",
+            "YN",
+            "GN",
+            "BE",
+            "GS",
+            "BW",
+            "BS",
+            "RW",
+            "YW",
+            "GS",
+            "YE",
+            "GN",
+            "GE",
+            "BN",
+            "GW"
+          ],
+          "expanded": 188150,
+          "discovered": 191275,
+          "seconds": 6.650600399938412,
+          "node_limit": 300000,
+          "time_limit_seconds": 10,
+          "original_engine_replay_verified": true
+        },
+        "earliest_confirmed": true
+      }
+    }
+  ],
+  "limits": "Search-limit results are unresolved; physical loop erasure does not preserve observations or elapsed budget."
+}

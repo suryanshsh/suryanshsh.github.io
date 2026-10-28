@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Group Movement / repeat-1 | Recorded game observations</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f1e8;color:#252c29;font:16px/1.6 Bahnschrift,"Trebuchet MS",sans-serif}main{max-width:1120px;margin:auto;padding:28px 24px}a{color:#22664f;text-underline-offset:4px}h1{font:40px/1.15 "Palatino Linotype",Georgia,serif;margin:25px 0 15px}p{max-width:900px}.note{font-size:13px;color:#666b64}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:25px 0 15px}button{padding:9px 16px;background:#fffdf7;border:1px solid #cbcabe;color:inherit;cursor:pointer;font:inherit}button:disabled{opacity:.4;cursor:default}input{flex:1;min-width:120px;accent-color:#a33736}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #3178b6;outline-offset:3px}figure{margin:20px 0;background:#fffdf7;border:1px solid #cbcabe;padding:16px}img{display:block;width:100%;height:auto;max-height:80vh;object-fit:contain}figcaption{font:12px/1.7 Consolas,monospace;overflow-wrap:anywhere;margin-top:16px}#state{min-height:52px;font:14px/1.7 Consolas,monospace}#error{color:#a33736;border:2px solid currentColor;padding:15px}@media(max-width:600px){main{padding:22px 16px}h1{font-size:30px}figure{padding:8px}.controls{gap:8px}.controls input{flex-basis:100%}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body><main>
+<a href="../../../../#lab">Back to the interactive article</a>
+<h1>Group Movement / repeat-1</h1>
+<p>Originally delivered game observations, with the recorded action and state metadata.
+These are not reconstructed board illustrations. Provider-response bodies, reasoning
+payloads, and host configuration are deliberately omitted.</p>
+<div class="controls"><button id="previous" aria-label="Previous recorded turn">Previous</button><button id="next" aria-label="Next recorded turn">Next</button><label for="turn">Turn</label><input id="turn" type="range" min="0" max="0" value="0"><output id="position" for="turn"></output></div>
+<p id="state" aria-live="polite"></p>
+<figure><img id="observation" src="../../../frames/92feae5a7dbb4973367ef7fb915092b86ae1b9af4fc68c36fde88f0eb3bf1750.png" alt="Original recorded game screenshot"><figcaption id="caption"></figcaption></figure>
+<p class="note">Robot positions use zero-based (row, column) coordinates. A trace can contain
+screenshots and robot selections that do not consume a legal slide. The recorded
+episode's original classification is preserved; viewing a continuation does not
+reclassify an interrupted episode as a clean failure.</p>
+<p id="error" hidden role="alert"></p>
+</main>
+<script id="trace-data" type="application/json">{"title":"Group Movement / repeat-1","classification":"solver_failure","frames":[{"turn":0,"action":"Initial screenshot","moves":0,"notice":"Ready","positions":{"B":[1,1],"G":[2,2],"R":[2,1],"Y":[1,2]},"image":"../../../frames/92feae5a7dbb4973367ef7fb915092b86ae1b9af4fc68c36fde88f0eb3bf1750.png","sha256":"92feae5a7dbb4973367ef7fb915092b86ae1b9af4fc68c36fde88f0eb3bf1750","width":910,"height":768},{"turn":1,"action":"Screenshot / center","moves":0,"notice":"Ready","positions":{"B":[1,1],"G":[2,2],"R":[2,1],"Y":[1,2]},"image":"../../../frames/688083f7181cc9ec7c37ec294d24be71072b7c981cabe435ee7ac6480ee2e3b5.png","sha256":"688083f7181cc9ec7c37ec294d24be71072b7c981cabe435ee7ac6480ee2e3b5","width":768,"height":768},{"turn":2,"action":"Click 126, 141","moves":0,"notice":"Selected Y","positions":{"B":[1,1],"G":[2,2],"R":[2,1],"Y":[1,2]},"image":"../../../frames/c31e4c372756728fcb68bf38919cb48c89cb1ab0a3afe35bc88099eab62b0450.png","sha256":"c31e4c372756728fcb68bf38919cb48c89cb1ab0a3afe35bc88099eab62b0450","width":910,"height":768},{"turn":3,"action":"Key ArrowRight","moves":1,"notice":"Y:E","positions":{"B":[1,1],"G":[2,2],"R":[2,1],"Y":[1,15]},"image":"../../../frames/b52a0e6d89693deff788e680b27b780323dac6f78ab2fef8766233fb2addfb9d.png","sha256":"b52a0e6d89693deff788e680b27b780323dac6f78ab2fef8766233fb2addfb9d","width":910,"height":768},{"turn":4,"action":"Click 84, 141","moves":1,"notice":"Selected B","positions":{"B":[1,1],"G":[2,2],"R":[2,1],"Y":[1,15]},"image":"../../../frames/7bdd3a0b3191f42daa8ec70324bc564e42ed005104ca2a1a5c70f52dfcd7dd53.png","sha256":"7bdd3a0b3191f42daa8ec70324bc564e42ed005104ca2a1a5c70f52dfcd7dd53","width":910,"height":768},{"turn":5,"action":"Key ArrowRight","moves":2,"notice":"B:E","positions":{"B":[1,14],"G":[2,2],"R":[2,1],"Y":[1,15]},"image":"../../../frames/b2c578fe7a8d63ecdadfdb213f8855133dd8550fdc19210706f67be8befb4098.png","sha256":"b2c578fe7a8d63ecdadfdb213f8855133dd8550fdc19210706f67be8befb4098","width":910,"height":768},{"turn":6,"action":"Click 84, 183","moves":2,"notice":"Selected R","positions":{"B":[1,14],"G":[2,2],"R":[2,1],"Y":[1,15]},"image":"../../../frames/630735a79814e4e37b3a21edc376d67d6327f38b9d0b455e0d936aafa9cf3afa.png","sha256":"630735a79814e4e37b3a21edc376d67d6327f38b9d0b455e0d936aafa9cf3afa","width":910,"height":768},{"turn":7,"action":"Key ArrowUp","moves":3,"notice":"R:N","positions":{"B":[1,14],"G":[2,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/e1d01aabecfad162aa46ded9e81289910ec3ff9074b201437c2406022a139328.png","sha256":"e1d01aabecfad162aa46ded9e81289910ec3ff9074b201437c2406022a139328","width":910,"height":768},{"turn":8,"action":"Click 126, 183","moves":3,"notice":"Selected G","positions":{"B":[1,14],"G":[2,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/fe05cd5e13b2a787862f5189a58ae795ea2727a864d22233aea76ed203559471.png","sha256":"fe05cd5e13b2a787862f5189a58ae795ea2727a864d22233aea76ed203559471","width":910,"height":768},{"turn":9,"action":"Key ArrowUp","moves":4,"notice":"G:N","positions":{"B":[1,14],"G":[0,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/e4139b9215659ad9a54a3d35e94a52b8562622e9dad055e7915aa2f672a699bf.png","sha256":"e4139b9215659ad9a54a3d35e94a52b8562622e9dad055e7915aa2f672a699bf","width":910,"height":768},{"turn":10,"action":"Click 126, 100","moves":4,"notice":"Selected G","positions":{"B":[1,14],"G":[0,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/66bbb21a7b56216519aa98c409ea927001916e54d5f0aa7183c36fbe61fa7d00.png","sha256":"66bbb21a7b56216519aa98c409ea927001916e54d5f0aa7183c36fbe61fa7d00","width":910,"height":768},{"turn":11,"action":"Key ArrowRight","moves":4,"notice":"Blocked","positions":{"B":[1,14],"G":[0,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/0d97fa637fd3b284db9fd32a43b43c24946afd9c8a25d029aaa20ca30604ab9d.png","sha256":"0d97fa637fd3b284db9fd32a43b43c24946afd9c8a25d029aaa20ca30604ab9d","width":910,"height":768},{"turn":12,"action":"Click 150, 28","moves":4,"notice":"Ready","positions":{"B":[1,14],"G":[0,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/0b269f1c89815684999ec9d366bb4840370f40ac092d73cfc847f01371588c18.png","sha256":"0b269f1c89815684999ec9d366bb4840370f40ac092d73cfc847f01371588c18","width":910,"height":768},{"turn":13,"action":"Click 621, 141","moves":4,"notice":"Selected B","positions":{"B":[1,14],"G":[0,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/a7f87a0eb88d2e834c4c4e93939293c133f41375176082ba6be3492fdaf78448.png","sha256":"a7f87a0eb88d2e834c4c4e93939293c133f41375176082ba6be3492fdaf78448","width":910,"height":768},{"turn":14,"action":"Key ArrowLeft","moves":5,"notice":"B:W","positions":{"B":[1,0],"G":[0,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/1190163d323ea05200264dcf9b6be95b67497ddfdeb22ae1ae62c1657abe7c9e.png","sha256":"1190163d323ea05200264dcf9b6be95b67497ddfdeb22ae1ae62c1657abe7c9e","width":910,"height":768},{"turn":15,"action":"Key ArrowDown","moves":5,"notice":"Blocked","positions":{"B":[1,0],"G":[0,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/d01e51dfc5822e0bb800851d6b6b59acd2f5c61768b5c4c427fff6fecd17c6a0.png","sha256":"d01e51dfc5822e0bb800851d6b6b59acd2f5c61768b5c4c427fff6fecd17c6a0","width":910,"height":768},{"turn":16,"action":"Key ArrowRight","moves":6,"notice":"B:E","positions":{"B":[1,14],"G":[0,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/94ad557dc66e08a06478b181224b011af4eb40e580c6fee20ef9085100edd60f.png","sha256":"94ad557dc66e08a06478b181224b011af4eb40e580c6fee20ef9085100edd60f","width":910,"height":768},{"turn":17,"action":"Key ArrowDown","moves":7,"notice":"B:S","positions":{"B":[15,14],"G":[0,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/d3e76847a8721d0300a69156bfab4d7e40df6ec0eda51a1a5219ba2409fdc372.png","sha256":"d3e76847a8721d0300a69156bfab4d7e40df6ec0eda51a1a5219ba2409fdc372","width":910,"height":768},{"turn":18,"action":"Click 757, 90","moves":7,"notice":"Ready","positions":{"B":[15,14],"G":[0,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/2514826f69d8d02b15df33cb7ce7b895afd64e24d05c5144809694d9538615e1.png","sha256":"2514826f69d8d02b15df33cb7ce7b895afd64e24d05c5144809694d9538615e1","width":910,"height":768},{"turn":19,"action":"Click 858, 27","moves":7,"notice":"Ready","positions":{"B":[15,14],"G":[0,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/2514826f69d8d02b15df33cb7ce7b895afd64e24d05c5144809694d9538615e1.png","sha256":"2514826f69d8d02b15df33cb7ce7b895afd64e24d05c5144809694d9538615e1","width":910,"height":768},{"turn":20,"action":"Request 20","moves":7,"notice":"Ready","positions":{"B":[15,14],"G":[0,2],"R":[0,1],"Y":[1,15]},"image":"../../../frames/2514826f69d8d02b15df33cb7ce7b895afd64e24d05c5144809694d9538615e1.png","sha256":"2514826f69d8d02b15df33cb7ce7b895afd64e24d05c5144809694d9538615e1","width":910,"height":768}]}</script>
+<script>
+"use strict";
+(() => {
+    const $=id=>document.getElementById(id);
+    try {
+        const trace=JSON.parse($("trace-data").textContent);
+        const requested=new URLSearchParams(location.hash.slice(1)).get("turn");
+        let index=Math.max(0,trace.frames.findIndex(frame=>String(frame.turn)===requested));
+        $("turn").max=trace.frames.length-1;
+        function draw() {
+            const frame=trace.frames[index];
+            $("turn").value=index;
+            $("turn").setAttribute("aria-valuetext",`Recorded turn ${frame.turn}, ${frame.moves} legal slides`);
+            $("position").textContent=`${frame.turn} / ${trace.frames[trace.frames.length-1].turn}`;
+            $("state").textContent=`${frame.action} / ${frame.moves} legal slides / ${frame.notice}. `+
+                Object.entries(frame.positions).map(([name,cell])=>`${name} (${cell.join(", ")})`).join("; ");
+            $("observation").src=frame.image;
+            $("observation").alt=`Original game observation at turn ${frame.turn}: ${frame.action}`;
+            $("caption").textContent=`${frame.width}x${frame.height} PNG / SHA-256 ${frame.sha256} / ${trace.classification}`;
+            $("previous").disabled=index===0;
+            $("next").disabled=index===trace.frames.length-1;
+        }
+        $("previous").onclick=()=>{index--;draw();};
+        $("next").onclick=()=>{index++;draw();};
+        $("turn").oninput=()=>{index=Number($("turn").value);draw();};
+        draw();
+    } catch(error) {
+        $("error").hidden=false;
+        $("error").textContent=`The recorded evidence could not initialize: ${error.message}`;
+        console.error(error);
+    }
+})();
+</script></body></html>

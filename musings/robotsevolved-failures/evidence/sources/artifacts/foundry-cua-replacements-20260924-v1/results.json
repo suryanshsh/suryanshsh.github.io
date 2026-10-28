@@ -1,0 +1,229 @@
+{
+  "completed": 4,
+  "planned": 4,
+  "clean_successes": 0,
+  "clean_failures": 3,
+  "inconclusive": 1,
+  "trials": [
+    {
+      "trial": "task__kfeHJ9Y",
+      "fixture_only": false,
+      "classification": "inconclusive",
+      "exception": "AgentTimeoutError",
+      "reward": {
+        "overall": 0.0
+      },
+      "replay": {
+        "overall": 0,
+        "actions": 0,
+        "inputs": 2,
+        "episode": "171b8bbf2d5c47d0affc0ae85890d5c7",
+        "last_sequence": 2,
+        "last_sha256": "5df942b46761c5895256abd679edcd0e66c2b270e0bb6665a22db60b13030922",
+        "journal_sha256": "66fc68fc08e32aa120f1498f3c33572005bae11039314c59c113094daabf49e3"
+      },
+      "timing": {
+        "session": "83de0a7879ef45d790a586497e8631ee",
+        "api_calls": 2,
+        "api_wait_seconds": 1788.3440000001574,
+        "gui_calls": 2,
+        "gui_seconds": 3.5619999999180436,
+        "rejected_tools": 0,
+        "input_tokens": 1791,
+        "output_tokens": 199,
+        "cached_tokens": 0,
+        "frames": 2,
+        "elapsed_seconds": 1791.9060000000754
+      },
+      "verified_frames": 2,
+      "max_images_per_request": 2,
+      "model_inference_calls": 2,
+      "rejected_tools": 0,
+      "archive_files": 21,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "098d60aefebf119a6378be72db384e3de6584176dab47a82112e6fde9ab3a1dd",
+      "lesson": "intermediate-infinite-stacking",
+      "request_history_verified": true,
+      "lesson_name": "Infinite Stacking",
+      "section": "intermediate",
+      "source_id": 11,
+      "max_moves": 46,
+      "source_parity": true,
+      "agent_seconds": 1800.24267,
+      "agent_timing": {
+        "started_at": "2026-09-24T07:42:23.118806Z",
+        "finished_at": "2026-09-24T08:12:23.361476Z"
+      },
+      "native_result_sha256": "ea7e5accddca50d71ab8aeee52c678368544ca3690533fbb583a81b1fd373b78",
+      "final_status": "Ready",
+      "source_repeat": 3,
+      "replaces_trial": "task__q7vSpUE",
+      "source_native_result_sha256": "65224941435a3854954e20e958574a1d7d7b96782a029f63031641d9203b43b2"
+    },
+    {
+      "trial": "task__y6LEBfs",
+      "fixture_only": false,
+      "classification": "solver_failure",
+      "exception": null,
+      "reward": {
+        "overall": 0.0
+      },
+      "replay": {
+        "overall": 0,
+        "actions": 43,
+        "inputs": 54,
+        "episode": "0b214e751e1b4f2185d41e8a15b6d7ae",
+        "last_sequence": 54,
+        "last_sha256": "755c1b53d9c417d95a17073fb217d688b8d4b53d5022607a93518a112d88c42f",
+        "journal_sha256": "2122afc48310be2c7a3dbeedeeba01c998593be3e0735d9fbc9dc881aae7af95"
+      },
+      "timing": {
+        "session": "170c450283204ccd9f545de1daf4a7fd",
+        "api_calls": 54,
+        "api_wait_seconds": 436.9489999997895,
+        "gui_calls": 54,
+        "gui_seconds": 111.6900000005262,
+        "rejected_tools": 0,
+        "input_tokens": 872283,
+        "output_tokens": 17602,
+        "cached_tokens": 13299,
+        "frames": 54,
+        "elapsed_seconds": 549.125
+      },
+      "verified_frames": 54,
+      "max_images_per_request": 4,
+      "model_inference_calls": 54,
+      "rejected_tools": 0,
+      "archive_files": 124,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "6a6d5b862f00eea197c6c05f8ad9bd7b5c21f647f5fc4ff77b67a7afc552de4d",
+      "lesson": "advanced-total-bot-requirement",
+      "request_history_verified": true,
+      "lesson_name": "Total Bot Requirement",
+      "section": "advanced",
+      "source_id": 14,
+      "max_moves": 43,
+      "source_parity": true,
+      "agent_seconds": 550.735345,
+      "agent_timing": {
+        "started_at": "2026-09-24T08:13:32.421879Z",
+        "finished_at": "2026-09-24T08:22:43.157224Z"
+      },
+      "native_result_sha256": "ae249273d8249b007ebeb96c80e62327a2f4e982e06aa150e4aec0048049f43b",
+      "final_status": "Move limit reached",
+      "source_repeat": 1,
+      "replaces_trial": "task__nxeNv9F",
+      "source_native_result_sha256": "bdea9449f2c551c2b7720df61bcd662943dfa3833d1870c1060cbcb3b92f980f"
+    },
+    {
+      "trial": "task__a6K2NTW",
+      "fixture_only": false,
+      "classification": "solver_failure",
+      "exception": null,
+      "reward": {
+        "overall": 0.0
+      },
+      "replay": {
+        "overall": 0,
+        "actions": 43,
+        "inputs": 71,
+        "episode": "596ddd8ff879416a82f5cd8b6a2b682a",
+        "last_sequence": 71,
+        "last_sha256": "f7c6399a535584f0fb835ab0031e67f2549fea4e923c10646618d8fc7b11bcbc",
+        "journal_sha256": "e197c3a636c1eb9bcf341d8ca987dc6c1fa0c300c4b516044a7961eb61bda1a3"
+      },
+      "timing": {
+        "session": "e0ff507bae734c658fbc14cd98bf302a",
+        "api_calls": 71,
+        "api_wait_seconds": 698.767000000109,
+        "gui_calls": 71,
+        "gui_seconds": 142.98800000012852,
+        "rejected_tools": 0,
+        "input_tokens": 2025804,
+        "output_tokens": 28624,
+        "cached_tokens": 12630,
+        "frames": 71,
+        "elapsed_seconds": 842.5470000000205
+      },
+      "verified_frames": 71,
+      "max_images_per_request": 4,
+      "model_inference_calls": 71,
+      "rejected_tools": 0,
+      "archive_files": 158,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "cea9b8e98e91222fff017b283bae83848cc69f9d6fd5fa303b6f3bf0249c8a80",
+      "lesson": "advanced-total-bot-requirement",
+      "request_history_verified": true,
+      "lesson_name": "Total Bot Requirement",
+      "section": "advanced",
+      "source_id": 14,
+      "max_moves": 43,
+      "source_parity": true,
+      "agent_seconds": 844.175188,
+      "agent_timing": {
+        "started_at": "2026-09-24T08:24:07.596377Z",
+        "finished_at": "2026-09-24T08:38:11.771565Z"
+      },
+      "native_result_sha256": "b97a1da7a3be1998b509468f82263b005d32d3f58c388bfd6935726370cf75fc",
+      "final_status": "Move limit reached",
+      "source_repeat": 2,
+      "replaces_trial": "task__XUAJd8X",
+      "source_native_result_sha256": "a6cea8ee4e4adbf774287996797ff94088d876dc80184d60dce123c47ea4b5d9"
+    },
+    {
+      "trial": "task__5TJFdFv",
+      "fixture_only": false,
+      "classification": "solver_failure",
+      "exception": null,
+      "reward": {
+        "overall": 0.0
+      },
+      "replay": {
+        "overall": 0,
+        "actions": 5,
+        "inputs": 13,
+        "episode": "fb4c774443844fd2af3b3214be5b75db",
+        "last_sequence": 13,
+        "last_sha256": "634e67cfe9d8b014d3b04b6c39675945b375cac02802eca3705d8ec63b6be93d",
+        "journal_sha256": "de7512204f6b0777d2c08902186f755f4dbcd2a59d42c7e066f3195877c28458"
+      },
+      "timing": {
+        "session": "f9910475d4e14ed08db370e21ba1ed93",
+        "api_calls": 13,
+        "api_wait_seconds": 403.90600000007544,
+        "gui_calls": 13,
+        "gui_seconds": 27.592999999877065,
+        "rejected_tools": 0,
+        "input_tokens": 265295,
+        "output_tokens": 27787,
+        "cached_tokens": 16082,
+        "frames": 13,
+        "elapsed_seconds": 431.59399999992456
+      },
+      "verified_frames": 13,
+      "max_images_per_request": 4,
+      "model_inference_calls": 13,
+      "rejected_tools": 0,
+      "archive_files": 42,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "211c954c85cf5c2aa50e2b97f9d7cb86eb77d69ea860c9b4fb29ee4730f76f2a",
+      "lesson": "advanced-shuffling-bots",
+      "request_history_verified": true,
+      "lesson_name": "Shuffling bots",
+      "section": "advanced",
+      "source_id": 32,
+      "max_moves": 20,
+      "source_parity": true,
+      "agent_seconds": 433.472113,
+      "agent_timing": {
+        "started_at": "2026-09-24T08:40:09.242660Z",
+        "finished_at": "2026-09-24T08:47:22.714773Z"
+      },
+      "native_result_sha256": "bdb643e25dd9ce3e349862003dab8a507cde01bc7f3c0dac80be4a7b234bd206",
+      "final_status": "Ready",
+      "source_repeat": 2,
+      "replaces_trial": "task__ZbcXhwD",
+      "source_native_result_sha256": "b22b16892dd1e0e24b3defd5f8d30d018ef1b1ce5e674610cc9323b407477349"
+    }
+  ]
+}

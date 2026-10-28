@@ -1,0 +1,308 @@
+{
+  "completed": 5,
+  "planned": 5,
+  "clean_successes": 2,
+  "clean_failures": 3,
+  "inconclusive": 0,
+  "trials": [
+    {
+      "trial": "task__KLTpFNN",
+      "fixture_only": false,
+      "classification": "solver_success",
+      "exception": null,
+      "reward": {
+        "overall": 1.0
+      },
+      "replay": {
+        "overall": 1,
+        "actions": 103,
+        "inputs": 150,
+        "episode": "5bb50f4cce8f4b69ba713f095b43ef66",
+        "last_sequence": 150,
+        "last_sha256": "bf2a950c17549e2a1228acfba58c98f2f4491765e078ba6d7de96eedc3448060",
+        "journal_sha256": "c6d8f941c3994e64f48756db8b4c5cc0c72d4af7213fb6b7c2e0b3113b164c2e"
+      },
+      "timing": {
+        "session": "04bec28e58ea47c48701e93fe7c96409",
+        "api_calls": 150,
+        "api_wait_seconds": 1201.6570000003558,
+        "gui_calls": 150,
+        "gui_seconds": 222.2460000005085,
+        "rejected_tools": 0,
+        "input_tokens": 5038824,
+        "output_tokens": 35254,
+        "cached_tokens": 9691,
+        "frames": 150,
+        "elapsed_seconds": 1425.3279999999795
+      },
+      "verified_frames": 150,
+      "max_images_per_request": 4,
+      "model_inference_calls": 150,
+      "rejected_tools": 0,
+      "archive_files": 316,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "6a2a6b6c63af7dd59ae9c97732f6acfd071e010b5ae1d46cbb93344198eb5126",
+      "lesson": "intermediate-infinite-stacking",
+      "request_history_verified": true,
+      "lesson_name": "Infinite Stacking",
+      "section": "intermediate",
+      "source_id": 11,
+      "original_max_moves": 46,
+      "move_limit": null,
+      "source_parity_except_unlimited_semantics": true,
+      "terminal_only_when_solved": true,
+      "reward_independent_of_move_count": true,
+      "agent_seconds": 1429.896111,
+      "agent_timing": {
+        "started_at": "2026-10-01T15:00:30.455132Z",
+        "finished_at": "2026-10-01T15:24:20.351243Z"
+      },
+      "native_result_sha256": "b3af5235b0836abba62301c6f6837e2e5caa33e6338e1ce1e1171b8972e994b2",
+      "final_status": "Solved"
+    },
+    {
+      "trial": "task__6AxfZDL",
+      "fixture_only": false,
+      "classification": "solver_success",
+      "exception": null,
+      "reward": {
+        "overall": 1.0
+      },
+      "replay": {
+        "overall": 1,
+        "actions": 59,
+        "inputs": 79,
+        "episode": "417c3d9a7de54ff5b09cefc79f8b6e80",
+        "last_sequence": 79,
+        "last_sha256": "3714d40850ca61c8b3555e6337102fb8b62e8e9a9f1f8508ed1441af7b76b679",
+        "journal_sha256": "a7f1bb07276f1f72ac2f23fcafeff0ebb2c4e4953f0a736068191058536d7b3c"
+      },
+      "timing": {
+        "session": "b1e12b7751a24b9fa930607b55c73194",
+        "api_calls": 79,
+        "api_wait_seconds": 730.9419999998063,
+        "gui_calls": 79,
+        "gui_seconds": 115.80999999959022,
+        "rejected_tools": 0,
+        "input_tokens": 1970106,
+        "output_tokens": 26208,
+        "cached_tokens": 12990,
+        "frames": 79,
+        "elapsed_seconds": 847.2659999998286
+      },
+      "verified_frames": 79,
+      "max_images_per_request": 4,
+      "model_inference_calls": 79,
+      "rejected_tools": 0,
+      "archive_files": 174,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "852357899c4cb87f59371ef011aa718e54a44e199b1d9981f6b54cd14bbc9980",
+      "lesson": "advanced-total-bot-requirement",
+      "request_history_verified": true,
+      "lesson_name": "Total Bot Requirement",
+      "section": "advanced",
+      "source_id": 14,
+      "original_max_moves": 43,
+      "move_limit": null,
+      "source_parity_except_unlimited_semantics": true,
+      "terminal_only_when_solved": true,
+      "reward_independent_of_move_count": true,
+      "agent_seconds": 851.77838,
+      "agent_timing": {
+        "started_at": "2026-10-01T15:26:06.764109Z",
+        "finished_at": "2026-10-01T15:40:18.542489Z"
+      },
+      "native_result_sha256": "7d2c6b13e38c38f74f57a7a4ba18d93e3bbe4c2f6d32fc2d5e0a138e0e184279",
+      "final_status": "Solved"
+    },
+    {
+      "trial": "task__h8cECZr",
+      "fixture_only": false,
+      "classification": "solver_failure",
+      "exception": null,
+      "reward": {
+        "overall": 0.0
+      },
+      "replay": {
+        "overall": 0,
+        "actions": 25,
+        "inputs": 44,
+        "episode": "259fc8920a2d4c24926c81d4d05c6543",
+        "last_sequence": 44,
+        "last_sha256": "1a023100cc63eed1918be1cb7d4afd63e10e029837fb3689b242e744f2d20348",
+        "journal_sha256": "203a9476ca53eb53e810c2803fd2ea01215810a86533004eeed2fba002a8f975"
+      },
+      "timing": {
+        "session": "30ce74fa174b4b80b86382e68efb6fe5",
+        "api_calls": 44,
+        "api_wait_seconds": 583.452999999281,
+        "gui_calls": 44,
+        "gui_seconds": 68.32900000060908,
+        "rejected_tools": 0,
+        "input_tokens": 1392598,
+        "output_tokens": 34020,
+        "cached_tokens": 13612,
+        "frames": 44,
+        "elapsed_seconds": 652.655999999959
+      },
+      "verified_frames": 44,
+      "max_images_per_request": 4,
+      "model_inference_calls": 44,
+      "rejected_tools": 0,
+      "archive_files": 104,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "7ba6f24fd295141e43af1be87f71b15efce1ef67b95b282ebdf5064585ee8df4",
+      "lesson": "advanced-shifting-bots",
+      "request_history_verified": true,
+      "lesson_name": "Shifting Bots",
+      "section": "advanced",
+      "source_id": 15,
+      "original_max_moves": 20,
+      "move_limit": null,
+      "source_parity_except_unlimited_semantics": true,
+      "terminal_only_when_solved": true,
+      "reward_independent_of_move_count": true,
+      "agent_seconds": 669.959334,
+      "agent_timing": {
+        "started_at": "2026-10-01T15:44:28.981361Z",
+        "finished_at": "2026-10-01T15:55:38.940695Z"
+      },
+      "native_result_sha256": "5c781887a26ac98f7172642560d8c896a90e5219e5f6ec43408537408b137716",
+      "final_status": "R:N"
+    },
+    {
+      "trial": "task__g4bA7oJ",
+      "fixture_only": false,
+      "classification": "solver_failure",
+      "exception": null,
+      "reward": {
+        "overall": 0.0
+      },
+      "replay": {
+        "overall": 0,
+        "actions": 6,
+        "inputs": 16,
+        "episode": "f82926e4d41546a690f2fd0b20ceed50",
+        "last_sequence": 16,
+        "last_sha256": "5dde7cb63f1cedc5161d19f536ebe39a9a1eb2b220ac6452ca679ef5b9d3b78a",
+        "journal_sha256": "174e2fa9b282660bad1954a788d596593dc48ce492243fdac6627059117b9f01"
+      },
+      "timing": {
+        "session": "5947df8540df425baaefffac8f59658a",
+        "api_calls": 16,
+        "api_wait_seconds": 306.40500000026077,
+        "gui_calls": 16,
+        "gui_seconds": 26.19000000017695,
+        "rejected_tools": 0,
+        "input_tokens": 224297,
+        "output_tokens": 23773,
+        "cached_tokens": 11405,
+        "frames": 16,
+        "elapsed_seconds": 332.81199999991804
+      },
+      "verified_frames": 16,
+      "max_images_per_request": 4,
+      "model_inference_calls": 16,
+      "rejected_tools": 0,
+      "archive_files": 48,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "79330c95aadb69c321667b0ff8b5d66944369e32daf63d5ec089fa4d98c3ac54",
+      "lesson": "advanced-shuffling-bots",
+      "request_history_verified": true,
+      "lesson_name": "Shuffling bots",
+      "section": "advanced",
+      "source_id": 32,
+      "original_max_moves": 20,
+      "move_limit": null,
+      "source_parity_except_unlimited_semantics": true,
+      "terminal_only_when_solved": true,
+      "reward_independent_of_move_count": true,
+      "agent_seconds": 347.11273,
+      "agent_timing": {
+        "started_at": "2026-10-01T15:57:41.587204Z",
+        "finished_at": "2026-10-01T16:03:28.699934Z"
+      },
+      "native_result_sha256": "0503df42a84efbbc985b8eef1fb0c11e5f8fdf50d9900d7598ecc2490fb39da2",
+      "final_status": "Ready"
+    },
+    {
+      "trial": "task__KjpFxPZ",
+      "fixture_only": false,
+      "classification": "solver_failure",
+      "exception": null,
+      "reward": {
+        "overall": 0.0
+      },
+      "replay": {
+        "overall": 0,
+        "actions": 5,
+        "inputs": 16,
+        "episode": "be8a43b27035430ea8d98ee174be35f8",
+        "last_sequence": 16,
+        "last_sha256": "6812ed0b4666091675c4f197494ed9838074c23e925792e28f7165d8619ac3ba",
+        "journal_sha256": "51c6bb41d331964c62dfccb350f161837eda83a950ed3f4461fcdb7da1d6db1d"
+      },
+      "timing": {
+        "session": "dc331f4a95b14162a434302c1e9500a3",
+        "api_calls": 16,
+        "api_wait_seconds": 253.74999999953434,
+        "gui_calls": 16,
+        "gui_seconds": 25.79700000048615,
+        "rejected_tools": 0,
+        "input_tokens": 202521,
+        "output_tokens": 16088,
+        "cached_tokens": 11934,
+        "frames": 16,
+        "elapsed_seconds": 279.875
+      },
+      "verified_frames": 16,
+      "max_images_per_request": 4,
+      "model_inference_calls": 16,
+      "rejected_tools": 0,
+      "archive_files": 48,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "690988800cb55beffaba450e6a4dc2bc026bfb932f871a14aeb6f5d9a0ebb695",
+      "lesson": "advanced-group-movement",
+      "request_history_verified": true,
+      "lesson_name": "Group Movement",
+      "section": "advanced",
+      "source_id": 26,
+      "original_max_moves": 70,
+      "move_limit": null,
+      "source_parity_except_unlimited_semantics": true,
+      "terminal_only_when_solved": true,
+      "reward_independent_of_move_count": true,
+      "agent_seconds": 291.91058,
+      "agent_timing": {
+        "started_at": "2026-10-01T16:04:57.896691Z",
+        "finished_at": "2026-10-01T16:09:49.807271Z"
+      },
+      "native_result_sha256": "8a6b02f09a6a43eebd643219b98df347bc2f5862862534c5d0679b293d5cd5bd",
+      "final_status": "Ready"
+    }
+  ],
+  "sequential": true,
+  "condition": {
+    "source_batch": "artifacts/foundry-cua-curriculum-standard-20261001-v1",
+    "source_failures": [
+      "intermediate-infinite-stacking",
+      "advanced-total-bot-requirement",
+      "advanced-shifting-bots",
+      "advanced-shuffling-bots",
+      "advanced-group-movement"
+    ],
+    "gameplay_move_limit": null,
+    "terminal_only_when_solved": true,
+    "reward_independent_of_move_count": true,
+    "standard_task_descriptions": true,
+    "agent_timeout_seconds": 1800,
+    "service_request_guard": 20000,
+    "original_max_moves": [
+      46,
+      43,
+      20,
+      20,
+      70
+    ]
+  }
+}

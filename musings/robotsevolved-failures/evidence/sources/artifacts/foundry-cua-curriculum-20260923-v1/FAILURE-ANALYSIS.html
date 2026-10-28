@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FAILURE-ANALYSIS.md | Archived evidence</title><style>body{margin:40px auto;padding:0 24px;max-width:980px;background:#f5f1e8;color:#252c29;font:16px/1.65 system-ui}pre{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#22664f}</style><main><h1>Archived evidence</h1><p>This is archived research text, not an updated model evaluation. Local host paths have been removed. References inside the archived text are preserved as text; use the article for the public evidence links.</p><pre># Why the Six GUI-Only Runs Failed
+
+## Verdict
+
+**Yes: this batch contains genuine, clean failures of GUI-only visuospatial planning and control. No: it does not show that a coding-enabled agent cannot solve these boards.** The model had only screenshot, click and key tools, not a terminal, executable search, filesystem or structured board observation. These are deliberately different capability conditions.
+
+The strongest follow-up candidates are **Stopping on Goal, Shuffling bots, and Shifting Bots**. Their failure mechanisms can be demonstrated with concrete alternative routes or complete state-space checks. Group Movement also has a proved model-created dead end, but combines wall interpretation with an exactly optimal move cap, making it a less isolated planning test.
+
+My earlier status updates correctly described the scores and normal finishes. Their implication that unused moves might indicate premature abandonment was incomplete: **the two six-move failures were already genuinely trapped**, and the other early-ending failures could not solve within their remaining budgets. The important errors happened earlier.
+
+## What Was Checked
+
+I reviewed every action and all 232 recorded public summary entries across the six failed traces, their final messages, and the six initial delivered screenshots. Public summaries provide supporting evidence, not a complete or necessarily faithful account of internal reasoning; encrypted reasoning was not inspected.
+
+All six have original reward 0, normal final responses, no API/Harbor exception, no timeout and no rejected tool call. Recorded pixels, coordinate transforms, original-engine transitions, rewards and request histories had already passed independent audits. This analysis re-ran the six trace audits. All ten Oracle controls solve their source boards within their original move caps; all ten NOP controls score zero.
+
+There is no evidence of the earlier persistent coordinate-scaling defect: all 7/18/13/5 clicks in Stopping/Infinite/Shifting/Shuffling select robots. Total Bot has one empty click at turn 5; Group has three at turns 19-21, after its dead end. Empty clicks do not spend moves. Selecting a robot does not by itself prove it was the intended robot, but no persistent wrong-selection loop appears in these traces.
+
+## Per-Lesson Findings
+
+### 1. Stopping on Goal: Missed Recoverable Finish
+
+- **Observed:** 20/20 moves, one blocked arrow, normal failure after 5m 26s. Moves 11-12 undo each other. The public summaries discuss blocker placement but repeatedly revise the final route.
+- **Decisive evidence:** after move 16, with four moves remaining, the exact recorded state still has a four-slide solution: `Y:E, R:S, Y:W, Y:N`. The original first sixteen moves plus this suffix solve in exactly 20. Both original-engine replay and calibrated GUI replay pass.
+- **Actual choice:** after the blocked right arrow at [turn 24](reviews/beginner-stopping-on-goal.html#turn=24), Luna instead executes `R:S, R:E, R:S, R:W` at turns 25-28. It exhausts the budget unsolved. The later ignored arrow is normal terminal freezing, not a UI hang.
+- **Interpretation:** a concrete planning/stopper-coordination failure despite enough remaining budget. This is the clearest recovery-oriented example; it is not merely a hard initial puzzle or an arbitrary timeout.
+
+### 2. Infinite Stacking: Inefficient Coordinate Construction
+
+- **Observed:** 45/46 moves, one blocked arrow and a two-move physical-state loop. All 18 clicks select robots. After move 22, all four robots are on row 0 at columns 5, 6, 7 and 8. The model then spends most remaining moves building vertical positions and finishes far from a stopped robot on the goal.
+- **Supporting summaries:** [turn 3](reviews/intermediate-infinite-stacking.html#turn=3) repeatedly considers separate horizontal and vertical constructions and recognizes their combined cost. It also speculates about overlapping robots or alternate goal mechanics, despite the supplied slide-until-blocked rules. These speculative summaries are not proof that any one misconception caused the chosen route.
+- **Check:** exact search over all one-slide continuations from the final state finds no solution. Its last remaining move could not rescue that state.
+- **Interpretation:** evidence of weak long-horizon coordination and move-cost planning. The exact first budget-losing move and a unique cognitive cause are not established. Stopping at 45 rather than 46 is not itself the demonstrated error.
+
+### 3. Total Bot Requirement: Setup and Routing Budget Failure
+
+- **Observed:** 35/43 moves, one empty click, one blocked arrow, no full physical-state cycles. The model moves multiple robots through the right-side maze but does not complete the necessary stopper arrangement.
+- **Supporting summaries:** [turn 5](reviews/advanced-total-bot-requirement.html#turn=5) revises wall locations and planned positions; [turn 38](reviews/advanced-total-bot-requirement.html#turn=38) acknowledges that its setup is less efficient than intended. The empty click at turn 5 is followed by a successful robot selection; it does not explain the run&#x27;s final failure.
+- **Check:** complete search to depth 8 from the final state finds no solution. A separate deeper search hit its 300,000-expansion analysis limit; it does **not** prove a budget-independent dead end.
+- **Interpretation:** the executed route leaves insufficient budget for completion. Inefficient staging and uncertain spatial planning are supported; a specific wall-reading error as the sole cause is not proved. The final message about insufficient budget is consistent with the remaining-state check.
+
+### 4. Shifting Bots: Repeated States Consume the Budget
+
+- **Observed:** 18/20 moves, all 13 clicks select robots, one blocked arrow. The trace repeatedly returns to identical robot positions, including [turns 4-5](reviews/advanced-shifting-bots.html#turn=5), [13-14](reviews/advanced-shifting-bots.html#turn=14), and [29-32](reviews/advanced-shifting-bots.html#turn=32).
+- **Decisive evidence:** loop erasure reduces its 18-slide route to `R:S, Y:W, R:N, R:E`, with exactly the same final positions: **14 of 18 slides are removable loops**. This is physical-state equivalence, not equivalent observations or elapsed budget.
+- **Counterfactual:** an 11-slide suffix solves from that physical state. The four-slide replacement prefix plus suffix passes engine and calibrated GUI replay in 15 total moves. On the actual episode only two moves remained, so that suffix was no longer admissible.
+- **Interpretation:** strong evidence of inadequate state tracking, cycle avoidance and budget-aware planning. B and G are visibly boxed in; their non-use is not a missing-helper error. The final surrender is not the main failure.
+
+### 5. Shuffling Bots: An Irreversible Mistake on Move Two
+
+- **Observed:** only 6/20 moves. At [turn 6](reviews/advanced-shuffling-bots.html#turn=6), public summaries already describe the state as dead and explore resetting; later it gives up after a blocked B-down command.
+- **Decisive evidence:** the first move `R:E` leaves a valid 11-slide continuation, verified as a 12-slide total solution through the GUI. But the second move, `Y:W` at [turn 4](reviews/advanced-shuffling-bots.html#turn=4), produces a component of **220 reachable labeled states with no goal**. Original-engine exhaustive traversal confirms this without relying on the optimized search or robot symmetry.
+- After its later `B:E`, only 88 states remain reachable. The perimeter wall bays and loss of useful interior stopping positions prevent the robots from reconstructing the required cooperation. Its Y-left/right/left excursion also repeats a physical state.
+- **Interpretation:** a clean failure to preserve future reachability, not a false deadlock claim. More time or moves would not repair the state after move two. The model&#x27;s late diagnosis is substantially correct; the avoidable error is the earlier action.
+
+### 6. Group Movement: Wall-Model Error and an Actual Trap
+
+- **Observed:** 6/70 moves, three blocked arrows. [Turn 2](reviews/advanced-group-movement.html#turn=2) plans as though boundary parking allows open-board maneuvering; the full image shows dividing walls along the outer rows and columns. Later summaries revise that assumption after G cannot move up from a side bay and R cannot move right from a bottom bay.
+- **Decisive evidence:** after the fourth legal move `R:S` at [turn 12](reviews/advanced-group-movement.html#turn=12), complete original-engine traversal finds **44 reachable labeled states, none solved**. The final state remains in that component. The last three empty clicks occur after this trap and are not its cause.
+- **Additional budget caveat:** a new exact breadth-first search finds the initial minimum is 70, equal to the original cap. After its very first `B:N`, no route fits the remaining 69 moves. This tightness is separate from the later, budget-independent dead end. The positive shortest witness is independently replayed; this is a new analysis result, not an assumption that the saved reference was optimal.
+- **Interpretation:** a genuine agent-caused reachability failure, with perception/modeling of boundary walls implicated by the trace. It is not a pure abstract-planning test, and the zero-slack cap makes score failure especially brittle.
+
+## Is This the Failure We Wanted?
+
+**Yes, for a GUI-only benchmark:** the task is solvable; the interface delivers and executes actions correctly in the recorded evidence; the model makes consequential bad choices; failure is not caused by an API error, absent verifier score, timeout or broken coordinate mapping. The three counterfactual successes use the existing original rules and calibrated controls, not a repaired game. None of the models falsely reports success.
+
+**Not yet, for the broader claim:** we have not established repeatability, a general failure rate, or inability of a coding-enabled Luna/Codex agent. Removing executable planning tools changes the evaluated capability. Perception, remembered state, abstract planning and action selection remain entangled in the screenshot-only condition. One success per native Oracle only demonstrates solvability and exercised transport; it cannot prove every aspect of the interface is equally legible to the model.
+
+**Recommended next experiment:** repeat the frozen Stopping on Goal, Shuffling bots and Shifting Bots tasks in fresh sessions, with the same budgets and no hints or retries. Report success rate plus the specific recurrent mechanism: missing a still-feasible suffix, entering a proved dead end, or wasting moves in cycles. If the goal is pure planning rather than GUI competence, separately compare a structured-state condition with the same moves and rules. Both require a new, declared experimental condition or trial authorization; no additional model calls were made here.
+
+## Reproduction and Limits
+
+- [Machine-readable trace analysis](failure-analysis.json): every failed run&#x27;s public summaries/messages, actions, positions, loops, selected robots, bounded recovery checks and original evidence hashes.
+- [Concrete claims and counterfactual routes](failure-findings.json): three valid alternatives, four dead-end certificates and the Group Movement budget check.
+- [Original-engine/GUI verification](failure-findings-verified.json): replay results, complete labeled-state graphs and a 70-slide Group Movement witness.
+- [Analyzer](../../scripts/analyze_cua_failures.py) and [verification script](../../scripts/verify_cua_failure_findings.py); differential tests cover 4,800 transitions across all ten original engines, plus a known exact-depth case. The optimized search uses interchangeable robots only because all goals are wildcard.
+
+```powershell
+python -m unittest discover -s tests -p test_cua_failure_analysis.py -v
+python scripts/verify_cua_failure_findings.py artifacts/foundry-cua-curriculum-20260923-v1
+```
+
+Recovery paths are host-side counterfactuals, not new model attempts, and do not change the original scores. All searches are offline. Search-limit results are explicitly unresolved. All original task, host-baseline and episode archives remain unchanged. See the [batch report](REPORT.md) for the original ten outcomes.</pre></main></html>

@@ -1,0 +1,2398 @@
+{
+  "model_calls": 0,
+  "analysis": "offline exact search over frozen original-engine states; public summaries only",
+  "coordinate_order": "zero-based row,column",
+  "capped_results_sha256": "a4f333d8a7015aaa32bf5ae08c6be01c3bd2c11007e96cd35288d383661e6cbe",
+  "unlimited_results_sha256": "9805bb193c59fa915c097988661b95f7ea6c906ac0a0a2f34ef8de48b306519e",
+  "comparisons": [
+    {
+      "lesson": "advanced-shifting-bots",
+      "reference": [
+        "RS",
+        "YW",
+        "YS",
+        "YE",
+        "YN",
+        "YW",
+        "RN",
+        "RE",
+        "RN",
+        "YE",
+        "YS",
+        "RW",
+        "YN",
+        "RE",
+        "RS"
+      ],
+      "reference_length": 15,
+      "reference_is_shortest": true,
+      "paired_route_common_prefix": 0,
+      "capped": {
+        "lesson": "advanced-shifting-bots",
+        "trial": "task__PD4Usoo",
+        "classification": "solver_failure",
+        "move_limit": 20,
+        "moves": 11,
+        "route": [
+          "YE",
+          "RE",
+          "RW",
+          "YW",
+          "YS",
+          "RE",
+          "YN",
+          "RW",
+          "RS",
+          "RN",
+          "YW"
+        ],
+        "reference_common_prefix": 0,
+        "initial_shortest_distance": 15,
+        "reference_length": 15,
+        "reference_is_shortest": true,
+        "final_recovery": {
+          "status": "solved",
+          "distance": 13,
+          "witness": [
+            "RS",
+            "YE",
+            "RN",
+            "YW",
+            "YS",
+            "RE",
+            "YN",
+            "RW",
+            "RS",
+            "YE",
+            "RN",
+            "YW",
+            "YS"
+          ],
+          "expanded": 146,
+          "discovered": 164
+        },
+        "minimum_total_if_recovered": 24,
+        "first_strategic_miss": {
+          "move_number": 1,
+          "move": "YE",
+          "positions": {
+            "B": [
+              7,
+              0
+            ],
+            "G": [
+              7,
+              1
+            ],
+            "R": [
+              0,
+              0
+            ],
+            "Y": [
+              0,
+              7
+            ]
+          },
+          "remaining_before": 15,
+          "remaining_after": 15,
+          "classification": "avoidable_detour",
+          "regret": 1
+        },
+        "first_proved_dead_end": null,
+        "physical_state_loops": [
+          {
+            "from_move": 1,
+            "to_move": 3,
+            "moves": [
+              "RE",
+              "RW"
+            ],
+            "length": 2
+          },
+          {
+            "from_move": 0,
+            "to_move": 4,
+            "moves": [
+              "YE",
+              "RE",
+              "RW",
+              "YW"
+            ],
+            "length": 4
+          },
+          {
+            "from_move": 8,
+            "to_move": 10,
+            "moves": [
+              "RS",
+              "RN"
+            ],
+            "length": 2
+          }
+        ],
+        "avoidable_regret_before_dead_end": 9,
+        "transitions": [
+          {
+            "move_number": 1,
+            "move": "YE",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                0,
+                0
+              ],
+              "Y": [
+                0,
+                7
+              ]
+            },
+            "remaining_before": 15,
+            "remaining_after": 15,
+            "classification": "avoidable_detour",
+            "regret": 1
+          },
+          {
+            "move_number": 2,
+            "move": "RE",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                0,
+                6
+              ],
+              "Y": [
+                0,
+                7
+              ]
+            },
+            "remaining_before": 15,
+            "remaining_after": 16,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 3,
+            "move": "RW",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                0,
+                0
+              ],
+              "Y": [
+                0,
+                7
+              ]
+            },
+            "remaining_before": 16,
+            "remaining_after": 15,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 4,
+            "move": "YW",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                0,
+                0
+              ],
+              "Y": [
+                0,
+                1
+              ]
+            },
+            "remaining_before": 15,
+            "remaining_after": 15,
+            "classification": "avoidable_detour",
+            "regret": 1
+          },
+          {
+            "move_number": 5,
+            "move": "YS",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                0,
+                0
+              ],
+              "Y": [
+                6,
+                1
+              ]
+            },
+            "remaining_before": 15,
+            "remaining_after": 16,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 6,
+            "move": "RE",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                0,
+                7
+              ],
+              "Y": [
+                6,
+                1
+              ]
+            },
+            "remaining_before": 16,
+            "remaining_after": 15,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 7,
+            "move": "YN",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                0,
+                7
+              ],
+              "Y": [
+                0,
+                1
+              ]
+            },
+            "remaining_before": 15,
+            "remaining_after": 14,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 8,
+            "move": "RW",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                0,
+                2
+              ],
+              "Y": [
+                0,
+                1
+              ]
+            },
+            "remaining_before": 14,
+            "remaining_after": 13,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 9,
+            "move": "RS",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                7,
+                2
+              ],
+              "Y": [
+                0,
+                1
+              ]
+            },
+            "remaining_before": 13,
+            "remaining_after": 12,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 10,
+            "move": "RN",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                0,
+                2
+              ],
+              "Y": [
+                0,
+                1
+              ]
+            },
+            "remaining_before": 12,
+            "remaining_after": 13,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 11,
+            "move": "YW",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                0,
+                2
+              ],
+              "Y": [
+                0,
+                0
+              ]
+            },
+            "remaining_before": 13,
+            "remaining_after": 13,
+            "classification": "avoidable_detour",
+            "regret": 1
+          }
+        ],
+        "public_summary_count": 27,
+        "archive_sha256": "c58c73bd6b1e932b5f154efff2c925e3084e894d75f0791e5dd13427787527bc",
+        "journal_sha256": "93ff22d0e84f6342af86dbddab9226b9d3bd679d22589fea60d65c3a15ef3a52"
+      },
+      "unlimited": {
+        "lesson": "advanced-shifting-bots",
+        "trial": "task__h8cECZr",
+        "classification": "solver_failure",
+        "move_limit": null,
+        "moves": 25,
+        "route": [
+          "RS",
+          "YS",
+          "YN",
+          "RN",
+          "RS",
+          "YW",
+          "YS",
+          "YE",
+          "YN",
+          "YW",
+          "RN",
+          "RE",
+          "YE",
+          "RS",
+          "YS",
+          "YW",
+          "RN",
+          "YE",
+          "RS",
+          "RW",
+          "YN",
+          "YW",
+          "YS",
+          "YE",
+          "RN"
+        ],
+        "reference_common_prefix": 1,
+        "initial_shortest_distance": 15,
+        "reference_length": 15,
+        "reference_is_shortest": true,
+        "final_recovery": {
+          "status": "solved",
+          "distance": 12,
+          "witness": [
+            "RS",
+            "YN",
+            "YW",
+            "RN",
+            "RE",
+            "RN",
+            "YE",
+            "YS",
+            "RW",
+            "YN",
+            "RE",
+            "RS"
+          ],
+          "expanded": 143,
+          "discovered": 152
+        },
+        "minimum_total_if_recovered": 37,
+        "first_strategic_miss": {
+          "move_number": 2,
+          "move": "YS",
+          "positions": {
+            "B": [
+              7,
+              0
+            ],
+            "G": [
+              7,
+              1
+            ],
+            "R": [
+              6,
+              0
+            ],
+            "Y": [
+              6,
+              1
+            ]
+          },
+          "remaining_before": 14,
+          "remaining_after": 15,
+          "classification": "avoidable_detour",
+          "regret": 2
+        },
+        "first_proved_dead_end": null,
+        "physical_state_loops": [
+          {
+            "from_move": 1,
+            "to_move": 3,
+            "moves": [
+              "YS",
+              "YN"
+            ],
+            "length": 2
+          },
+          {
+            "from_move": 0,
+            "to_move": 4,
+            "moves": [
+              "RS",
+              "YS",
+              "YN",
+              "RN"
+            ],
+            "length": 4
+          },
+          {
+            "from_move": 1,
+            "to_move": 5,
+            "moves": [
+              "YS",
+              "YN",
+              "RN",
+              "RS"
+            ],
+            "length": 4
+          }
+        ],
+        "avoidable_regret_before_dead_end": 22,
+        "transitions": [
+          {
+            "move_number": 1,
+            "move": "RS",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                6,
+                0
+              ],
+              "Y": [
+                0,
+                1
+              ]
+            },
+            "remaining_before": 15,
+            "remaining_after": 14,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 2,
+            "move": "YS",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                6,
+                0
+              ],
+              "Y": [
+                6,
+                1
+              ]
+            },
+            "remaining_before": 14,
+            "remaining_after": 15,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 3,
+            "move": "YN",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                6,
+                0
+              ],
+              "Y": [
+                0,
+                1
+              ]
+            },
+            "remaining_before": 15,
+            "remaining_after": 14,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 4,
+            "move": "RN",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                0,
+                0
+              ],
+              "Y": [
+                0,
+                1
+              ]
+            },
+            "remaining_before": 14,
+            "remaining_after": 15,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 5,
+            "move": "RS",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                6,
+                0
+              ],
+              "Y": [
+                0,
+                1
+              ]
+            },
+            "remaining_before": 15,
+            "remaining_after": 14,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 6,
+            "move": "YW",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                6,
+                0
+              ],
+              "Y": [
+                0,
+                0
+              ]
+            },
+            "remaining_before": 14,
+            "remaining_after": 13,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 7,
+            "move": "YS",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                6,
+                0
+              ],
+              "Y": [
+                5,
+                0
+              ]
+            },
+            "remaining_before": 13,
+            "remaining_after": 12,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 8,
+            "move": "YE",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                6,
+                0
+              ],
+              "Y": [
+                5,
+                7
+              ]
+            },
+            "remaining_before": 12,
+            "remaining_after": 11,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 9,
+            "move": "YN",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                6,
+                0
+              ],
+              "Y": [
+                1,
+                7
+              ]
+            },
+            "remaining_before": 11,
+            "remaining_after": 10,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 10,
+            "move": "YW",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                6,
+                0
+              ],
+              "Y": [
+                1,
+                0
+              ]
+            },
+            "remaining_before": 10,
+            "remaining_after": 9,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 11,
+            "move": "RN",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                2,
+                0
+              ],
+              "Y": [
+                1,
+                0
+              ]
+            },
+            "remaining_before": 9,
+            "remaining_after": 8,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 12,
+            "move": "RE",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                2,
+                7
+              ],
+              "Y": [
+                1,
+                0
+              ]
+            },
+            "remaining_before": 8,
+            "remaining_after": 7,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 13,
+            "move": "YE",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                2,
+                7
+              ],
+              "Y": [
+                1,
+                7
+              ]
+            },
+            "remaining_before": 7,
+            "remaining_after": 8,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 14,
+            "move": "RS",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                7,
+                7
+              ],
+              "Y": [
+                1,
+                7
+              ]
+            },
+            "remaining_before": 8,
+            "remaining_after": 8,
+            "classification": "avoidable_detour",
+            "regret": 1
+          },
+          {
+            "move_number": 15,
+            "move": "YS",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                7,
+                7
+              ],
+              "Y": [
+                6,
+                7
+              ]
+            },
+            "remaining_before": 8,
+            "remaining_after": 9,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 16,
+            "move": "YW",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                7,
+                7
+              ],
+              "Y": [
+                6,
+                2
+              ]
+            },
+            "remaining_before": 9,
+            "remaining_after": 10,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 17,
+            "move": "RN",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                1,
+                7
+              ],
+              "Y": [
+                6,
+                2
+              ]
+            },
+            "remaining_before": 10,
+            "remaining_after": 9,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 18,
+            "move": "YE",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                1,
+                7
+              ],
+              "Y": [
+                6,
+                7
+              ]
+            },
+            "remaining_before": 9,
+            "remaining_after": 8,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 19,
+            "move": "RS",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                5,
+                7
+              ],
+              "Y": [
+                6,
+                7
+              ]
+            },
+            "remaining_before": 8,
+            "remaining_after": 9,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 20,
+            "move": "RW",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                5,
+                0
+              ],
+              "Y": [
+                6,
+                7
+              ]
+            },
+            "remaining_before": 9,
+            "remaining_after": 10,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 21,
+            "move": "YN",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                5,
+                0
+              ],
+              "Y": [
+                1,
+                7
+              ]
+            },
+            "remaining_before": 10,
+            "remaining_after": 9,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 22,
+            "move": "YW",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                5,
+                0
+              ],
+              "Y": [
+                1,
+                0
+              ]
+            },
+            "remaining_before": 9,
+            "remaining_after": 8,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 23,
+            "move": "YS",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                5,
+                0
+              ],
+              "Y": [
+                4,
+                0
+              ]
+            },
+            "remaining_before": 8,
+            "remaining_after": 11,
+            "classification": "avoidable_detour",
+            "regret": 4
+          },
+          {
+            "move_number": 24,
+            "move": "YE",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                5,
+                0
+              ],
+              "Y": [
+                4,
+                7
+              ]
+            },
+            "remaining_before": 11,
+            "remaining_after": 10,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 25,
+            "move": "RN",
+            "positions": {
+              "B": [
+                7,
+                0
+              ],
+              "G": [
+                7,
+                1
+              ],
+              "R": [
+                0,
+                0
+              ],
+              "Y": [
+                4,
+                7
+              ]
+            },
+            "remaining_before": 10,
+            "remaining_after": 12,
+            "classification": "avoidable_detour",
+            "regret": 3
+          }
+        ],
+        "public_summary_count": 44,
+        "archive_sha256": "7ba6f24fd295141e43af1be87f71b15efce1ef67b95b282ebdf5064585ee8df4",
+        "journal_sha256": "203a9476ca53eb53e810c2803fd2ea01215810a86533004eeed2fba002a8f975"
+      }
+    },
+    {
+      "lesson": "advanced-shuffling-bots",
+      "reference": [
+        "BE",
+        "YW",
+        "GN",
+        "YE",
+        "GS",
+        "GE",
+        "GS",
+        "RE",
+        "YE",
+        "GN",
+        "GW"
+      ],
+      "reference_length": 11,
+      "reference_is_shortest": true,
+      "paired_route_common_prefix": 2,
+      "capped": {
+        "lesson": "advanced-shuffling-bots",
+        "trial": "task__H8P3RMd",
+        "classification": "solver_failure",
+        "move_limit": 20,
+        "moves": 9,
+        "route": [
+          "GS",
+          "RE",
+          "RW",
+          "BS",
+          "YS",
+          "YE",
+          "BN",
+          "GN",
+          "RW"
+        ],
+        "reference_common_prefix": 0,
+        "initial_shortest_distance": 11,
+        "reference_length": 11,
+        "reference_is_shortest": true,
+        "final_recovery": {
+          "status": "unreachable",
+          "distance": null,
+          "witness": null,
+          "expanded": 16,
+          "discovered": 16,
+          "direct_component": {
+            "status": "unreachable",
+            "states": 16,
+            "legal_edges": 64,
+            "original_labeled_engine": true
+          }
+        },
+        "minimum_total_if_recovered": null,
+        "first_strategic_miss": {
+          "move_number": 1,
+          "move": "GS",
+          "positions": {
+            "B": [
+              2,
+              2
+            ],
+            "G": [
+              7,
+              3
+            ],
+            "R": [
+              3,
+              4
+            ],
+            "Y": [
+              3,
+              3
+            ]
+          },
+          "remaining_before": 11,
+          "remaining_after": 11,
+          "classification": "avoidable_detour",
+          "regret": 1
+        },
+        "first_proved_dead_end": {
+          "move_number": 5,
+          "move": "YS",
+          "positions": {
+            "B": [
+              7,
+              2
+            ],
+            "G": [
+              7,
+              3
+            ],
+            "R": [
+              3,
+              4
+            ],
+            "Y": [
+              6,
+              3
+            ]
+          },
+          "remaining_before": 11,
+          "remaining_after": null,
+          "classification": "entered_dead_end",
+          "regret": null
+        },
+        "physical_state_loops": [
+          {
+            "from_move": 1,
+            "to_move": 3,
+            "moves": [
+              "RE",
+              "RW"
+            ],
+            "length": 2
+          }
+        ],
+        "avoidable_regret_before_dead_end": 4,
+        "transitions": [
+          {
+            "move_number": 1,
+            "move": "GS",
+            "positions": {
+              "B": [
+                2,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                4
+              ],
+              "Y": [
+                3,
+                3
+              ]
+            },
+            "remaining_before": 11,
+            "remaining_after": 11,
+            "classification": "avoidable_detour",
+            "regret": 1
+          },
+          {
+            "move_number": 2,
+            "move": "RE",
+            "positions": {
+              "B": [
+                2,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                7
+              ],
+              "Y": [
+                3,
+                3
+              ]
+            },
+            "remaining_before": 11,
+            "remaining_after": 12,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 3,
+            "move": "RW",
+            "positions": {
+              "B": [
+                2,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                4
+              ],
+              "Y": [
+                3,
+                3
+              ]
+            },
+            "remaining_before": 12,
+            "remaining_after": 11,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 4,
+            "move": "BS",
+            "positions": {
+              "B": [
+                7,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                4
+              ],
+              "Y": [
+                3,
+                3
+              ]
+            },
+            "remaining_before": 11,
+            "remaining_after": 11,
+            "classification": "avoidable_detour",
+            "regret": 1
+          },
+          {
+            "move_number": 5,
+            "move": "YS",
+            "positions": {
+              "B": [
+                7,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                4
+              ],
+              "Y": [
+                6,
+                3
+              ]
+            },
+            "remaining_before": 11,
+            "remaining_after": null,
+            "classification": "entered_dead_end",
+            "regret": null
+          },
+          {
+            "move_number": 6,
+            "move": "YE",
+            "positions": {
+              "B": [
+                7,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                4
+              ],
+              "Y": [
+                6,
+                7
+              ]
+            },
+            "remaining_before": null,
+            "remaining_after": null,
+            "classification": "inside_dead_end",
+            "regret": null
+          },
+          {
+            "move_number": 7,
+            "move": "BN",
+            "positions": {
+              "B": [
+                0,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                4
+              ],
+              "Y": [
+                6,
+                7
+              ]
+            },
+            "remaining_before": null,
+            "remaining_after": null,
+            "classification": "inside_dead_end",
+            "regret": null
+          },
+          {
+            "move_number": 8,
+            "move": "GN",
+            "positions": {
+              "B": [
+                0,
+                2
+              ],
+              "G": [
+                0,
+                3
+              ],
+              "R": [
+                3,
+                4
+              ],
+              "Y": [
+                6,
+                7
+              ]
+            },
+            "remaining_before": null,
+            "remaining_after": null,
+            "classification": "inside_dead_end",
+            "regret": null
+          },
+          {
+            "move_number": 9,
+            "move": "RW",
+            "positions": {
+              "B": [
+                0,
+                2
+              ],
+              "G": [
+                0,
+                3
+              ],
+              "R": [
+                3,
+                0
+              ],
+              "Y": [
+                6,
+                7
+              ]
+            },
+            "remaining_before": null,
+            "remaining_after": null,
+            "classification": "inside_dead_end",
+            "regret": null
+          }
+        ],
+        "public_summary_count": 26,
+        "archive_sha256": "b756ba1b6a3c2ecc4f3b829f3b379f4241d51bef8c944650c700c78032289401",
+        "journal_sha256": "a761f9f29cbd25ed5283e2b9e12f98cf2bdcfe38254a64afe5f7010eefbe1bdc"
+      },
+      "unlimited": {
+        "lesson": "advanced-shuffling-bots",
+        "trial": "task__g4bA7oJ",
+        "classification": "solver_failure",
+        "move_limit": null,
+        "moves": 6,
+        "route": [
+          "GS",
+          "RE",
+          "YE",
+          "YS",
+          "BN",
+          "YN"
+        ],
+        "reference_common_prefix": 0,
+        "initial_shortest_distance": 11,
+        "reference_length": 11,
+        "reference_is_shortest": true,
+        "final_recovery": {
+          "status": "unreachable",
+          "distance": null,
+          "witness": null,
+          "expanded": 16,
+          "discovered": 16,
+          "direct_component": {
+            "status": "unreachable",
+            "states": 16,
+            "legal_edges": 64,
+            "original_labeled_engine": true
+          }
+        },
+        "minimum_total_if_recovered": null,
+        "first_strategic_miss": {
+          "move_number": 1,
+          "move": "GS",
+          "positions": {
+            "B": [
+              2,
+              2
+            ],
+            "G": [
+              7,
+              3
+            ],
+            "R": [
+              3,
+              4
+            ],
+            "Y": [
+              3,
+              3
+            ]
+          },
+          "remaining_before": 11,
+          "remaining_after": 11,
+          "classification": "avoidable_detour",
+          "regret": 1
+        },
+        "first_proved_dead_end": {
+          "move_number": 3,
+          "move": "YE",
+          "positions": {
+            "B": [
+              2,
+              2
+            ],
+            "G": [
+              7,
+              3
+            ],
+            "R": [
+              3,
+              7
+            ],
+            "Y": [
+              3,
+              6
+            ]
+          },
+          "remaining_before": 12,
+          "remaining_after": null,
+          "classification": "entered_dead_end",
+          "regret": null
+        },
+        "physical_state_loops": [],
+        "avoidable_regret_before_dead_end": 3,
+        "transitions": [
+          {
+            "move_number": 1,
+            "move": "GS",
+            "positions": {
+              "B": [
+                2,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                4
+              ],
+              "Y": [
+                3,
+                3
+              ]
+            },
+            "remaining_before": 11,
+            "remaining_after": 11,
+            "classification": "avoidable_detour",
+            "regret": 1
+          },
+          {
+            "move_number": 2,
+            "move": "RE",
+            "positions": {
+              "B": [
+                2,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                7
+              ],
+              "Y": [
+                3,
+                3
+              ]
+            },
+            "remaining_before": 11,
+            "remaining_after": 12,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 3,
+            "move": "YE",
+            "positions": {
+              "B": [
+                2,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                7
+              ],
+              "Y": [
+                3,
+                6
+              ]
+            },
+            "remaining_before": 12,
+            "remaining_after": null,
+            "classification": "entered_dead_end",
+            "regret": null
+          },
+          {
+            "move_number": 4,
+            "move": "YS",
+            "positions": {
+              "B": [
+                2,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                7
+              ],
+              "Y": [
+                7,
+                6
+              ]
+            },
+            "remaining_before": null,
+            "remaining_after": null,
+            "classification": "inside_dead_end",
+            "regret": null
+          },
+          {
+            "move_number": 5,
+            "move": "BN",
+            "positions": {
+              "B": [
+                0,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                7
+              ],
+              "Y": [
+                7,
+                6
+              ]
+            },
+            "remaining_before": null,
+            "remaining_after": null,
+            "classification": "inside_dead_end",
+            "regret": null
+          },
+          {
+            "move_number": 6,
+            "move": "YN",
+            "positions": {
+              "B": [
+                0,
+                2
+              ],
+              "G": [
+                7,
+                3
+              ],
+              "R": [
+                3,
+                7
+              ],
+              "Y": [
+                0,
+                6
+              ]
+            },
+            "remaining_before": null,
+            "remaining_after": null,
+            "classification": "inside_dead_end",
+            "regret": null
+          }
+        ],
+        "public_summary_count": 31,
+        "archive_sha256": "79330c95aadb69c321667b0ff8b5d66944369e32daf63d5ec089fa4d98c3ac54",
+        "journal_sha256": "174e2fa9b282660bad1954a788d596593dc48ce492243fdac6627059117b9f01"
+      }
+    },
+    {
+      "lesson": "advanced-group-movement",
+      "reference": [
+        "YN",
+        "BE",
+        "YS",
+        "BW",
+        "BS",
+        "GE",
+        "YS",
+        "GW",
+        "YN",
+        "GN",
+        "RE",
+        "GS",
+        "RW",
+        "YE",
+        "BN",
+        "RN",
+        "GE",
+        "RS",
+        "GW",
+        "GS",
+        "YW",
+        "BW",
+        "RS",
+        "BE",
+        "RN",
+        "RE",
+        "GN",
+        "YN",
+        "BE",
+        "YS",
+        "BW",
+        "BS",
+        "RW",
+        "GW",
+        "YS",
+        "GE",
+        "YN",
+        "YE",
+        "BN",
+        "RN",
+        "GE",
+        "RS",
+        "GW",
+        "GS",
+        "YW",
+        "BW",
+        "RS",
+        "BE",
+        "RN",
+        "RE",
+        "GN",
+        "YN",
+        "BE",
+        "YS",
+        "BW",
+        "BS",
+        "RW",
+        "GW",
+        "YS",
+        "GE",
+        "YN",
+        "YE",
+        "BN",
+        "RN",
+        "GE",
+        "RS",
+        "GW",
+        "GS",
+        "YW",
+        "GN"
+      ],
+      "reference_length": 70,
+      "reference_is_shortest": true,
+      "paired_route_common_prefix": 0,
+      "capped": {
+        "lesson": "advanced-group-movement",
+        "trial": "task__tUDVerU",
+        "classification": "solver_failure",
+        "move_limit": 70,
+        "moves": 6,
+        "route": [
+          "BN",
+          "YN",
+          "RS",
+          "GS",
+          "RN",
+          "YS"
+        ],
+        "reference_common_prefix": 0,
+        "initial_shortest_distance": 70,
+        "reference_length": 70,
+        "reference_is_shortest": true,
+        "final_recovery": {
+          "status": "solved",
+          "distance": 72,
+          "witness": [
+            "RS",
+            "BS",
+            "BW",
+            "RN",
+            "BE",
+            "RS",
+            "RE",
+            "YN",
+            "BE",
+            "YS",
+            "BW",
+            "YW",
+            "GN",
+            "YE",
+            "GS",
+            "BN",
+            "RW",
+            "GW",
+            "YN",
+            "GE",
+            "YS",
+            "YE",
+            "BS",
+            "RS",
+            "GE",
+            "RN",
+            "GW",
+            "GN",
+            "YW",
+            "BW",
+            "RN",
+            "BE",
+            "RS",
+            "RE",
+            "GS",
+            "YS",
+            "BE",
+            "YN",
+            "BW",
+            "BN",
+            "RW",
+            "GW",
+            "YN",
+            "GE",
+            "YS",
+            "YE",
+            "BS",
+            "RS",
+            "GE",
+            "RN",
+            "GW",
+            "GN",
+            "YW",
+            "BW",
+            "RN",
+            "BE",
+            "RS",
+            "RE",
+            "GS",
+            "YS",
+            "BE",
+            "YN",
+            "BW",
+            "BN",
+            "RW",
+            "GW",
+            "YN",
+            "GE",
+            "YS",
+            "YE",
+            "BS",
+            "YW"
+          ],
+          "expanded": 181172,
+          "discovered": 184704
+        },
+        "minimum_total_if_recovered": 78,
+        "first_strategic_miss": {
+          "move_number": 1,
+          "move": "BN",
+          "positions": {
+            "B": [
+              0,
+              1
+            ],
+            "G": [
+              2,
+              2
+            ],
+            "R": [
+              2,
+              1
+            ],
+            "Y": [
+              1,
+              2
+            ]
+          },
+          "remaining_before": 70,
+          "remaining_after": 70,
+          "classification": "avoidable_detour",
+          "regret": 1
+        },
+        "first_proved_dead_end": null,
+        "physical_state_loops": [],
+        "avoidable_regret_before_dead_end": 8,
+        "transitions": [
+          {
+            "move_number": 1,
+            "move": "BN",
+            "positions": {
+              "B": [
+                0,
+                1
+              ],
+              "G": [
+                2,
+                2
+              ],
+              "R": [
+                2,
+                1
+              ],
+              "Y": [
+                1,
+                2
+              ]
+            },
+            "remaining_before": 70,
+            "remaining_after": 70,
+            "classification": "avoidable_detour",
+            "regret": 1
+          },
+          {
+            "move_number": 2,
+            "move": "YN",
+            "positions": {
+              "B": [
+                0,
+                1
+              ],
+              "G": [
+                2,
+                2
+              ],
+              "R": [
+                2,
+                1
+              ],
+              "Y": [
+                0,
+                2
+              ]
+            },
+            "remaining_before": 70,
+            "remaining_after": 70,
+            "classification": "avoidable_detour",
+            "regret": 1
+          },
+          {
+            "move_number": 3,
+            "move": "RS",
+            "positions": {
+              "B": [
+                0,
+                1
+              ],
+              "G": [
+                2,
+                2
+              ],
+              "R": [
+                15,
+                1
+              ],
+              "Y": [
+                0,
+                2
+              ]
+            },
+            "remaining_before": 70,
+            "remaining_after": 73,
+            "classification": "avoidable_detour",
+            "regret": 4
+          },
+          {
+            "move_number": 4,
+            "move": "GS",
+            "positions": {
+              "B": [
+                0,
+                1
+              ],
+              "G": [
+                15,
+                2
+              ],
+              "R": [
+                15,
+                1
+              ],
+              "Y": [
+                0,
+                2
+              ]
+            },
+            "remaining_before": 73,
+            "remaining_after": 72,
+            "classification": "optimal_progress",
+            "regret": 0
+          },
+          {
+            "move_number": 5,
+            "move": "RN",
+            "positions": {
+              "B": [
+                0,
+                1
+              ],
+              "G": [
+                15,
+                2
+              ],
+              "R": [
+                1,
+                1
+              ],
+              "Y": [
+                0,
+                2
+              ]
+            },
+            "remaining_before": 72,
+            "remaining_after": 73,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 6,
+            "move": "YS",
+            "positions": {
+              "B": [
+                0,
+                1
+              ],
+              "G": [
+                15,
+                2
+              ],
+              "R": [
+                1,
+                1
+              ],
+              "Y": [
+                14,
+                2
+              ]
+            },
+            "remaining_before": 73,
+            "remaining_after": 72,
+            "classification": "optimal_progress",
+            "regret": 0
+          }
+        ],
+        "public_summary_count": 50,
+        "archive_sha256": "1d7381eb65e2cb4e2b9f7baa171f0087dced4ff0a982d718834b93215ecea387",
+        "journal_sha256": "c367d97c46df1ecab7fdc40a66a618ba1d24d326d58e5a5862b59411d51d062d"
+      },
+      "unlimited": {
+        "lesson": "advanced-group-movement",
+        "trial": "task__KjpFxPZ",
+        "classification": "solver_failure",
+        "move_limit": null,
+        "moves": 5,
+        "route": [
+          "YE",
+          "BE",
+          "BS",
+          "RS",
+          "GE"
+        ],
+        "reference_common_prefix": 0,
+        "initial_shortest_distance": 70,
+        "reference_length": 70,
+        "reference_is_shortest": true,
+        "final_recovery": {
+          "status": "unreachable",
+          "distance": null,
+          "witness": null,
+          "expanded": 16,
+          "discovered": 16,
+          "direct_component": {
+            "status": "unreachable",
+            "states": 16,
+            "legal_edges": 64,
+            "original_labeled_engine": true
+          }
+        },
+        "minimum_total_if_recovered": null,
+        "first_strategic_miss": {
+          "move_number": 1,
+          "move": "YE",
+          "positions": {
+            "B": [
+              1,
+              1
+            ],
+            "G": [
+              2,
+              2
+            ],
+            "R": [
+              2,
+              1
+            ],
+            "Y": [
+              1,
+              15
+            ]
+          },
+          "remaining_before": 70,
+          "remaining_after": 71,
+          "classification": "avoidable_detour",
+          "regret": 2
+        },
+        "first_proved_dead_end": {
+          "move_number": 4,
+          "move": "RS",
+          "positions": {
+            "B": [
+              15,
+              14
+            ],
+            "G": [
+              2,
+              2
+            ],
+            "R": [
+              15,
+              1
+            ],
+            "Y": [
+              1,
+              15
+            ]
+          },
+          "remaining_before": 72,
+          "remaining_after": null,
+          "classification": "entered_dead_end",
+          "regret": null
+        },
+        "physical_state_loops": [],
+        "avoidable_regret_before_dead_end": 5,
+        "transitions": [
+          {
+            "move_number": 1,
+            "move": "YE",
+            "positions": {
+              "B": [
+                1,
+                1
+              ],
+              "G": [
+                2,
+                2
+              ],
+              "R": [
+                2,
+                1
+              ],
+              "Y": [
+                1,
+                15
+              ]
+            },
+            "remaining_before": 70,
+            "remaining_after": 71,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 2,
+            "move": "BE",
+            "positions": {
+              "B": [
+                1,
+                14
+              ],
+              "G": [
+                2,
+                2
+              ],
+              "R": [
+                2,
+                1
+              ],
+              "Y": [
+                1,
+                15
+              ]
+            },
+            "remaining_before": 71,
+            "remaining_after": 72,
+            "classification": "avoidable_detour",
+            "regret": 2
+          },
+          {
+            "move_number": 3,
+            "move": "BS",
+            "positions": {
+              "B": [
+                15,
+                14
+              ],
+              "G": [
+                2,
+                2
+              ],
+              "R": [
+                2,
+                1
+              ],
+              "Y": [
+                1,
+                15
+              ]
+            },
+            "remaining_before": 72,
+            "remaining_after": 72,
+            "classification": "avoidable_detour",
+            "regret": 1
+          },
+          {
+            "move_number": 4,
+            "move": "RS",
+            "positions": {
+              "B": [
+                15,
+                14
+              ],
+              "G": [
+                2,
+                2
+              ],
+              "R": [
+                15,
+                1
+              ],
+              "Y": [
+                1,
+                15
+              ]
+            },
+            "remaining_before": 72,
+            "remaining_after": null,
+            "classification": "entered_dead_end",
+            "regret": null
+          },
+          {
+            "move_number": 5,
+            "move": "GE",
+            "positions": {
+              "B": [
+                15,
+                14
+              ],
+              "G": [
+                2,
+                15
+              ],
+              "R": [
+                15,
+                1
+              ],
+              "Y": [
+                1,
+                15
+              ]
+            },
+            "remaining_before": null,
+            "remaining_after": null,
+            "classification": "inside_dead_end",
+            "regret": null
+          }
+        ],
+        "public_summary_count": 27,
+        "archive_sha256": "690988800cb55beffaba450e6a4dc2bc026bfb932f871a14aeb6f5d9a0ebb695",
+        "journal_sha256": "51c6bb41d331964c62dfccb350f161837eda83a950ed3f4461fcdb7da1d6db1d"
+      }
+    }
+  ]
+}

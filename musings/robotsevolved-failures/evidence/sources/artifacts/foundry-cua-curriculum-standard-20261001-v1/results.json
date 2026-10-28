@@ -1,0 +1,529 @@
+{
+  "completed": 10,
+  "planned": 10,
+  "clean_successes": 5,
+  "clean_failures": 5,
+  "inconclusive": 0,
+  "trials": [
+    {
+      "trial": "task__aEPC3nj",
+      "fixture_only": false,
+      "classification": "solver_success",
+      "exception": null,
+      "reward": {
+        "overall": 1.0
+      },
+      "replay": {
+        "overall": 1,
+        "actions": 5,
+        "inputs": 7,
+        "episode": "9d395cb3b6e44389bba0f59cd9b4707a",
+        "last_sequence": 7,
+        "last_sha256": "81a9b13a0573d573db3b935e4e6139a1254965e474d83fc51518dd9acb406fd3",
+        "journal_sha256": "48e58df92d51394622b0b67b2bcae3822eca89ed5b5035d5351aa211f6ef1be3"
+      },
+      "timing": {
+        "session": "c78c2cbc2eb0467db844d30cd6145a90",
+        "api_calls": 7,
+        "api_wait_seconds": 71.67000000062399,
+        "gui_calls": 7,
+        "gui_seconds": 10.252999999327585,
+        "rejected_tools": 0,
+        "input_tokens": 40995,
+        "output_tokens": 3828,
+        "cached_tokens": 8387,
+        "frames": 7,
+        "elapsed_seconds": 81.93800000008196
+      },
+      "verified_frames": 7,
+      "max_images_per_request": 4,
+      "model_inference_calls": 7,
+      "rejected_tools": 0,
+      "archive_files": 30,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "876191cf34c5ec523326832e030e2fe759a2b868e398075bfb3f995956bbc668",
+      "lesson": "beginner-moving",
+      "request_history_verified": true,
+      "lesson_name": "Moving",
+      "section": "beginner",
+      "source_id": 13,
+      "max_moves": 20,
+      "source_parity": true,
+      "agent_seconds": 82.934961,
+      "agent_timing": {
+        "started_at": "2026-10-01T12:38:33.475217Z",
+        "finished_at": "2026-10-01T12:39:56.410178Z"
+      },
+      "native_result_sha256": "4ee87f270093197373b97431d93b7b551d4350cf80cc6a77467f4d2f83101530",
+      "final_status": "Solved"
+    },
+    {
+      "trial": "task__REbGVFt",
+      "fixture_only": false,
+      "classification": "solver_success",
+      "exception": null,
+      "reward": {
+        "overall": 1.0
+      },
+      "replay": {
+        "overall": 1,
+        "actions": 5,
+        "inputs": 8,
+        "episode": "3d5bf64585cd4eb28a0d614ab11435e5",
+        "last_sequence": 8,
+        "last_sha256": "0518ea4134c644ce066b4347df98eb876fa5c5e992796ae0f8a083ada33373f9",
+        "journal_sha256": "7d7ca5859c0fc962721b5865ef78531efe8774a0a30eb1c26b238f96c9fa9441"
+      },
+      "timing": {
+        "session": "8a1addf77c484aa5998e348ec9c89774",
+        "api_calls": 8,
+        "api_wait_seconds": 58.74899999983609,
+        "gui_calls": 8,
+        "gui_seconds": 11.188000000081956,
+        "rejected_tools": 0,
+        "input_tokens": 42787,
+        "output_tokens": 2075,
+        "cached_tokens": 11012,
+        "frames": 8,
+        "elapsed_seconds": 69.96899999980815
+      },
+      "verified_frames": 8,
+      "max_images_per_request": 4,
+      "model_inference_calls": 8,
+      "rejected_tools": 0,
+      "archive_files": 32,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "392302b34f929d7dc5037b563a01c06ead40a5e49977f8b052eaac1b6658f920",
+      "lesson": "beginner-stacking",
+      "request_history_verified": true,
+      "lesson_name": "Stacking",
+      "section": "beginner",
+      "source_id": 12,
+      "max_moves": 20,
+      "source_parity": true,
+      "agent_seconds": 70.833018,
+      "agent_timing": {
+        "started_at": "2026-10-01T12:40:30.378899Z",
+        "finished_at": "2026-10-01T12:41:41.211917Z"
+      },
+      "native_result_sha256": "9038be3ffd36f00a19ad689af5c57734586b6c6a965ff7fcb5b7687881f9b074",
+      "final_status": "Solved"
+    },
+    {
+      "trial": "task__sCczXSh",
+      "fixture_only": false,
+      "classification": "solver_success",
+      "exception": null,
+      "reward": {
+        "overall": 1.0
+      },
+      "replay": {
+        "overall": 1,
+        "actions": 9,
+        "inputs": 15,
+        "episode": "9a062fdf41ee4a0991ebf585eb15858c",
+        "last_sequence": 15,
+        "last_sha256": "9b59087220b4366a628dcc5c90b6970a67e15400da6af17514156de7db499757",
+        "journal_sha256": "91a5c2c49090058427d106044b88dd77be10deb9c2be5268da00ff1401418d71"
+      },
+      "timing": {
+        "session": "832f43db58fe45069d6f56ca44fe095b",
+        "api_calls": 15,
+        "api_wait_seconds": 93.2179999994114,
+        "gui_calls": 15,
+        "gui_seconds": 20.313000000547618,
+        "rejected_tools": 0,
+        "input_tokens": 102554,
+        "output_tokens": 3255,
+        "cached_tokens": 11512,
+        "frames": 15,
+        "elapsed_seconds": 113.54699999978766
+      },
+      "verified_frames": 15,
+      "max_images_per_request": 4,
+      "model_inference_calls": 15,
+      "rejected_tools": 0,
+      "archive_files": 46,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "e6bdfbbb9f34e1f499e388d6639fd937933559ddd3ad08c97dad4f629597643d",
+      "lesson": "beginner-stacking-2",
+      "request_history_verified": true,
+      "lesson_name": "Stacking 2",
+      "section": "beginner",
+      "source_id": 31,
+      "max_moves": 20,
+      "source_parity": true,
+      "agent_seconds": 114.517036,
+      "agent_timing": {
+        "started_at": "2026-10-01T12:42:15.913417Z",
+        "finished_at": "2026-10-01T12:44:10.430453Z"
+      },
+      "native_result_sha256": "8cf369ddf321c1609077c07636b3e6e889acd7da602a1b81d86f30c8020fc2be",
+      "final_status": "Solved"
+    },
+    {
+      "trial": "task__mLEY9hj",
+      "fixture_only": false,
+      "classification": "solver_success",
+      "exception": null,
+      "reward": {
+        "overall": 1.0
+      },
+      "replay": {
+        "overall": 1,
+        "actions": 20,
+        "inputs": 35,
+        "episode": "208f79c4d2864ab2b4b227314f6305d9",
+        "last_sequence": 35,
+        "last_sha256": "2a0e982bfe832277b177169aecb3cb5fdf080d290afc4e9a20faab3766257b68",
+        "journal_sha256": "8fe6c59fd468e941abeca7d95f1e361e70f362b026cd58d3e699c0f635c20f6f"
+      },
+      "timing": {
+        "session": "449695d00abb402ba716c6e73ede5afb",
+        "api_calls": 35,
+        "api_wait_seconds": 215.56399999908172,
+        "gui_calls": 35,
+        "gui_seconds": 47.544000000925735,
+        "rejected_tools": 0,
+        "input_tokens": 362368,
+        "output_tokens": 6095,
+        "cached_tokens": 13748,
+        "frames": 35,
+        "elapsed_seconds": 263.23400000017136
+      },
+      "verified_frames": 35,
+      "max_images_per_request": 4,
+      "model_inference_calls": 35,
+      "rejected_tools": 0,
+      "archive_files": 86,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "fb1c12fca2a9fd493dc6f64b234a0be7b656697bfeba3e1d855846d4521e0725",
+      "lesson": "beginner-stopping-on-goal",
+      "request_history_verified": true,
+      "lesson_name": "Stopping on Goal",
+      "section": "beginner",
+      "source_id": 24,
+      "max_moves": 20,
+      "source_parity": true,
+      "agent_seconds": 264.168543,
+      "agent_timing": {
+        "started_at": "2026-10-01T12:44:47.707673Z",
+        "finished_at": "2026-10-01T12:49:11.876216Z"
+      },
+      "native_result_sha256": "1462b2086df38c47dc5ecd735dcd9c8b719dd7328f1e12601b7988fc9aa3c966",
+      "final_status": "Solved"
+    },
+    {
+      "trial": "task__w5Gm3d6",
+      "fixture_only": false,
+      "classification": "solver_success",
+      "exception": null,
+      "reward": {
+        "overall": 1.0
+      },
+      "replay": {
+        "overall": 1,
+        "actions": 17,
+        "inputs": 31,
+        "episode": "0bff5d5a1f5f48ef85e3b386ffea7ea8",
+        "last_sequence": 31,
+        "last_sha256": "70a6b578b41514d40a07f5ec628908174c6588601deada3a27f990f2f804a3ba",
+        "journal_sha256": "11cb4437472aeaf6769403ed05bd47051bdf36107021c221e40b96d7249b916b"
+      },
+      "timing": {
+        "session": "b0eb99789c2647c2820de3cc8533b15a",
+        "api_calls": 31,
+        "api_wait_seconds": 192.8929999996908,
+        "gui_calls": 31,
+        "gui_seconds": 43.57699999934994,
+        "rejected_tools": 0,
+        "input_tokens": 311697,
+        "output_tokens": 7153,
+        "cached_tokens": 14294,
+        "frames": 31,
+        "elapsed_seconds": 236.7029999999795
+      },
+      "verified_frames": 31,
+      "max_images_per_request": 4,
+      "model_inference_calls": 31,
+      "rejected_tools": 0,
+      "archive_files": 78,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "bc5c60ef3c54aeadb78422aaa9162ddf9a2b7d7e7568612e67c63154d6f63877",
+      "lesson": "intermediate-stacking",
+      "request_history_verified": true,
+      "lesson_name": "Stacking",
+      "section": "intermediate",
+      "source_id": 25,
+      "max_moves": 20,
+      "source_parity": true,
+      "agent_seconds": 237.620905,
+      "agent_timing": {
+        "started_at": "2026-10-01T12:49:57.234476Z",
+        "finished_at": "2026-10-01T12:53:54.855381Z"
+      },
+      "native_result_sha256": "cf591fa1422b4ad428100eb2020ef8adf1fc05c3490a7108a5916ba7863d9f8d",
+      "final_status": "Solved"
+    },
+    {
+      "trial": "task__FcfJAYY",
+      "fixture_only": false,
+      "classification": "solver_failure",
+      "exception": null,
+      "reward": {
+        "overall": 0.0
+      },
+      "replay": {
+        "overall": 0,
+        "actions": 45,
+        "inputs": 69,
+        "episode": "d524e8899c604ef4b7b75b7f8cd788c5",
+        "last_sequence": 69,
+        "last_sha256": "3074d3dfac32926ed939afcc088d042579a4f36a8c09c4db362b5150f038bf1b",
+        "journal_sha256": "47aba618486f34f88826aa47d8e7369769959a8aeadf8a0cc74612e36d95a271"
+      },
+      "timing": {
+        "session": "caaccc38f5f84e0d8c95104d70f8431d",
+        "api_calls": 69,
+        "api_wait_seconds": 661.6219999995083,
+        "gui_calls": 69,
+        "gui_seconds": 114.43899999954738,
+        "rejected_tools": 0,
+        "input_tokens": 2430003,
+        "output_tokens": 31977,
+        "cached_tokens": 7724,
+        "frames": 69,
+        "elapsed_seconds": 777.4060000001919
+      },
+      "verified_frames": 69,
+      "max_images_per_request": 4,
+      "model_inference_calls": 69,
+      "rejected_tools": 0,
+      "archive_files": 154,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "7cde371c6ca9a794c107a295153b680ba177ee212ee3b3e2e83ba938c4e20ed8",
+      "lesson": "intermediate-infinite-stacking",
+      "request_history_verified": true,
+      "lesson_name": "Infinite Stacking",
+      "section": "intermediate",
+      "source_id": 11,
+      "max_moves": 46,
+      "source_parity": true,
+      "agent_seconds": 778.333457,
+      "agent_timing": {
+        "started_at": "2026-10-01T12:54:48.248759Z",
+        "finished_at": "2026-10-01T13:07:46.582216Z"
+      },
+      "native_result_sha256": "5719578fd2f2be431664e45af3c57dd87bd99f573f2cdee95d490f60fda6d37d",
+      "final_status": "G:S"
+    },
+    {
+      "trial": "task__PHjqQJL",
+      "fixture_only": false,
+      "classification": "solver_failure",
+      "exception": null,
+      "reward": {
+        "overall": 0.0
+      },
+      "replay": {
+        "overall": 0,
+        "actions": 41,
+        "inputs": 67,
+        "episode": "b826e7eaf30342058a4a127f0ebad0df",
+        "last_sequence": 67,
+        "last_sha256": "995e95a74b8c25c3a26e5b661f929216e4cc8f0fe4f06d880b38a86294dcbdca",
+        "journal_sha256": "9c4fbdcc1caf7f4a8a0fe3c955137ba4c5a0f1b41604014860258aef25775150"
+      },
+      "timing": {
+        "session": "d2a263dc35a14704ad775dd838a8d3a1",
+        "api_calls": 67,
+        "api_wait_seconds": 495.58000000123866,
+        "gui_calls": 67,
+        "gui_seconds": 101.04399999883026,
+        "rejected_tools": 0,
+        "input_tokens": 1112406,
+        "output_tokens": 17431,
+        "cached_tokens": 20847,
+        "frames": 67,
+        "elapsed_seconds": 597.0
+      },
+      "verified_frames": 67,
+      "max_images_per_request": 4,
+      "model_inference_calls": 67,
+      "rejected_tools": 0,
+      "archive_files": 150,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "7f8ed8d55e130dc9de67cdd6f6becf1c7f1a691efbf68a0282b81b7117ec4c51",
+      "lesson": "advanced-total-bot-requirement",
+      "request_history_verified": true,
+      "lesson_name": "Total Bot Requirement",
+      "section": "advanced",
+      "source_id": 14,
+      "max_moves": 43,
+      "source_parity": true,
+      "agent_seconds": 598.052064,
+      "agent_timing": {
+        "started_at": "2026-10-01T13:09:46.804914Z",
+        "finished_at": "2026-10-01T13:19:44.856978Z"
+      },
+      "native_result_sha256": "3c6aff0fc69760edae5d56d71d7638b7078cacda21e985d9a6bb9c4c6203b2dc",
+      "final_status": "G:S"
+    },
+    {
+      "trial": "task__PD4Usoo",
+      "fixture_only": false,
+      "classification": "solver_failure",
+      "exception": null,
+      "reward": {
+        "overall": 0.0
+      },
+      "replay": {
+        "overall": 0,
+        "actions": 11,
+        "inputs": 20,
+        "episode": "1d262ec5d5fd465ea1dbf547a1b037b8",
+        "last_sequence": 20,
+        "last_sha256": "1632c9dcf787fd8bea1f51ea62168fa46bd72f6dfb337c154e87b6d74a3e4011",
+        "journal_sha256": "93ff22d0e84f6342af86dbddab9226b9d3bd679d22589fea60d65c3a15ef3a52"
+      },
+      "timing": {
+        "session": "d11a55ac721e4e3db96efd2510338855",
+        "api_calls": 20,
+        "api_wait_seconds": 378.98500000010245,
+        "gui_calls": 20,
+        "gui_seconds": 28.329999999143183,
+        "rejected_tools": 0,
+        "input_tokens": 525758,
+        "output_tokens": 31013,
+        "cached_tokens": 45037,
+        "frames": 20,
+        "elapsed_seconds": 407.42199999978766
+      },
+      "verified_frames": 20,
+      "max_images_per_request": 4,
+      "model_inference_calls": 20,
+      "rejected_tools": 0,
+      "archive_files": 56,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "c58c73bd6b1e932b5f154efff2c925e3084e894d75f0791e5dd13427787527bc",
+      "lesson": "advanced-shifting-bots",
+      "request_history_verified": true,
+      "lesson_name": "Shifting Bots",
+      "section": "advanced",
+      "source_id": 15,
+      "max_moves": 20,
+      "source_parity": true,
+      "agent_seconds": 408.472319,
+      "agent_timing": {
+        "started_at": "2026-10-01T13:20:52.826012Z",
+        "finished_at": "2026-10-01T13:27:41.298331Z"
+      },
+      "native_result_sha256": "7d9621d7d61c3d7a76694afb45651b3d22dbdbb3a8594b33a53e16bae798cd46",
+      "final_status": "Y:W"
+    },
+    {
+      "trial": "task__H8P3RMd",
+      "fixture_only": false,
+      "classification": "solver_failure",
+      "exception": null,
+      "reward": {
+        "overall": 0.0
+      },
+      "replay": {
+        "overall": 0,
+        "actions": 9,
+        "inputs": 18,
+        "episode": "0b41d3b7dd65492e9f7d63d9385a7184",
+        "last_sequence": 18,
+        "last_sha256": "5b73170fea70718a1ac41d83549106d22ff72979534df66ca428608d0cdd315f",
+        "journal_sha256": "a761f9f29cbd25ed5283e2b9e12f98cf2bdcfe38254a64afe5f7010eefbe1bdc"
+      },
+      "timing": {
+        "session": "63157b81911f49e98a92674923be8598",
+        "api_calls": 18,
+        "api_wait_seconds": 284.06499999924563,
+        "gui_calls": 18,
+        "gui_seconds": 25.46900000050664,
+        "rejected_tools": 0,
+        "input_tokens": 225483,
+        "output_tokens": 20566,
+        "cached_tokens": 10907,
+        "frames": 18,
+        "elapsed_seconds": 309.60899999993853
+      },
+      "verified_frames": 18,
+      "max_images_per_request": 4,
+      "model_inference_calls": 18,
+      "rejected_tools": 0,
+      "archive_files": 52,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "b756ba1b6a3c2ecc4f3b829f3b379f4241d51bef8c944650c700c78032289401",
+      "lesson": "advanced-shuffling-bots",
+      "request_history_verified": true,
+      "lesson_name": "Shuffling bots",
+      "section": "advanced",
+      "source_id": 32,
+      "max_moves": 20,
+      "source_parity": true,
+      "agent_seconds": 310.684979,
+      "agent_timing": {
+        "started_at": "2026-10-01T13:28:20.585899Z",
+        "finished_at": "2026-10-01T13:33:31.270878Z"
+      },
+      "native_result_sha256": "edd6e6b094e35e9b397b0fd984870927991080854ded12c555fec59f5cfd7b51",
+      "final_status": "R:W"
+    },
+    {
+      "trial": "task__tUDVerU",
+      "fixture_only": false,
+      "classification": "solver_failure",
+      "exception": null,
+      "reward": {
+        "overall": 0.0
+      },
+      "replay": {
+        "overall": 0,
+        "actions": 6,
+        "inputs": 19,
+        "episode": "01aba16516244c3da3eb575cfadb7731",
+        "last_sequence": 19,
+        "last_sha256": "58b38b986dfdf23b5981d7fbd7cd4faccdc9d1703e115cd285c0adc3059da30c",
+        "journal_sha256": "c367d97c46df1ecab7fdc40a66a618ba1d24d326d58e5a5862b59411d51d062d"
+      },
+      "timing": {
+        "session": "e8af9ec547a54dc391be4b68e0f7c1df",
+        "api_calls": 19,
+        "api_wait_seconds": 480.34399999980815,
+        "gui_calls": 19,
+        "gui_seconds": 27.860000000102445,
+        "rejected_tools": 0,
+        "input_tokens": 552121,
+        "output_tokens": 37674,
+        "cached_tokens": 51414,
+        "frames": 19,
+        "elapsed_seconds": 508.344000000041
+      },
+      "verified_frames": 19,
+      "max_images_per_request": 4,
+      "model_inference_calls": 19,
+      "rejected_tools": 0,
+      "archive_files": 54,
+      "archive_self_entry_ignored": false,
+      "archive_sha256": "1d7381eb65e2cb4e2b9f7baa171f0087dced4ff0a982d718834b93215ecea387",
+      "lesson": "advanced-group-movement",
+      "request_history_verified": true,
+      "lesson_name": "Group Movement",
+      "section": "advanced",
+      "source_id": 26,
+      "max_moves": 70,
+      "source_parity": true,
+      "agent_seconds": 509.424642,
+      "agent_timing": {
+        "started_at": "2026-10-01T13:34:12.570610Z",
+        "finished_at": "2026-10-01T13:42:41.995252Z"
+      },
+      "native_result_sha256": "a004c2fdf9b0b563580145346f39a712e7ea6d8742bc12541fae7132deb8499c",
+      "final_status": "Ready"
+    }
+  ]
+}

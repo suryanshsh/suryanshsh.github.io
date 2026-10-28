@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Shuffling Bots / repeat-2 | Recorded game observations</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f1e8;color:#252c29;font:16px/1.6 Bahnschrift,"Trebuchet MS",sans-serif}main{max-width:1120px;margin:auto;padding:28px 24px}a{color:#22664f;text-underline-offset:4px}h1{font:40px/1.15 "Palatino Linotype",Georgia,serif;margin:25px 0 15px}p{max-width:900px}.note{font-size:13px;color:#666b64}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:25px 0 15px}button{padding:9px 16px;background:#fffdf7;border:1px solid #cbcabe;color:inherit;cursor:pointer;font:inherit}button:disabled{opacity:.4;cursor:default}input{flex:1;min-width:120px;accent-color:#a33736}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #3178b6;outline-offset:3px}figure{margin:20px 0;background:#fffdf7;border:1px solid #cbcabe;padding:16px}img{display:block;width:100%;height:auto;max-height:80vh;object-fit:contain}figcaption{font:12px/1.7 Consolas,monospace;overflow-wrap:anywhere;margin-top:16px}#state{min-height:52px;font:14px/1.7 Consolas,monospace}#error{color:#a33736;border:2px solid currentColor;padding:15px}@media(max-width:600px){main{padding:22px 16px}h1{font-size:30px}figure{padding:8px}.controls{gap:8px}.controls input{flex-basis:100%}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body><main>
+<a href="../../../../#lab">Back to the interactive article</a>
+<h1>Shuffling Bots / repeat-2</h1>
+<p>Originally delivered game observations, with the recorded action and state metadata.
+These are not reconstructed board illustrations. Provider-response bodies, reasoning
+payloads, and host configuration are deliberately omitted.</p>
+<div class="controls"><button id="previous" aria-label="Previous recorded turn">Previous</button><button id="next" aria-label="Next recorded turn">Next</button><label for="turn">Turn</label><input id="turn" type="range" min="0" max="0" value="0"><output id="position" for="turn"></output></div>
+<p id="state" aria-live="polite"></p>
+<figure><img id="observation" src="../../../frames/2c0a4dc85a4029827cc448097027c66c5600c745213feff9c222637cd9956627.png" alt="Original recorded game screenshot"><figcaption id="caption"></figcaption></figure>
+<p class="note">Robot positions use zero-based (row, column) coordinates. A trace can contain
+screenshots and robot selections that do not consume a legal slide. The recorded
+episode's original classification is preserved; viewing a continuation does not
+reclassify an interrupted episode as a clean failure.</p>
+<p id="error" hidden role="alert"></p>
+</main>
+<script id="trace-data" type="application/json">{"title":"Shuffling Bots / repeat-2","classification":"inconclusive","frames":[{"turn":0,"action":"Initial screenshot","moves":0,"notice":"Ready","positions":{"B":[2,2],"G":[4,3],"R":[3,4],"Y":[3,3]},"image":"../../../frames/2c0a4dc85a4029827cc448097027c66c5600c745213feff9c222637cd9956627.png","sha256":"2c0a4dc85a4029827cc448097027c66c5600c745213feff9c222637cd9956627","width":910,"height":768},{"turn":1,"action":"Screenshot / full","moves":0,"notice":"Ready","positions":{"B":[2,2],"G":[4,3],"R":[3,4],"Y":[3,3]},"image":"../../../frames/2c0a4dc85a4029827cc448097027c66c5600c745213feff9c222637cd9956627.png","sha256":"2c0a4dc85a4029827cc448097027c66c5600c745213feff9c222637cd9956627","width":910,"height":768},{"turn":2,"action":"Click 311, 451","moves":0,"notice":"Selected G","positions":{"B":[2,2],"G":[4,3],"R":[3,4],"Y":[3,3]},"image":"../../../frames/33389daf483fcf6a468fd39023b362148b143e137de20c6eb7e756deb06a932b.png","sha256":"33389daf483fcf6a468fd39023b362148b143e137de20c6eb7e756deb06a932b","width":910,"height":768},{"turn":3,"action":"Key ArrowRight","moves":0,"notice":"Blocked","positions":{"B":[2,2],"G":[4,3],"R":[3,4],"Y":[3,3]},"image":"../../../frames/3ec74ddb24a45b6377dbb30ac4481568b403b219de84a34f0a4a7359639c6a2c.png","sha256":"3ec74ddb24a45b6377dbb30ac4481568b403b219de84a34f0a4a7359639c6a2c","width":910,"height":768},{"turn":4,"action":"Click 311, 368","moves":0,"notice":"Selected Y","positions":{"B":[2,2],"G":[4,3],"R":[3,4],"Y":[3,3]},"image":"../../../frames/5cf37e5c2b1641b079fb5dc2b37d173fd2506d8e1162d711f775760a24eaa90f.png","sha256":"5cf37e5c2b1641b079fb5dc2b37d173fd2506d8e1162d711f775760a24eaa90f","width":910,"height":768},{"turn":5,"action":"Key ArrowRight","moves":0,"notice":"Blocked","positions":{"B":[2,2],"G":[4,3],"R":[3,4],"Y":[3,3]},"image":"../../../frames/2dea6c7d7d5cde52e77f28b96cd66a7cb74c20620561a32994c53c7d4ec943c4.png","sha256":"2dea6c7d7d5cde52e77f28b96cd66a7cb74c20620561a32994c53c7d4ec943c4","width":910,"height":768},{"turn":6,"action":"Click 394, 368","moves":0,"notice":"Selected R","positions":{"B":[2,2],"G":[4,3],"R":[3,4],"Y":[3,3]},"image":"../../../frames/0385944ddf6ceb618f9a469b5ef970f07528070e6cbc42d7ca5f76b8532051f7.png","sha256":"0385944ddf6ceb618f9a469b5ef970f07528070e6cbc42d7ca5f76b8532051f7","width":910,"height":768},{"turn":7,"action":"Key ArrowRight","moves":1,"notice":"R:E","positions":{"B":[2,2],"G":[4,3],"R":[3,7],"Y":[3,3]},"image":"../../../frames/953a464d84d90d9892f60d317d9791a4b1fa713ffc690dc73dba0b829f49a4ae.png","sha256":"953a464d84d90d9892f60d317d9791a4b1fa713ffc690dc73dba0b829f49a4ae","width":910,"height":768},{"turn":8,"action":"Click 311, 368","moves":1,"notice":"Selected Y","positions":{"B":[2,2],"G":[4,3],"R":[3,7],"Y":[3,3]},"image":"../../../frames/522139342a071f09fca7bd424b9aa7a171c532bf1734cdc8f1974233b4174bc8.png","sha256":"522139342a071f09fca7bd424b9aa7a171c532bf1734cdc8f1974233b4174bc8","width":910,"height":768},{"turn":9,"action":"Key ArrowRight","moves":2,"notice":"Y:E","positions":{"B":[2,2],"G":[4,3],"R":[3,7],"Y":[3,6]},"image":"../../../frames/260b397ccbcf8204f553ffe17de20048e1a91ddeded42929f8e998270ba07843.png","sha256":"260b397ccbcf8204f553ffe17de20048e1a91ddeded42929f8e998270ba07843","width":910,"height":768},{"turn":10,"action":"Click 229, 286","moves":2,"notice":"Selected B","positions":{"B":[2,2],"G":[4,3],"R":[3,7],"Y":[3,6]},"image":"../../../frames/75cfd7adc176ec5821c881eb5737677cd5a002e845fcc1ea17ef60b2cb00d4c3.png","sha256":"75cfd7adc176ec5821c881eb5737677cd5a002e845fcc1ea17ef60b2cb00d4c3","width":910,"height":768},{"turn":11,"action":"Key ArrowDown","moves":3,"notice":"B:S","positions":{"B":[7,2],"G":[4,3],"R":[3,7],"Y":[3,6]},"image":"../../../frames/2324acc32dd80b29fa00aaba74d48b59410d1d74313de275b425757c9342f8d3.png","sha256":"2324acc32dd80b29fa00aaba74d48b59410d1d74313de275b425757c9342f8d3","width":910,"height":768},{"turn":12,"action":"Key ArrowRight","moves":3,"notice":"Blocked","positions":{"B":[7,2],"G":[4,3],"R":[3,7],"Y":[3,6]},"image":"../../../frames/85e9101592a764174a0d730ebaf160904b56f173c42cec367380b662a6f98009.png","sha256":"85e9101592a764174a0d730ebaf160904b56f173c42cec367380b662a6f98009","width":910,"height":768},{"turn":13,"action":"Request cancelled at time limit","moves":3,"notice":"Blocked","positions":{"B":[7,2],"G":[4,3],"R":[3,7],"Y":[3,6]},"image":"../../../frames/85e9101592a764174a0d730ebaf160904b56f173c42cec367380b662a6f98009.png","sha256":"85e9101592a764174a0d730ebaf160904b56f173c42cec367380b662a6f98009","width":910,"height":768}]}</script>
+<script>
+"use strict";
+(() => {
+    const $=id=>document.getElementById(id);
+    try {
+        const trace=JSON.parse($("trace-data").textContent);
+        const requested=new URLSearchParams(location.hash.slice(1)).get("turn");
+        let index=Math.max(0,trace.frames.findIndex(frame=>String(frame.turn)===requested));
+        $("turn").max=trace.frames.length-1;
+        function draw() {
+            const frame=trace.frames[index];
+            $("turn").value=index;
+            $("turn").setAttribute("aria-valuetext",`Recorded turn ${frame.turn}, ${frame.moves} legal slides`);
+            $("position").textContent=`${frame.turn} / ${trace.frames[trace.frames.length-1].turn}`;
+            $("state").textContent=`${frame.action} / ${frame.moves} legal slides / ${frame.notice}. `+
+                Object.entries(frame.positions).map(([name,cell])=>`${name} (${cell.join(", ")})`).join("; ");
+            $("observation").src=frame.image;
+            $("observation").alt=`Original game observation at turn ${frame.turn}: ${frame.action}`;
+            $("caption").textContent=`${frame.width}x${frame.height} PNG / SHA-256 ${frame.sha256} / ${trace.classification}`;
+            $("previous").disabled=index===0;
+            $("next").disabled=index===trace.frames.length-1;
+        }
+        $("previous").onclick=()=>{index--;draw();};
+        $("next").onclick=()=>{index++;draw();};
+        $("turn").oninput=()=>{index=Number($("turn").value);draw();};
+        draw();
+    } catch(error) {
+        $("error").hidden=false;
+        $("error").textContent=`The recorded evidence could not initialize: ${error.message}`;
+        console.error(error);
+    }
+})();
+</script></body></html>

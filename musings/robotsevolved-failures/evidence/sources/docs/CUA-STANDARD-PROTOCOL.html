@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CUA-STANDARD-PROTOCOL.md | Archived evidence</title><style>body{margin:40px auto;padding:0 24px;max-width:980px;background:#f5f1e8;color:#252c29;font:16px/1.65 system-ui}pre{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#22664f}</style><main><h1>Archived evidence</h1><p>This is archived research text, not an updated model evaluation. Local host paths have been removed. References inside the archived text are preserved as text; use the article for the public evidence links.</p><pre># Standard CUA Protocol v1
+
+`standard-cua-v1` is the provider-neutral GUI evaluation profile for the ten
+offline Robots Evolved lessons. It standardizes the observable interface,
+episode accounting, evidence, and aggregate reporting without changing the
+protected game service or verifier.
+
+## Frozen condition
+
+| Property | Value |
+| --- | --- |
+| Task set | Ten lessons from `data/cua_curriculum/v2`, in source order |
+| Game horizon | No gameplay move limit; terminal only when solved |
+| Presentation | Full `910x768` PNG after every accepted action |
+| Image history | Latest four images; complete text and action history |
+| Actions | `screenshot`, `left_click`, `key` |
+| Model turns | 256 |
+| Requested actions | 256, including rejected actions |
+| Runtime | 1,800 seconds |
+| Service guard | 20,000 requests |
+| Attempts and retries | One attempt, zero retries |
+| Execution | Sequential by default |
+
+The game horizon and evaluation resources are separate. &quot;Unlimited&quot; means no
+gameplay move cap; it does not remove runtime, model-turn, action, or service
+safety limits.
+
+## Actions and observations
+
+`screenshot` takes no arguments. `left_click` takes one integer `[x,y]`
+coordinate with `0 &lt;= x &lt; 910` and `0 &lt;= y &lt; 768`. `key` accepts `ARROWUP`,
+`ARROWRIGHT`, `ARROWDOWN`, `ARROWLEFT`, `ESCAPE`, or `G`.
+
+Exactly one action is allowed per model turn. A multi-action turn is rejected
+without execution, but every requested action counts against the action limit.
+Invalid calls also count. The initial observation does not count as a requested
+action.
+
+Every accepted action yields a full PNG observation. Display and native image
+hashes, the canonical action, its protected native translation, timestamps, and
+provider response are retained in immutable episode evidence.
+
+## Outcomes
+
+The protected journal and verifier are the only scoring authority. Reporting
+keeps these values distinct:
+
+- `task_score`: binary verified task reward.
+- `episode_status`: `completed`, `truncated`, or `infrastructure_error`.
+- `termination_reason`: `solved`, `agent_stop`, `action_limit`, `turn_limit`,
+  `timeout`, `model_error`, or `environment_error`.
+
+Resource truncations are not clean solver failures. Model, transport,
+environment, and evidence failures are infrastructure errors. If protected
+replay proves the task solved before a later error, score remains one and the
+late error is retained as `post_solve_error`.
+
+## Versioning and comparability
+
+Tool schema, action batching, presentation resolution, image retention, task
+instructions, resource limits, and verifier behavior are experimental
+conditions. Changing any one requires a new profile version. Provider-native
+computer tools, accessibility trees, and code-enabled agents are separate
+tracks and must not be pooled with this custom-function track.
+
+The pure adapters in `scripts/cua_standard_tools.py` document the current
+provider mappings without enabling provider-native execution in this profile:
+
+- OpenAI returns a `computer_call` with an ordered `actions` array. This profile
+    accepts only a singleton array and maps `screenshot`, left-button `click`, and
+    one-key `keypress` actions.
+- Anthropic&#x27;s `computer_toolset_20260801` returns member `tool_use` blocks whose
+    `name` is the action and whose `toolset_name` is `computer`. This profile maps
+    only `screenshot`, `left_click`, and `key` members.
+- Inspect&#x27;s standard computer tool uses an `action` discriminator with
+    `coordinate` and `text` arguments. Its broader action set is outside this
+    profile.
+
+OpenAI and Anthropic permit native action batching. Inspect preserves native
+binding behavior by provider. Enabling those paths would change turn and action
+accounting, so they require a separately named profile even when the translated
+individual actions are equivalent.
+
+## Runbook
+
+Use Harbor&#x27;s Python environment for configuration and episodes. Validation is
+local and creates no output, reservation, or model request:
+
+```powershell
+$harborPython = &quot;$HOME/AppData/Roaming/uv/tools/harbor/Scripts/python.exe&quot;
+&amp; $harborPython -X utf8 scripts/run_cua_standard.py `
+    --output artifacts/cua-standard-v1-local `
+    --validate-only
+```
+
+Run the twenty model-free Oracle/NOP controls in a fresh directory:
+
+```powershell
+&amp; $harborPython -X utf8 scripts/run_cua_standard.py `
+    --output artifacts/cua-standard-v1-controls `
+    --controls-only
+```
+
+The model phase is impossible without `--allow-paid`. The planned benchmark is
+three sequential epochs over all ten tasks, after the same controls:
+
+```powershell
+&amp; $harborPython -X utf8 scripts/run_cua_standard.py `
+    --output artifacts/cua-standard-v1-benchmark `
+    --epochs 3 `
+    --allow-paid
+```
+
+Every command refuses a completed directory. After an interruption, inspect the
+immutable reservation, process, progress, and episode evidence before adding
+`--resume`; an incomplete reserved episode is never relaunched. Controls may be
+continued into a paid batch with `--resume --allow-paid` only when the existing
+control directory and frozen pre-run manifest audit cleanly.
+
+The JSON schemas in `docs/schemas/` define the profile, event, episode, and
+aggregate exchange formats. Historical collections and completed launchers are
+never rewritten into this format; export adapters may reference their immutable
+evidence.
+</pre></main></html>
