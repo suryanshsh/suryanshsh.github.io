@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
   <!-- ==== EDIT ME: basic identity / SEO ==== -->
   <title>Suryansh Shrivastava — Applied Scientist &amp; Research Engineer</title>
   <meta name="description" content="Suryansh Shrivastava — Applied Scientist at Microsoft building LLM data, evaluation, and agent infrastructure. Résumé, projects, and random musings." />
   <meta name="author" content="Suryansh Shrivastava" />
-  <meta name="theme-color" content="#1b4332" />
+  <meta name="theme-color" content="#071419" />
+  <meta name="color-scheme" content="dark" />
 
   <!-- Open Graph / social preview -->
   <meta property="og:type" content="website" />
@@ -20,342 +21,542 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="canonical" href="https://suryanshsh.github.io/" />
 
-  <!-- Fonts: Fraunces (display serif · old money), EB Garamond (body serif), JetBrains Mono (geek/matrix accents) -->
+  <!-- Geist for reading, Geist Mono for labels, DotGothic16 for raster type -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=EB+Garamond:ital,wght@0,400..600;1,400..500&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Geist:wght@300..600&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 
 <body>
-  <!-- Subtle matrix rain lives behind the hero only -->
-  <canvas id="matrix" aria-hidden="true"></canvas>
-
-  <a class="skip-link" href="#resume">Skip to content</a>
-
-  <!-- ============================= NAV ============================= -->
-  <header class="nav" id="top">
-    <div class="wrap nav__inner">
-      <a class="brand" href="#top" aria-label="Home">
-        <span class="brand__mark">SS</span>
-        <span class="brand__name">suryansh<span class="dim">.sh</span></span>
-      </a>
-
-      <nav class="nav__links" aria-label="Primary">
-        <a href="#musings"><span class="idx">01</span> Musings</a>
-        <a href="#projects"><span class="idx">02</span> Projects</a>
-        <a href="#resume"><span class="idx">03</span> Résumé</a>
-      </nav>
-
-      <div class="nav__actions">
-        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
-          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 7 7 0 1 0 20 14.5Z"/></svg>
-        </button>
-        <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        </button>
-      </div>
-    </div>
-
-    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
-      <a href="#musings"><span class="idx">01</span> Musings</a>
-      <a href="#projects"><span class="idx">02</span> Projects</a>
-      <a href="#resume"><span class="idx">03</span> Résumé</a>
-      <a href="#contact"><span class="idx">04</span> Contact</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="identity" href="#top" aria-label="Suryansh Shrivastava — back to top">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true">
+        <circle cx="24" cy="24" r="23" opacity=".2"/>
+        <circle class="reading-progress" cx="24" cy="24" r="23" pathLength="1" transform="rotate(-90 24 24)"/>
+        <g stroke-width="2.2" stroke-linecap="round">
+          <path d="M35 13C27 5 11 11 14 19S36 21 34 31C32 39 18 41 12 34"/>
+          <path d="M30 16C26 12 19 14 19 17S29 20 33 22M15 26C19 28 29 28 29 31S22 36 18 32" stroke-width="1.6"/>
+          <circle cx="35" cy="13" r="1.6" fill="currentColor"/>
+          <circle cx="12" cy="34" r="1.6" fill="currentColor"/>
+        </g>
+      </svg>
+      <span>Suryansh</span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="sections">
+      <span>Menu</span>
+      <span class="burger" aria-hidden="true"><i></i><i></i></span>
+    </button>
+    <nav id="sections" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#musings">Writing</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Résumé</a>
+      <a href="#contact">Contact</a>
     </nav>
+    <div class="tools">
+      <button type="button" id="sound" class="utility" aria-pressed="false" aria-label="Interface sounds" title="Toggle interface sounds">
+        <i></i><i></i><i></i><i></i><i></i>
+      </button>
+      <button type="button" class="utility" popovertarget="console" aria-label="Section notes" title="Section notes">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h14v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM8 3v18m3-13h6m-6 4h4"/></svg>
+      </button>
+      <button type="button" id="commands" class="utility" aria-label="Open command palette" title="Search (Cmd/Ctrl + K)" aria-keyshortcuts="Meta+k Control+k">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      </button>
+      <a class="download" href="Suryansh_Shrivastava_Resume.pdf" download aria-label="Download CV">
+        CV <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      </a>
+    </div>
   </header>
+  <aside popover id="console" aria-label="Section notes">
+    <header><span id="console-file"></span><button type="button" popovertarget="console" popovertargetaction="hide" aria-label="Close notes">×</button></header>
+    <pre><code id="typed"></code></pre>
+  </aside>
+  <dialog id="palette" aria-label="Command palette">
+    <div class="palette__bar">
+      <span aria-hidden="true">&gt;_</span>
+      <input type="search" aria-label="Find a command" placeholder="Jump to a section or project…" autocomplete="off" autofocus />
+      <button type="button" aria-label="Close command palette">Esc</button>
+    </div>
+    <div class="palette__list"></div>
+    <p hidden>No matching commands.</p>
+  </dialog>
 
-  <main>
+  <main id="main">
     <!-- ============================= HERO ============================= -->
-    <section class="hero wrap" id="home">
-      <p class="kicker reveal">// applied scientist · llm &amp; evaluation research</p>
-      <h1 class="hero__title reveal">
-        Suryansh<br />Shrivastava
-      </h1>
-      <p class="hero__lede reveal">
-        I build LLM data, evaluation, and agent infrastructure — synthetic-data
-        generation, LLM-as-a-judge systems, rubric design, and reinforcement
-        learning. Currently an Applied Scientist at Microsoft, shipping Copilot
-        experiences to millions. I like owning ambiguous, zero-to-one problems
-        end to end.
-      </p>
+    <div class="journey">
+      <div class="scene" aria-hidden="true">
+        <div class="scene__viewport">
+          <canvas id="city"></canvas>
+          <canvas id="field"></canvas>
+        </div>
+      </div>
+      <section class="hero" id="top">
+      <div class="hero__grid">
+        <div class="hero__id">
+          <h1 class="hero__title" aria-label="Suryansh Shrivastava">
+            <span class="line" aria-hidden="true">Suryansh</span>
+            <span class="line" aria-hidden="true">Shrivastava</span>
+          </h1>
+          <p class="eyebrow"><span class="dot"></span> Applied Scientist at Microsoft</p>
+        </div>
 
-      <div class="hero__cta reveal">
-        <a class="btn btn--solid" href="#resume">Read the résumé</a>
-        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        <div class="hero__copy">
+          <p class="hero__lede">
+            I build data and evaluation systems for language models and AI agents.
+            My work helps Copilot finish prompts for millions of people.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--resume" href="#resume">Read the résumé <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
       </div>
 
-      <p class="status reveal">
-        <span class="dot"></span>
-        <span class="mono">Applied Scientist · Microsoft · Hyderabad</span>
-        <span class="caret" aria-hidden="true">▋</span>
-      </p>
+      <div class="probes" role="group" aria-label="Explore Copilot results">
+        <details class="probe" name="result">
+          <summary><b>Training data</b> 50K+</summary>
+          <p>I generated more than 50,000 synthetic prompts shaped to match production traffic.</p>
+        </details>
+        <details class="probe" name="result">
+          <summary><b>Agreement</b> κ 0.68</summary>
+          <p>I refined the judge’s scoring rules against human labels. Cohen’s κ measures agreement beyond chance.</p>
+        </details>
+        <details class="probe" name="result">
+          <summary><b>Latency</b> −37%</summary>
+          <p>I ran constraint-index lookups in parallel, cutting production latency by 37%.</p>
+        </details>
+        <details class="probe" name="result">
+          <summary><b>Rollout</b> 3M+ users</summary>
+          <p>Copilot prompt completion reached over three million users. Click conversion rose by 150%.</p>
+        </details>
+      </div>
+      <div class="hero__edge">
+        <span>Hyderabad · <span id="clock">--:--</span> IST</span>
+        <aside class="bulletin" aria-label="Latest writing">
+          <a href="musings/robotsevolved-failures/">
+            <span>New essay</span> The move that loses the game <span aria-hidden="true">↗</span>
+          </a>
+          <button type="button" aria-label="Dismiss latest writing">×</button>
+        </aside>
+        <a href="#work">Explore work <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="telemetry" aria-hidden="true"><span>FIG. 01 / NEURAL FIELD</span><span id="coordinates">X: 0000 · Y: 0000</span></div>
     </section>
 
+    <!-- ========================== STATEMENT + METRICS ========================== -->
+    <section class="statement" id="work" aria-label="Copilot prompt completion">
+      <div class="trace">
+        <div class="trace__screen">
+          <div class="statement__frame">
+            <span class="corner corner--tl" aria-hidden="true"></span>
+            <span class="corner corner--tr" aria-hidden="true"></span>
+            <span class="corner corner--bl" aria-hidden="true"></span>
+            <span class="corner corner--br" aria-hidden="true"></span>
+            <div class="trace__step">
+              <p class="trace__tag">01 / Synthetic data</p>
+              <h2 class="statement__text"><span>50,000+</span> <span>prompts.</span></h2>
+              <p>How do you teach a model what someone might type next? I generated synthetic prompts that matched the patterns in production traffic.</p>
+            </div>
+            <div class="trace__step">
+              <p class="trace__tag">02 / Training</p>
+              <h2 class="statement__text"><span>A smaller</span> <span>model.</span></h2>
+              <p>A suggestion is only useful if it arrives before you finish typing. I fine-tuned Qwen3, a 0.6B-parameter language model, for real-time completion.</p>
+            </div>
+            <div class="trace__step">
+              <p class="trace__tag">03 / Evaluation</p>
+              <h2 class="statement__text"><span>Who judges</span> <span>the judge?</span></h2>
+              <p>I tested the AI judge against human ratings and refined its scoring rules. Agreement reached 0.68 on Cohen’s kappa scale.</p>
+            </div>
+            <div class="trace__step">
+              <p class="trace__tag">04 / Rollout</p>
+              <h2 class="statement__text"><span>3 million</span> <span>users.</span></h2>
+              <p>I connected the model to search and indexing. Copilot rolled it out to over three million users, and click conversion rose by 150%.</p>
+            </div>
+          </div>
+          <div class="trace__rail" role="group" aria-label="Work chapters">
+            <button type="button">Data</button><button type="button">Train</button>
+            <button type="button">Judge</button><button type="button">Ship</button>
+          </div>
+        </div>
+      </div>
+      </section>
+    </div>
+      <div class="results">
+        <ul class="wrap metrics">
+          <li class="metric reveal"><span class="metric__num"><span data-count="3">3</span>M+</span><span class="metric__label">Copilot autocomplete users</span></li>
+          <li class="metric reveal"><span class="metric__num">+<span data-count="150">150</span>%</span><span class="metric__label">Click Conversion Rate lift</span></li>
+          <li class="metric reveal"><span class="metric__num">κ <span data-count="0.68" data-decimals="2">0.68</span></span><span class="metric__label">judge ↔ annotator agreement</span></li>
+          <li class="metric reveal"><span class="metric__num">−<span data-count="37">37</span>%</span><span class="metric__label">production latency</span></li>
+          <li class="metric reveal"><span class="metric__num"><span data-count="2040">2040</span></span><span class="metric__label">Codeforces peak · Candidate Master</span></li>
+        </ul>
+      </div>
+
     <!-- ============================= MUSINGS ============================= -->
-    <section class="section wrap" id="musings">
-      <header class="section__head reveal">
-        <span class="section__idx mono">01</span>
-        <h2 class="section__title">Random Musings</h2>
-        <p class="section__sub">Unpolished notes on software, systems, and the odd tangent.</p>
-      </header>
+    <section class="section" id="musings">
+      <div class="wrap">
+        <header class="head">
+          <p class="head__tag reveal"><span>01</span> Field notes</p>
+          <h2 class="head__title" data-scramble>Research &amp; musings</h2>
+          <p class="head__sub reveal">Field notes on agent failures, statistical traps and machine-generated music.</p>
+        </header>
 
-      <div class="musings">
-        <!-- ==== EDIT ME: musing entries ==== -->
-        <article class="musing reveal">
-          <span class="musing__date mono">2026 · 10 · 28</span>
-          <div class="musing__body">
-            <h3>The move that loses the game — a failure atlas for GUI agents</h3>
-            <p>Five sliding-robot tasks, the tools and budgets behind them, and replayable evidence separating irreversible traps, wasted moves, and recoverable abandonment. Includes verified alternatives and the public Harbor Hub environments.</p>
-            <a href="musings/robotsevolved-failures/" class="link-arrow" aria-label="Read The move that loses the game">Read <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
+        <ol class="log">
+          <!-- ==== EDIT ME: musing entries ==== -->
+          <li class="reveal">
+            <a class="log__link" href="musings/robotsevolved-failures/" data-preview="Robots Evolved / 05 tasks" data-detail="Replay a move. Find the point of no return.">
+              <svg class="log__art" aria-hidden="true" viewBox="0 0 120 72">
+                <path d="M8 60V12H35V28H50M8 39H22V49M48 60H112V12H78V31H94V43"/>
+                <path class="signal" d="M16 20H28V35H63V51H103V20H89"/>
+                <path d="M83 14L95 26M95 14L83 26"/>
+              </svg>
+              <span class="log__date">2026 · 10 · 28</span>
+              <div class="log__main">
+                <h3>The move that loses the game — a failure atlas for GUI agents <span class="badge">latest</span></h3>
+                <p>Five sliding-robot tasks, the tools and budgets behind them, and replayable evidence separating irreversible traps, wasted moves, and recoverable abandonment. Includes verified alternatives and the public Harbor Hub environments.</p>
+              </div>
+              <span class="log__go" aria-hidden="true">Read →</span>
+            </a>
+          </li>
 
-        <article class="musing reveal">
-          <span class="musing__date mono">2026 · 08 · 19</span>
-          <div class="musing__body">
-            <h3>OCE-Bench — Can an AI analyst resist a tempting A/B test?</h3>
-            <p>A benchmark of certified statistical traps for ship / kill / iterate decisions — and what happened when a frontier agent ran all 45 tasks through a real container harness.</p>
-            <a href="musings/" class="link-arrow">Read <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
+          <li class="reveal">
+            <a class="log__link" href="musings/" data-preview="OCE-Bench / 45 tasks" data-detail="Ship, kill or iterate? Inspect the evidence.">
+              <svg class="log__art" aria-hidden="true" viewBox="0 0 120 72">
+                <path d="M6 60H114M8 58C30 58 26 12 44 12S58 58 92 58"/>
+                <path class="signal" d="M20 58C58 58 54 22 76 22S94 58 114 58"/>
+              </svg>
+              <span class="log__date">2026 · 08 · 19</span>
+              <div class="log__main">
+                <h3>OCE-Bench — Can an AI analyst resist a tempting A/B test?</h3>
+                <p>A benchmark of certified statistical traps for ship / kill / iterate decisions — and what happened when a frontier agent ran all 45 tasks through a real container harness.</p>
+              </div>
+              <span class="log__go" aria-hidden="true">Read →</span>
+            </a>
+          </li>
 
-        <article class="musing reveal">
-          <span class="musing__date mono">2022 · 07 · 06</span>
-          <div class="musing__body">
-            <h3>Rock-o-net — teaching an LSTM to shred</h3>
-            <p>Parsing electric-guitar tracks out of MIDI, training a stack of LSTMs on them, and sampling back new solos note by note — the full build log of a rock-guitar generator.</p>
-            <a href="musings/rock-o-net/" class="link-arrow">Read <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
+          <li class="reveal">
+            <a class="log__link" href="musings/rock-o-net/" data-preview="Rock-o-net / MIDI → LSTM" data-detail="From a guitar track to the next note.">
+              <svg class="log__art" aria-hidden="true" viewBox="0 0 120 72">
+                <path d="M8 36H112M25 14V58M60 14V58M95 14V58"/>
+                <path class="signal" d="M6 36H18L23 28L29 46L34 15L40 56L47 26L53 41L60 7L66 61L73 20L78 51L84 30L91 42L97 36H114"/>
+              </svg>
+              <span class="log__date">2022 · 07 · 06</span>
+              <div class="log__main">
+                <h3>Rock-o-net — teaching an LSTM to shred</h3>
+                <p>Parsing electric-guitar tracks out of MIDI, training a stack of LSTMs on them, and sampling back new solos note by note — the full build log of a rock-guitar generator.</p>
+              </div>
+              <span class="log__go" aria-hidden="true">Read →</span>
+            </a>
+          </li>
+        </ol>
       </div>
     </section>
 
     <!-- ============================= PROJECTS ============================= -->
-    <section class="section wrap" id="projects">
-      <header class="section__head reveal">
-        <span class="section__idx mono">02</span>
-        <h2 class="section__title">Projects</h2>
-        <p class="section__sub">Things I built because they needed to exist.</p>
-      </header>
+    <section class="section" id="projects">
+      <div class="wrap">
+        <header class="head">
+          <p class="head__tag reveal"><span>02</span> Selected builds</p>
+          <h2 class="head__title" data-scramble>Projects</h2>
+          <p class="head__sub reveal">Open a cover to try a miniature simulation, or follow the link to the project.</p>
+        </header>
 
-      <div class="grid">
-        <!-- ==== EDIT ME: swap the profile links below for exact repo / live URLs ==== -->
-        <article class="project card reveal">
-          <div class="project__top">
-            <h3>Smol Test Harness</h3>
-            <span class="project__year mono">2026</span>
-          </div>
-          <p>A Python + Docker harness that runs and compares five coding-agent CLIs (Claude Code, OpenCode, Copilot CLI, Codex, Pi) on repeatable tasks in isolated Linux containers. An arrange–act–score workflow with hidden tests and phase-separated scoring keeps evaluations honest; health checks, timeouts, and concurrent runs separate model failures from infra failures.</p>
-          <ul class="tags tags--tech"><li>Python</li><li>Docker</li><li>pytest</li><li>Linux</li></ul>
-          <div class="project__links">
-            <a href="https://github.com/dunnus" target="_blank" rel="noopener" class="link-arrow">GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
+        <div class="projects">
+          <!-- ==== EDIT ME: project cards (data-pattern picks the pixel cover: harness · moments · radar · grid) ==== -->
+          <article class="proj reveal">
+            <button type="button" class="proj__media" aria-haspopup="dialog" aria-label="Try Smol Test Harness">
+              <canvas class="pixels" data-pattern="harness" data-cell="4"></canvas>
+              <span class="flag"><i></i><b>5 agents · 1 harness</b></span>
+              <span class="proj__idx">P/01</span>
+            </button>
+            <div class="proj__body">
+              <div class="proj__meta"><span>2026</span><span>eval infra</span></div>
+              <h3>Smol Test Harness</h3>
+              <p>A Python + Docker harness that runs and compares five coding-agent CLIs (Claude Code, OpenCode, Copilot CLI, Codex, Pi) on repeatable tasks in isolated Linux containers. An arrange–act–score workflow with hidden tests and phase-separated scoring keeps evaluations honest; health checks, timeouts, and concurrent runs separate model failures from infra failures.</p>
+              <ul class="chips"><li>Python</li><li>Docker</li><li>pytest</li><li>Linux</li></ul>
+              <a class="proj__cta" href="https://github.com/dunnus/smol-test-harness" target="_blank" rel="noopener">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
 
-        <article class="project card reveal">
-          <div class="project__top">
-            <h3>Mo(ve)ments</h3>
-            <span class="project__year mono">2026</span>
-          </div>
-          <p>A full-stack platform that turns a topic and reference documents into structured "moments" — atomic units pairing slide content with a speaker script, timing, and narrative beat — editable inline and exported to PPTX. A source-verification layer fuzzy-matches every generated claim against the source text to catch hallucinated citations; a conversational co-director agent revises slides through a validated XML edit protocol, with prompt-injection defenses.</p>
-          <ul class="tags tags--tech"><li>Next.js</li><li>TypeScript</li><li>tRPC</li><li>PostgreSQL</li><li>Claude API</li></ul>
-          <div class="project__links">
-            <a href="https://github.com/dunnus" target="_blank" rel="noopener" class="link-arrow">GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
+          <article class="proj reveal">
+            <button type="button" class="proj__media" aria-haspopup="dialog" aria-label="Try Mo(ve)ments">
+              <canvas class="pixels" data-pattern="moments" data-cell="4"></canvas>
+              <span class="flag"><i></i><b>claims verified</b></span>
+              <span class="proj__idx">P/02</span>
+            </button>
+            <div class="proj__body">
+              <div class="proj__meta"><span>2026</span><span>full-stack · agents</span></div>
+              <h3>Mo(ve)ments</h3>
+              <p>A full-stack platform that turns a topic and reference documents into structured "moments" — atomic units pairing slide content with a speaker script, timing, and narrative beat — editable inline and exported to PPTX. A source-verification layer fuzzy-matches every generated claim against the source text to catch hallucinated citations; a conversational co-director agent revises slides through a validated XML edit protocol, with prompt-injection defenses.</p>
+              <ul class="chips"><li>Next.js</li><li>TypeScript</li><li>tRPC</li><li>PostgreSQL</li><li>Claude API</li></ul>
+              <a class="proj__cta" href="https://github.com/suryanshsh/mo-ve-ments-app" target="_blank" rel="noopener">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
 
-        <article class="project card reveal">
-          <div class="project__top">
-            <h3>Airy8</h3>
-            <span class="project__year mono">2025</span>
-          </div>
-          <p>A production AI-tool discovery platform with search, ranking, and analytics — solo-built and shipped. REST APIs on Node.js/Express over PostgreSQL + Prisma with migrations and indexing; OAuth 2.0 + JWT with role-based access control and rate limiting; deployed on Azure App Service with GitHub Actions CI/CD.</p>
-          <ul class="tags tags--tech"><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li><li>Azure</li></ul>
-          <div class="project__links">
-            <a href="https://airy8.com" target="_blank" rel="noopener" class="link-arrow">Visit <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
+          <article class="proj reveal">
+            <button type="button" class="proj__media" aria-haspopup="dialog" aria-label="Try Airy8">
+              <canvas class="pixels" data-pattern="radar" data-cell="4"></canvas>
+              <span class="flag"><i></i><b>live · in production</b></span>
+              <span class="proj__idx">P/03</span>
+            </button>
+            <div class="proj__body">
+              <div class="proj__meta"><span>2025</span><span>product · solo-built</span></div>
+              <h3>Airy8</h3>
+              <p>A production AI-tool discovery platform with search, ranking, and analytics — solo-built and shipped. REST APIs on Node.js/Express over PostgreSQL + Prisma with migrations and indexing; OAuth 2.0 + JWT with role-based access control and rate limiting; deployed on Azure App Service with GitHub Actions CI/CD.</p>
+              <ul class="chips"><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li><li>Azure</li></ul>
+              <a class="proj__cta" href="https://airy8.com" target="_blank" rel="noopener">Visit airy8.com <span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
 
-        <article class="project card reveal">
-          <div class="project__top">
-            <h3>Vasuki</h3>
-            <span class="project__year mono">2022</span>
-          </div>
-          <p>A two-agent grid RL environment built from scratch and registered with OpenAI Gym — modeled state and action spaces, engineered the reward distribution, and implemented a DQN agent (Atari DQN architecture) with an OpenCV interface for visualizing agent trajectories.</p>
-          <ul class="tags tags--tech"><li>Python</li><li>OpenAI Gym</li><li>OpenCV</li></ul>
-          <div class="project__links">
-            <a href="https://github.com/dunnus" target="_blank" rel="noopener" class="link-arrow">GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
+          <article class="proj reveal">
+            <button type="button" class="proj__media" aria-haspopup="dialog" aria-label="Try Vasuki">
+              <canvas class="pixels" data-pattern="grid" data-cell="4"></canvas>
+              <span class="flag"><i></i><b>2 agents · DQN</b></span>
+              <span class="proj__idx">P/04</span>
+            </button>
+            <div class="proj__body">
+              <div class="proj__meta"><span>2022</span><span>reinforcement learning</span></div>
+              <h3>Vasuki</h3>
+              <p>A two-agent grid RL environment built from scratch and registered with OpenAI Gym — modeled state and action spaces, engineered the reward distribution, and implemented a DQN agent (Atari DQN architecture) with an OpenCV interface for visualizing agent trajectories.</p>
+              <ul class="chips"><li>Python</li><li>OpenAI Gym</li><li>OpenCV</li></ul>
+              <a class="proj__cta" href="https://github.com/dunnus/VasukiDQN" target="_blank" rel="noopener">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- ============================= RÉSUMÉ ============================= -->
-    <section class="section wrap" id="resume">
-      <header class="section__head reveal">
-        <span class="section__idx mono">03</span>
-        <h2 class="section__title">Résumé</h2>
-        <p class="section__sub">The work, the study, the tools — and a copy to keep.</p>
+    <dialog id="exhibit" aria-labelledby="exhibit-title">
+      <header>
+        <div><span>Interactive simulation</span><h2 id="exhibit-title"></h2></div>
+        <button type="button" aria-label="Close project" autofocus>×</button>
       </header>
-
-      <p class="resume__summary reveal">
-        Research-oriented engineer building LLM data, evaluation, and agent
-        infrastructure. Production experience with controlled synthetic-data
-        generation, LLM-as-a-judge evaluation systems, rubric design and
-        validation, Docker-based agent evaluation environments, and reinforcement
-        learning — comfortable owning ambiguous, zero-to-one problems end to end.
-      </p>
-
-      <div class="resume">
-        <!-- Left column: experience + education -->
-        <div class="resume__main">
-          <h3 class="resume__label mono reveal">Experience</h3>
-
-          <article class="entry reveal">
-            <div class="entry__meta">
-              <span class="mono">Jul 2024 — Present</span>
-              <span class="entry__loc mono">Hyderabad</span>
-            </div>
-            <div class="entry__body">
-              <h4>Applied Scientist <span class="at">·</span> <span class="org">Microsoft</span></h4>
-              <p class="entry__team mono dim">Search, Assistant &amp; Intelligence</p>
-              <ul class="entry__points">
-                <li>Own M365 Copilot's SLM prompt-autocompletion end to end — integrated SLM outputs into the search and indexing architecture, generated 50K+ synthetic prompts via controlled data generation shaped to production traffic, and fine-tuned a 0.6B-parameter Qwen3 SLM for real-time completion. Deployed to <strong>3M+ users</strong>, improving Click Conversion Rate by <strong>150%</strong>.</li>
-                <li>Designed an LLM-as-a-judge evaluation framework for generation quality and Responsible AI, with an auto-research loop that proposes, tests, and refines judge rubrics against human labels — reaching <strong>Cohen's κ = 0.68</strong> agreement with annotators.</li>
-                <li>Led ranking and relevance experimentation for historical prompt suggestions via A/B testing, contributing to a <strong>65% CCR</strong> improvement across Copilot autocompletion.</li>
-                <li>Built LLM-powered internal agents automating partner onboarding and prompt-authoring workflows.</li>
-                <li>Parallelized constraint-index lookups to cut production latency <strong>37%</strong>; built functional test suites and monitoring dashboards for reliability and observability.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="entry reveal">
-            <div class="entry__meta">
-              <span class="mono">May — Aug 2023</span>
-              <span class="entry__loc mono">Noida</span>
-            </div>
-            <div class="entry__body">
-              <h4>Research Scientist Intern <span class="at">·</span> <span class="org">Adobe</span></h4>
-              <p class="entry__team mono dim">Media &amp; Data Science Research Lab</p>
-              <ul class="entry__points">
-                <li>Benchmarked and fine-tuned multimodal foundation models (LLaVA, MiniGPT-4, BLIP-2, LayoutLM) for document layout understanding using LoRA/QLoRA and distributed multi-GPU training (DP/DDP) on Linux clusters.</li>
-                <li>Designed layout-aware pretraining tasks and few-shot experiments to inject layout knowledge into language models, improving average IoU on layout parsing from <strong>22% → 48%</strong>.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="entry reveal">
-            <div class="entry__meta">
-              <span class="mono">May — Jul 2022</span>
-              <span class="entry__loc mono">New Delhi</span>
-            </div>
-            <div class="entry__body">
-              <h4>Research Intern <span class="at">·</span> <span class="org">IIIT Delhi</span></h4>
-              <p class="entry__team mono dim">Networked Autonomous Systems Lab</p>
-              <ul class="entry__points">
-                <li>Built an autonomous-driving RL environment on SUMO with occupancy grids and the Intelligent Driver Model; defined observation, state, action, and reward spaces and trained a PPO agent over a bifurcated observation space of local and network-assisted views.</li>
-              </ul>
-            </div>
-          </article>
-
-          <h3 class="resume__label mono reveal" style="margin-top:2.8rem;">Education</h3>
-
-          <article class="entry reveal">
-            <div class="entry__meta">
-              <span class="mono">2020 — 2024</span>
-              <span class="entry__loc mono">Guwahati</span>
-            </div>
-            <div class="entry__body">
-              <h4>B.Tech, Electronics &amp; Electrical Eng. <span class="at">·</span> <span class="org">IIT Guwahati</span></h4>
-              <p>Relevant coursework: Reinforcement Learning, Data Structures &amp; Algorithms, Linear Algebra, Probability &amp; Random Processes, and Game Theory; Deep Learning &amp; NLP Specializations (DeepLearning.AI).</p>
-            </div>
-          </article>
-
-          <h3 class="resume__label mono reveal" style="margin-top:2.8rem;">Achievements</h3>
-
-          <ul class="achievements reveal">
-            <li><strong>Codeforces Candidate Master</strong> (three_nil) — rating 1906, peak 2040.</li>
-            <li><strong>JEE Advanced</strong> — All India Rank 1760 of 150,000+ (2020); JEE Mains rank 2796 of 1M+.</li>
-            <li><strong>KVPY Scholar</strong> — Government of India &amp; Indian Academy of Sciences, for research aptitude (2019).</li>
-            <li><strong>Astronomy Olympiad (NSEA)</strong> — national top 1% (2018); RMO — qualified for INMO, state top 30 (2017).</li>
-            <li><strong>IITG.ai Hackathon</strong> — 1st place for a deep-learning solution (2021).</li>
-          </ul>
+      <div class="experiment" id="harness" hidden>
+        <p>Five agents, one task. Compare time to finish with tests passed. These are fictional runs, not CLI benchmarks.</p>
+        <div class="lanes"></div>
+        <div class="controls">
+          <label>Task <select><option>Parse a CSV</option><option>Fix a cache</option><option>Sort a table</option></select></label>
+          <button type="button">Run race ↗</button>
         </div>
+        <output role="status"></output>
+      </div>
+      <div class="experiment" id="moments" hidden>
+        <p>Move from a research note to a slide. Each slide pairs one claim with the source sentence and a speaker cue.</p>
+        <div class="deck">
+          <div class="source"><small>Source / Copilot</small><p></p></div>
+          <div class="slide"><small></small><strong></strong><p></p></div>
+        </div>
+        <div class="controls">
+          <button type="button" aria-label="Previous slide">←</button>
+          <button type="button" class="compose">Build slide</button>
+          <button type="button" aria-label="Next slide">→</button>
+        </div>
+        <output role="status"></output>
+      </div>
+      <div class="experiment" id="radar" hidden>
+        <p>Choose a task to explore a sample network of related AI tools. Select a tool for its use case.</p>
+        <div class="network">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M18 22L50 50L82 22M18 78L50 50L82 78"/>
+          </svg>
+          <b></b>
+          <button type="button"></button><button type="button"></button>
+          <button type="button"></button><button type="button"></button>
+        </div>
+        <div class="controls"><button type="button">Code</button><button type="button">Write</button><button type="button">Design</button></div>
+        <output role="status"></output>
+      </div>
+      <div class="experiment" id="grid" hidden>
+        <p>Place a reward by tapping the grid or using the arrow keys. Two simple path-following agents race to it. This illustrates the environment, not the trained DQN.</p>
+        <canvas width="600" height="300" tabindex="0" aria-label="Reward grid. Arrow keys move the reward."></canvas>
+        <div class="controls">
+          <button type="button">Run</button><button type="button">Step</button><button type="button">Reset</button>
+        </div>
+        <output role="status"></output>
+      </div>
+      <footer></footer>
+    </dialog>
 
-        <!-- Right column: skills + download -->
-        <aside class="resume__aside">
-          <div class="card reveal">
-            <h3 class="resume__label mono">Toolkit</h3>
+    <!-- ============================= RÉSUMÉ ============================= -->
+    <section class="section" id="resume">
+      <div class="wrap">
+        <header class="head">
+          <p class="head__tag reveal"><span>03</span> Background</p>
+          <h2 class="head__title" data-scramble>Résumé</h2>
+          <p class="head__sub reveal">The work, the study, the tools — and a copy to keep.</p>
+        </header>
 
-            <div class="skills">
-              <p class="skills__group">Languages</p>
-              <ul class="tags">
-                <li>Python</li><li>C++</li><li>TypeScript</li><li>SQL</li>
-              </ul>
-            </div>
-            <div class="skills">
-              <p class="skills__group">AI &amp; Evaluation</p>
-              <ul class="tags">
-                <li>LLM fine-tuning</li><li>LoRA / QLoRA</li><li>Synthetic data</li><li>LLM-as-a-judge</li><li>Rubric design</li><li>RL · DQN / PPO</li>
-              </ul>
-            </div>
-            <div class="skills">
-              <p class="skills__group">Frameworks</p>
-              <ul class="tags">
-                <li>PyTorch</li><li>Hugging Face</li><li>OpenAI Gym</li><li>scikit-learn</li><li>OpenCV</li><li>TensorFlow</li>
-              </ul>
-            </div>
-            <div class="skills">
-              <p class="skills__group">Infrastructure</p>
-              <ul class="tags">
-                <li>Docker</li><li>Linux</li><li>pytest</li><li>GitHub Actions</li><li>CI/CD</li><li>Azure</li><li>PostgreSQL</li>
-              </ul>
-            </div>
+        <p class="summary reveal">
+          Research-oriented engineer building LLM data, evaluation, and agent
+          infrastructure. Production experience with controlled synthetic-data
+          generation, LLM-as-a-judge evaluation systems, rubric design and
+          validation, Docker-based agent evaluation environments, and reinforcement
+          learning — comfortable owning ambiguous, zero-to-one problems end to end.
+        </p>
 
-            <a class="btn btn--solid btn--full" href="Suryansh_Shrivastava_Resume.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+        <div class="resume">
+          <!-- Left column: experience + education -->
+          <div class="resume__main">
+            <h3 class="label reveal">Experience</h3>
+
+            <article class="entry reveal" id="microsoft">
+              <div class="entry__meta">
+                <span>Jul 2024 — Present</span>
+                <span class="entry__loc">Hyderabad</span>
+              </div>
+              <div class="entry__body">
+                <h4>Applied Scientist <span class="at">·</span> <span class="org">Microsoft</span></h4>
+                <p class="entry__team">Search, Assistant &amp; Intelligence</p>
+                <ul class="entry__points">
+                  <li>Own M365 Copilot's SLM prompt-autocompletion end to end — integrated SLM outputs into the search and indexing architecture, generated 50K+ synthetic prompts via controlled data generation shaped to production traffic, and fine-tuned a 0.6B-parameter Qwen3 SLM for real-time completion. Deployed to <strong>3M+ users</strong>, improving Click Conversion Rate by <strong>150%</strong>.</li>
+                  <li>Designed an LLM-as-a-judge evaluation framework for generation quality and Responsible AI, with an auto-research loop that proposes, tests, and refines judge rubrics against human labels — reaching <strong>Cohen's κ = 0.68</strong> agreement with annotators.</li>
+                  <li>Led ranking and relevance experimentation for historical prompt suggestions via A/B testing, contributing to a <strong>65% CCR</strong> improvement across Copilot autocompletion.</li>
+                  <li>Built LLM-powered internal agents automating partner onboarding and prompt-authoring workflows.</li>
+                  <li>Parallelized constraint-index lookups to cut production latency <strong>37%</strong>; built functional test suites and monitoring dashboards for reliability and observability.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="entry reveal" id="adobe">
+              <div class="entry__meta">
+                <span>May — Aug 2023</span>
+                <span class="entry__loc">Noida</span>
+              </div>
+              <div class="entry__body">
+                <h4>Research Scientist Intern <span class="at">·</span> <span class="org">Adobe</span></h4>
+                <p class="entry__team">Media &amp; Data Science Research Lab</p>
+                <ul class="entry__points">
+                  <li>Benchmarked and fine-tuned multimodal foundation models (LLaVA, MiniGPT-4, BLIP-2, LayoutLM) for document layout understanding using LoRA/QLoRA and distributed multi-GPU training (DP/DDP) on Linux clusters.</li>
+                  <li>Designed layout-aware pretraining tasks and few-shot experiments to inject layout knowledge into language models, improving average IoU on layout parsing from <strong>22% → 48%</strong>.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="entry reveal" id="iiit">
+              <div class="entry__meta">
+                <span>May — Jul 2022</span>
+                <span class="entry__loc">New Delhi</span>
+              </div>
+              <div class="entry__body">
+                <h4>Research Intern <span class="at">·</span> <span class="org">IIIT Delhi</span></h4>
+                <p class="entry__team">Networked Autonomous Systems Lab</p>
+                <ul class="entry__points">
+                  <li>Built an autonomous-driving RL environment on SUMO with occupancy grids and the Intelligent Driver Model; defined observation, state, action, and reward spaces and trained a PPO agent over a bifurcated observation space of local and network-assisted views.</li>
+                </ul>
+              </div>
+            </article>
+
+            <h3 class="label label--gap reveal">Education</h3>
+
+            <article class="entry reveal">
+              <div class="entry__meta">
+                <span>2020 — 2024</span>
+                <span class="entry__loc">Guwahati</span>
+              </div>
+              <div class="entry__body">
+                <h4>B.Tech, Electronics &amp; Electrical Eng. <span class="at">·</span> <span class="org">IIT Guwahati</span></h4>
+                <p class="entry__text">Relevant coursework: Reinforcement Learning, Data Structures &amp; Algorithms, Linear Algebra, Probability &amp; Random Processes, and Game Theory; Deep Learning &amp; NLP Specializations (DeepLearning.AI).</p>
+              </div>
+            </article>
+
+            <h3 class="label label--gap reveal">Achievements</h3>
+
+            <div class="filters" role="group" aria-label="Filter achievements">
+              <button type="button" aria-pressed="true">All</button>
+              <button type="button" aria-pressed="false">Coding</button>
+              <button type="button" aria-pressed="false">Academic</button>
+            </div>
+            <ul class="achievements reveal">
+              <li data-type="Coding"><a href="https://codeforces.com/profile/three_nil"><strong>Codeforces Candidate Master</strong> (three_nil) — rating 1906, peak 2040. ↗</a></li>
+              <li data-type="Academic"><strong>JEE Advanced</strong> — All India Rank 1760 of 150,000+ (2020); JEE Mains rank 2796 of 1M+.</li>
+              <li data-type="Academic"><strong>KVPY Scholar</strong> — Government of India &amp; Indian Academy of Sciences, for research aptitude (2019).</li>
+              <li data-type="Academic"><strong>Astronomy Olympiad (NSEA)</strong> — national top 1% (2018); RMO — qualified for INMO, state top 30 (2017).</li>
+              <li data-type="Coding"><strong>IITG.ai Hackathon</strong> — 1st place for a deep-learning solution (2021).</li>
+            </ul>
           </div>
-        </aside>
+
+          <!-- Right column: skills + download -->
+          <aside class="resume__aside">
+            <div class="toolkit reveal">
+              <h3 class="label">Toolkit</h3>
+
+              <div class="skills">
+                <p class="skills__group">Languages</p>
+                <ul class="tags">
+                  <li>Python</li><li>C++</li><li>TypeScript</li><li>SQL</li>
+                </ul>
+              </div>
+              <div class="skills">
+                <p class="skills__group">AI &amp; Evaluation</p>
+                <ul class="tags">
+                  <li><a href="#adobe">LLM fine-tuning</a></li><li><a href="#adobe">LoRA / QLoRA</a></li><li><a href="#microsoft">Synthetic data</a></li><li><a href="#microsoft">LLM-as-a-judge</a></li><li><a href="#microsoft">Rubric design</a></li><li><a href="#iiit">RL · DQN / PPO</a></li>
+                </ul>
+              </div>
+              <div class="skills">
+                <p class="skills__group">Frameworks</p>
+                <ul class="tags">
+                  <li>PyTorch</li><li>Hugging Face</li><li>OpenAI Gym</li><li>scikit-learn</li><li>OpenCV</li><li>TensorFlow</li>
+                </ul>
+              </div>
+              <div class="skills">
+                <p class="skills__group">Infrastructure</p>
+                <ul class="tags">
+                  <li>Docker</li><li>Linux</li><li>pytest</li><li>GitHub Actions</li><li>CI/CD</li><li>Azure</li><li>PostgreSQL</li>
+                </ul>
+              </div>
+
+              <a class="btn btn--solid btn--full" href="Suryansh_Shrivastava_Resume.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+            </div>
+          </aside>
+        </div>
       </div>
     </section>
 
     <!-- ============================= CONTACT ============================= -->
-    <section class="section wrap contact" id="contact">
-      <header class="section__head reveal">
-        <span class="section__idx mono">04</span>
-        <h2 class="section__title">Say hello</h2>
-        <p class="section__sub">Research, work, or just a good idea — I read everything.</p>
-      </header>
+    <section class="contact" id="contact">
+      <canvas class="contact__floor" aria-hidden="true"></canvas>
+      <div class="wrap contact__inner">
+        <header class="head head--ink">
+          <p class="head__tag"><span>04</span> Get in touch</p>
+          <h2 class="contact__title"><span>Say</span> <span>hello</span></h2>
+          <p class="head__sub">Research, work, or just a good idea — I read everything.</p>
+        </header>
 
-      <!-- ==== EDIT ME: contact links ==== -->
-      <div class="contact__links reveal">
-        <a class="contact__link" href="mailto:me.suryansh22@gmail.com">
-          <span class="mono dim">email</span><span>me.suryansh22@gmail.com</span>
-        </a>
-        <a class="contact__link" href="https://github.com/suryanshsh" target="_blank" rel="noopener">
-          <span class="mono dim">github</span><span>@suryanshsh</span>
-        </a>
-        <a class="contact__link" href="https://github.com/dunnus" target="_blank" rel="noopener">
-          <span class="mono dim">github</span><span>@dunnus</span>
-        </a>
-        <a class="contact__link" href="https://www.linkedin.com/in/suryansh2262" target="_blank" rel="noopener">
-          <span class="mono dim">linkedin</span><span>/in/suryansh2262</span>
-        </a>
-        <a class="contact__link" href="https://codeforces.com/profile/three_nil" target="_blank" rel="noopener">
-          <span class="mono dim">codeforces</span><span>three_nil · CM</span>
-        </a>
+        <!-- ==== EDIT ME: contact links ==== -->
+        <div class="contact__links">
+          <a href="mailto:me.suryansh22@gmail.com">
+            <span class="k">email</span><span class="v">me.suryansh22@gmail.com</span><span class="arr" aria-hidden="true">→</span>
+          </a>
+          <a href="https://github.com/suryanshsh" target="_blank" rel="noopener">
+            <span class="k">github</span><span class="v">@suryanshsh</span><span class="arr" aria-hidden="true">↗</span>
+          </a>
+          <a href="https://github.com/dunnus" target="_blank" rel="noopener">
+            <span class="k">github</span><span class="v">@dunnus</span><span class="arr" aria-hidden="true">↗</span>
+          </a>
+          <a href="https://www.linkedin.com/in/suryansh2262" target="_blank" rel="noopener">
+            <span class="k">linkedin</span><span class="v">/in/suryansh2262</span><span class="arr" aria-hidden="true">↗</span>
+          </a>
+          <a href="https://codeforces.com/profile/three_nil" target="_blank" rel="noopener">
+            <span class="k">codeforces</span><span class="v">three_nil · CM</span><span class="arr" aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
   <!-- ============================= FOOTER ============================= -->
-  <footer class="footer wrap">
-    <span class="mono dim">© <span id="year">2026</span> Suryansh Shrivastava</span>
-    <span class="mono dim">built with plain HTML, CSS &amp; a little JS · <span class="green">no frameworks</span></span>
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© <span id="year">2026</span> Suryansh Shrivastava</span>
+      <a href="#top">Back to the neural field ↑</a>
+    </div>
   </footer>
 
-  <script src="main.js?v=2"></script>
+  <script src="main.js?v=6"></script>
+  <script src="city.js?v=6"></script>
+  <script src="projects.js?v=5"></script>
+  <script src="contact.js?v=5"></script>
 </body>
 </html>
